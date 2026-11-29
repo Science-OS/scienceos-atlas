@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1452034",
+ "ids": {
+  "wikidata": "Q1452034",
+  "ror": "019hjw009"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.itwm.fraunhofer.de/static/css/fraunhofer/resources/img/favicons/favicon.svg",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.itwm.fraunhofer.de/en/fraunhofer-itwm.html",
+   "attributionUrl": "http://www.itwm.fraunhofer.de/en/fraunhofer-itwm.html",
+   "confidence": 0.7,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

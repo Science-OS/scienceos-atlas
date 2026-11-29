@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-2443-5741",
+ "ids": {
+  "orcid": "0000-0002-2443-5741",
+  "wikidata": "Q33126052",
+  "openalex": "A5059712147"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f0/f02fe6a7db9fb353319a71f258665d6a1fc52b689cc64e0f472b2716d8d81148.webp",
+   "hosted": true,
+   "sha256": "f02fe6a7db9fb353319a71f258665d6a1fc52b689cc64e0f472b2716d8d81148",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/EPFL_Damir_Filipovic_2021.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "EPFL-MEDIACOM",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:EPFL_Damir_Filipovic_2021.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

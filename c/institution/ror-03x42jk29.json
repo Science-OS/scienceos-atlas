@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03x42jk29",
+ "ids": {
+  "wikidata": "Q65153823",
+  "ror": "03x42jk29"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2a/2ab2bbf41b53918593ee3d776d7808fd7351750e5adb46dffd2fc028ff473c83.webp",
+   "hosted": true,
+   "sha256": "2ab2bbf41b53918593ee3d776d7808fd7351750e5adb46dffd2fc028ff473c83",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 63,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A9_Gustave_Eiffel_logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Xaviertian",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universit%C3%A9_Gustave_Eiffel_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

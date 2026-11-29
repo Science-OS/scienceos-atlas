@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q7895785",
+ "ids": {
+  "wikidata": "Q7895785",
+  "ror": "01c3xc117"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/36/36d4afadd61717a2223238fdeac97abe1962bf865ed334990889d3ed1ed007e3.webp",
+   "hosted": true,
+   "sha256": "36d4afadd61717a2223238fdeac97abe1962bf865ed334990889d3ed1ed007e3",
+   "mime": "image/webp",
+   "width": 251,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Michigan%E2%80%93Flint_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of Michigan–Flint",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Michigan%E2%80%93Flint_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-5335-8423",
+ "ids": {
+  "orcid": "0000-0002-5335-8423",
+  "wikidata": "Q95687193",
+  "openalex": "A5064631496",
+  "github": "megansquire"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/47/47862b3d8847d8a04bfd9494d158ef8960a797f46d7cc9c0cd431b1a10ed2fc3.webp",
+   "hosted": true,
+   "sha256": "47862b3d8847d8a04bfd9494d158ef8960a797f46d7cc9c0cd431b1a10ed2fc3",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 192,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Megan_Squire_-_Elon_DSA_2.jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "attribution": "Anthony Crider",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Megan_Squire_-_Elon_DSA_2.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  },
+  {
+   "role": "photo",
+   "url": "https://github.com/megansquire.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @megansquire",
+   "attributionUrl": "https://github.com/megansquire",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

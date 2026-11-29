@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q372608",
+ "ids": {
+  "wikidata": "Q372608",
+  "ror": "02s6k3f65"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ef/ef7bcb436e386110b35de434f04c62065fb0459696928aefdb7118a82f6353c2.webp",
+   "hosted": true,
+   "sha256": "ef7bcb436e386110b35de434f04c62065fb0459696928aefdb7118a82f6353c2",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 81,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Basel_Logo.png",
+   "license": "Public domain",
+   "attribution": "https://www.unibas.ch/en.html",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Basel_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q111020102",
+ "ids": {
+  "wikidata": "Q111020102",
+  "ror": "01qrts582"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e8/e83d270ca6a7d10fdc80eb1923950106ab42dda684f9942b69856585d27209e7.webp",
+   "hosted": true,
+   "sha256": "e83d270ca6a7d10fdc80eb1923950106ab42dda684f9942b69856585d27209e7",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 106,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RPTU_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:RPTU_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

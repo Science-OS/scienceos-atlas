@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04ers2y35",
+ "ids": {
+  "wikidata": "Q500692",
+  "ror": "04ers2y35"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e5/e535a248a9175a1b71b9dfe25bc1ef45d511a25867df2046f91c6354fcd936fd.webp",
+   "hosted": true,
+   "sha256": "e535a248a9175a1b71b9dfe25bc1ef45d511a25867df2046f91c6354fcd936fd",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 47,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A4t_Bremen.svg",
+   "license": "Public domain",
+   "attribution": "Uni Bremen",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Bremen.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

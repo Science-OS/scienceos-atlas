@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5033494285",
+ "ids": {
+  "orcid": "0000-0002-1222-6264",
+  "wikidata": "Q41609768",
+  "openalex": "A5033494285"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ef/ef783fb0b5b90b9599969d1050680717b22bafc07f52d672d018576b60771b81.webp",
+   "hosted": true,
+   "sha256": "ef783fb0b5b90b9599969d1050680717b22bafc07f52d672d018576b60771b81",
+   "mime": "image/webp",
+   "width": 171,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amy_Shen_in_2025.jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "attribution": "OIST",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Amy_Shen_in_2025.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02qte9q33",
+ "ids": {
+  "wikidata": "Q498401",
+  "ror": "02qte9q33"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b4/b4c7e1945828db6eb8518d03c810d32fd7aa572752fb1b608bc467172ca648ac.webp",
+   "hosted": true,
+   "sha256": "b4c7e1945828db6eb8518d03c810d32fd7aa572752fb1b608bc467172ca648ac",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 96,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Stavanger_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of Stavanger",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Stavanger_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

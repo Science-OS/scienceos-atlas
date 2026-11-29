@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q678965",
+ "ids": {
+  "wikidata": "Q678965",
+  "ror": "04zrf7b53"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/bd/bdd9252fc0e6ff47acba2a929dddc7ff329cd0bf799485fd1757fa5e2c90bb5b.webp",
+   "hosted": true,
+   "sha256": "bdd9252fc0e6ff47acba2a929dddc7ff329cd0bf799485fd1757fa5e2c90bb5b",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 128,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TUKL_LOGO_4C.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "University of Kaiserslautern",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:TUKL_LOGO_4C.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

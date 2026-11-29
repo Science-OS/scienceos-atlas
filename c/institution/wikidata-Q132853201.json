@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q132853201",
+ "ids": {
+  "wikidata": "Q132853201",
+  "ror": "02yrs2n53"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/14/1454d096bc3c3833775e60566a0c96b4d18bd7dddbd4b14df77867bf6f6b0c80.webp",
+   "hosted": true,
+   "sha256": "1454d096bc3c3833775e60566a0c96b4d18bd7dddbd4b14df77867bf6f6b0c80",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 90,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacobs_University_Bremen_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Jacobs_University_Bremen_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

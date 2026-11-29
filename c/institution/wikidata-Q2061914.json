@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2061914",
+ "ids": {
+  "wikidata": "Q2061914",
+  "ror": "01vb24668"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f7/f79c87ace7d2748215c36c6099b855a9262649802f79c75af09a67d63ba7619e.webp",
+   "hosted": true,
+   "sha256": "f79c87ace7d2748215c36c6099b855a9262649802f79c75af09a67d63ba7619e",
+   "mime": "image/webp",
+   "width": 235,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SPLC_logo_%282023%29.svg",
+   "license": "Public domain",
+   "attribution": "Southern Poverty Law Center",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:SPLC_logo_(2023).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

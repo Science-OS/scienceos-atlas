@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05ww3wq27",
+ "ids": {
+  "wikidata": "Q273527",
+  "ror": "05ww3wq27"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2f/2f68279713a8127ace26d35c47915b41f5ba0b79ae4cf081941f278f5557bc1e.webp",
+   "hosted": true,
+   "sha256": "2f68279713a8127ace26d35c47915b41f5ba0b79ae4cf081941f278f5557bc1e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 33,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HECMontreal.svg",
+   "license": "Public domain",
+   "attribution": "Jo9100",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:HECMontreal.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

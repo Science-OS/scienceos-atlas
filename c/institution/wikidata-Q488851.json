@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q488851",
+ "ids": {
+  "wikidata": "Q488851",
+  "ror": "01easw929"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/66/66ab00a7ddb6fa2ed3f29403905eb6d46f7e32c06cfc5d6108a1529d512152ec.webp",
+   "hosted": true,
+   "sha256": "66ab00a7ddb6fa2ed3f29403905eb6d46f7e32c06cfc5d6108a1529d512152ec",
+   "mime": "image/webp",
+   "width": 170,
+   "height": 70,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Inha_University_logotype.png",
+   "license": "Public domain",
+   "attribution": "Inha University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Inha_University_logotype.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

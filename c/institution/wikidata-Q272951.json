@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q272951",
+ "ids": {
+  "wikidata": "Q272951",
+  "ror": "05wxkj555"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/13/136a95d76e58146558d96d481864ba1aa31fedcc6bee8d6ce23e09c8e6f5d73d.webp",
+   "hosted": true,
+   "sha256": "136a95d76e58146558d96d481864ba1aa31fedcc6bee8d6ce23e09c8e6f5d73d",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87ukurova_University_logo.svg",
+   "license": "Public domain",
+   "attribution": "Çukurova University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:%C3%87ukurova_University_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

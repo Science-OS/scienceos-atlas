@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02cgn2a44",
+ "ids": {
+  "wikidata": "Q2372946",
+  "ror": "02cgn2a44"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/40/40c4f485d18f413fa237ed71c39c37747602c21296117384fc25f275063a3fb9.webp",
+   "hosted": true,
+   "sha256": "40c4f485d18f413fa237ed71c39c37747602c21296117384fc25f275063a3fb9",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 127,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Swiss_Finance_Institute.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Swiss_Finance_Institute.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-022rxbq09",
+ "ids": {
+  "wikidata": "Q3799227",
+  "ror": "022rxbq09"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f1/f156abf715f36480a0b11f8cb9aff76d88d7601fd565ff5bb256e2dfa4da6e5d.webp",
+   "hosted": true,
+   "sha256": "f156abf715f36480a0b11f8cb9aff76d88d7601fd565ff5bb256e2dfa4da6e5d",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 109,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IQC_logo%2C_updated_2013.png",
+   "license": "Public domain",
+   "attribution": "The Institute for Quantum Computing",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:IQC_logo,_updated_2013.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

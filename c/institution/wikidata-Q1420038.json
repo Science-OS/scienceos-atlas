@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1420038",
+ "ids": {
+  "wikidata": "Q1420038",
+  "ror": "02y72wh86"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ee/ee4d213f2c0fce66a2fb6e49b188ea53d0c2a89c24b68973401edbdf6394d66a.webp",
+   "hosted": true,
+   "sha256": "ee4d213f2c0fce66a2fb6e49b188ea53d0c2a89c24b68973401edbdf6394d66a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 74,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/QueensU_Wordmark.svg",
+   "license": "Public domain",
+   "attribution": "Connormah",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:QueensU_Wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

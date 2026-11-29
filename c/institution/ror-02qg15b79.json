@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02qg15b79",
+ "ids": {
+  "wikidata": "Q7082022",
+  "ror": "02qg15b79"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/35/35c8fb85b355e22f1a6d1e25be635af2c8341de2a276451db1629e07c4cfc4a3.webp",
+   "hosted": true,
+   "sha256": "35c8fb85b355e22f1a6d1e25be635af2c8341de2a276451db1629e07c4cfc4a3",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 159,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OIST_logo.png",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "attribution": "Okinawa Institute of Science and Technology / 沖縄科学技術大学院大学",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:OIST_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q30338280",
+ "ids": {
+  "wikidata": "Q30338280",
+  "ror": "0073whr05"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.fujitsu.com%2Fus&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.fujitsu.com/us",
+   "confidence": 0.5,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

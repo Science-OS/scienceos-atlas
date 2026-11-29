@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3114304",
+ "ids": {
+  "wikidata": "Q3114304",
+  "ror": "00ys1hz88"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ce/ce47889facca52e940e26a7c6d2a69435c347befe3f8f69d6e9a726c678d460c.webp",
+   "hosted": true,
+   "sha256": "ce47889facca52e940e26a7c6d2a69435c347befe3f8f69d6e9a726c678d460c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 52,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nagaoka_University_of_Technology_logo.svg",
+   "license": "Public domain",
+   "attribution": "Nagaoka University of Technology",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nagaoka_University_of_Technology_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

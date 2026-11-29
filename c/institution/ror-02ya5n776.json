@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02ya5n776",
+ "ids": {
+  "wikidata": "Q1365773",
+  "ror": "02ya5n776"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/08/08b1224e0c9aebf4095ef17d5db32e5529ee6fe57e03c8f963868bd53583fb84.webp",
+   "hosted": true,
+   "sha256": "08b1224e0c9aebf4095ef17d5db32e5529ee6fe57e03c8f963868bd53583fb84",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 74,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vantiva-logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vantiva",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Vantiva-logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

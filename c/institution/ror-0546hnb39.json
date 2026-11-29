@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-0546hnb39",
+ "ids": {
+  "wikidata": "Q835440",
+  "ror": "0546hnb39"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/48/4828f1b09c0f50dc4d30b9a959c1987559cebe08894196053cb44454f905124f.webp",
+   "hosted": true,
+   "sha256": "4828f1b09c0f50dc4d30b9a959c1987559cebe08894196053cb44454f905124f",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 130,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitat_Konstanz_logo.svg",
+   "license": "Public domain",
+   "attribution": "http://www.corporate-design.uni-konstanz.de/",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universitat_Konstanz_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

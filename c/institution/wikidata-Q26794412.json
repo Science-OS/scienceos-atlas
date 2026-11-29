@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q26794412",
+ "ids": {
+  "wikidata": "Q26794412",
+  "ror": "01tppr291"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ad/adceb02c9905fc13cce2445d710f828b08b84cef6633839bef09d4fbd07d0a52.webp",
+   "hosted": true,
+   "sha256": "adceb02c9905fc13cce2445d710f828b08b84cef6633839bef09d4fbd07d0a52",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 81,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/D-fine_logo.svg",
+   "license": "Public domain",
+   "attribution": "Marsupilami",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:D-fine_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02x73b849",
+ "ids": {
+  "wikidata": "Q197720",
+  "ror": "02x73b849"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/46/46acc01d81d46c0c1564b188013905c0c2bee1c38ea8a17b051adae4da777226.webp",
+   "hosted": true,
+   "sha256": "46acc01d81d46c0c1564b188013905c0c2bee1c38ea8a17b051adae4da777226",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 50,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UEC_logo.svg",
+   "license": "Public domain",
+   "attribution": "電気通信大学",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UEC_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

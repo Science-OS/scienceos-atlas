@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q129077719",
+ "ids": {
+  "wikidata": "Q129077719",
+  "ror": "05t6hvr95"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.bimsa.cn&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.bimsa.cn",
+   "confidence": 0.5,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

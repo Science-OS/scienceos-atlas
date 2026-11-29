@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1972721",
+ "ids": {
+  "wikidata": "Q1972721",
+  "ror": "016st3p78"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7b/7b211e3c902a48469826fa2e57b445f55ec1fa2a9b1f56d70da0102ab1ec175d.webp",
+   "hosted": true,
+   "sha256": "7b211e3c902a48469826fa2e57b445f55ec1fa2a9b1f56d70da0102ab1ec175d",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LTU_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:LTU_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}

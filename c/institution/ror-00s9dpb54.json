@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00s9dpb54",
+ "ids": {
+  "wikidata": "Q483032",
+  "ror": "00s9dpb54"
+ },
+ "updatedAt": "2026-11-29T14:26:47Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d2/d2088a198eb6b0a89e545ce2f2a0323c4c57074b3b5713786ee634bb869e12ac.webp",
+   "hosted": true,
+   "sha256": "d2088a198eb6b0a89e545ce2f2a0323c4c57074b3b5713786ee634bb869e12ac",
+   "mime": "image/webp",
+   "width": 160,
+   "height": 162,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Myongji_university_logo.gif",
+   "license": "Public domain",
+   "attribution": "MYONGJI UNIVERSITY",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Myongji_university_logo.gif",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-29T14:26:47Z"
+  }
+ ]
+}
