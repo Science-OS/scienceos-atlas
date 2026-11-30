@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37590",
+ "ids": {
+  "arxiv": "2611.37590"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/54/548784ebb8d0ce0851f9ad7c93fd13f49dc0bf3cc3a99defb8d6715aa4949a76.jpg",
+   "hosted": true,
+   "sha256": "548784ebb8d0ce0851f9ad7c93fd13f49dc0bf3cc3a99defb8d6715aa4949a76",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37590",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tyler Benkley et al., arXiv:2611.37590",
+   "attributionUrl": "https://arxiv.org/abs/2611.37590",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

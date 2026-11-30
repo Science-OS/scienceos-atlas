@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.36048",
+ "ids": {
+  "arxiv": "2611.36048"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c0/c0a296234704a8ac988409215ea99131f9a7166cd8bc41b1c05aa2d87be02101.jpg",
+   "hosted": true,
+   "sha256": "c0a296234704a8ac988409215ea99131f9a7166cd8bc41b1c05aa2d87be02101",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.36048",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Huihan Wang et al., arXiv:2611.36048",
+   "attributionUrl": "https://arxiv.org/abs/2611.36048",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

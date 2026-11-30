@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q583725",
+ "ids": {
+  "wikidata": "Q583725",
+  "ror": "042twtr12"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/44/44771a47408123d315951d8d462da236bf0d45aecd1c4a903d641679269f7fa7.webp",
+   "hosted": true,
+   "sha256": "44771a47408123d315951d8d462da236bf0d45aecd1c4a903d641679269f7fa7",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 202,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CDC_logo_2024.svg",
+   "license": "Public domain",
+   "attribution": "U.S. Centers for Disease Control and Prevention",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:CDC_logo_2024.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

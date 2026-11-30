@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q4570128",
+ "ids": {
+  "wikidata": "Q4570128",
+  "ror": "01wy3h363"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.sdnu.edu.cn&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.sdnu.edu.cn",
+   "confidence": 0.5,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

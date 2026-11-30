@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.34529",
+ "ids": {
+  "arxiv": "2611.34529"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f3/f39b93a7f284a370c363937cc13a9738f1ad2ce486b1fa07838dc8dd5041aff8.jpg",
+   "hosted": true,
+   "sha256": "f39b93a7f284a370c363937cc13a9738f1ad2ce486b1fa07838dc8dd5041aff8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.34529",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Nikolay Skachkov et al., arXiv:2611.34529",
+   "attributionUrl": "https://arxiv.org/abs/2611.34529",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

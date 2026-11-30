@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.36564",
+ "ids": {
+  "arxiv": "2611.36564"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b0/b092d82a974ed8ab58bd8c9b550e3e8ed6cf2a3b6928ca7cba68ab7ae3bd0b0b.jpg",
+   "hosted": true,
+   "sha256": "b092d82a974ed8ab58bd8c9b550e3e8ed6cf2a3b6928ca7cba68ab7ae3bd0b0b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.36564",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Weichen Fan et al., arXiv:2611.36564",
+   "attributionUrl": "https://arxiv.org/abs/2611.36564",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03rwgpn18",
+ "ids": {
+  "wikidata": "Q931865",
+  "ror": "03rwgpn18"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/eb/eb6e6a7bdf9e3680c8c526e572d790f2bcc9c8cfca4996343d32cb4a522a6791.webp",
+   "hosted": true,
+   "sha256": "eb6e6a7bdf9e3680c8c526e572d790f2bcc9c8cfca4996343d32cb4a522a6791",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 64,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clarkson-university-logo-green.png",
+   "license": "Public domain",
+   "attribution": "Clarkson University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Clarkson-university-logo-green.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

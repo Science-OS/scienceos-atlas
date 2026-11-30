@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.35430",
+ "ids": {
+  "arxiv": "2611.35430"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c4ec34121e56e848e13d4e518e7ae79b52208fb5a08d20e046229bb3ade3d55a.jpg",
+   "hosted": true,
+   "sha256": "c4ec34121e56e848e13d4e518e7ae79b52208fb5a08d20e046229bb3ade3d55a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.35430",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Samuel Teodoro et al., arXiv:2611.35430",
+   "attributionUrl": "https://arxiv.org/abs/2611.35430",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

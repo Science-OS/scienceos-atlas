@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01zbgr676",
+ "ids": {
+  "ror": "01zbgr676"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://ri2t.kyushu-u.ac.jp/~newsite2026/_cms_dir/uploads/2026/09/logo_kuri2t-300x300.webp",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://ri2t.kyushu-u.ac.jp",
+   "attributionUrl": "https://ri2t.kyushu-u.ac.jp",
+   "confidence": 0.7,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

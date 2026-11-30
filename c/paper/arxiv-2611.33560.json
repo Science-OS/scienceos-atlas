@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.33560",
+ "ids": {
+  "arxiv": "2611.33560"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/eb/eb7717f4770705a0921a4041059365246a7c9c58ffe32789266faf05f2693268.jpg",
+   "hosted": true,
+   "sha256": "eb7717f4770705a0921a4041059365246a7c9c58ffe32789266faf05f2693268",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.33560",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wenfang Sun et al., arXiv:2611.33560",
+   "attributionUrl": "https://arxiv.org/abs/2611.33560",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

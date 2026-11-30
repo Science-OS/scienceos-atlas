@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02grkyz14",
+ "ids": {
+  "wikidata": "Q1144262",
+  "ror": "02grkyz14"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/14/1481eca66df3972d00a11838463b312cbf77ab513693f064e24a1874a25a0fab.webp",
+   "hosted": true,
+   "sha256": "1481eca66df3972d00a11838463b312cbf77ab513693f064e24a1874a25a0fab",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 77,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_ontario_univ_textlogo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Western_ontario_univ_textlogo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

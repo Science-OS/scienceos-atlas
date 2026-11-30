@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02x2v6p15",
+ "ids": {
+  "wikidata": "Q608338",
+  "ror": "02x2v6p15"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f3/f33d05b7b5d8ab4120445485d33c938f630ccbcc811af0f46382816961585a0c.webp",
+   "hosted": true,
+   "sha256": "f33d05b7b5d8ab4120445485d33c938f630ccbcc811af0f46382816961585a0c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 213,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Universitatea_din_Bucure%C8%99ti.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Universitatea din București",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Universitatea_din_Bucure%C8%99ti.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

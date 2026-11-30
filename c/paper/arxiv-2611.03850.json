@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.03850",
+ "ids": {
+  "arxiv": "2611.03850"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/af/aff8e2bf3adbe0034dd104e5f10e7b59cc98116d989ef59d3ec8d811f9c952c9.jpg",
+   "hosted": true,
+   "sha256": "aff8e2bf3adbe0034dd104e5f10e7b59cc98116d989ef59d3ec8d811f9c952c9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.03850",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Deng-Ke Wu et al., arXiv:2611.03850",
+   "attributionUrl": "https://arxiv.org/abs/2611.03850",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

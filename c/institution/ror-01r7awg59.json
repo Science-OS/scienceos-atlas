@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01r7awg59",
+ "ids": {
+  "wikidata": "Q795988",
+  "ror": "01r7awg59"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/de/de8c5a3dfe64bba95c8ed286b3feaa4c16b1fb44bfc0dda0e7d5defbe5a79c2c.webp",
+   "hosted": true,
+   "sha256": "de8c5a3dfe64bba95c8ed286b3feaa4c16b1fb44bfc0dda0e7d5defbe5a79c2c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 84,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Guelph_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of Guelph",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Guelph_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

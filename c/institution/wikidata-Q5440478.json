@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5440478",
+ "ids": {
+  "wikidata": "Q5440478",
+  "ror": "0366d2847"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ufms.br/android-icon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.ufms.br",
+   "attributionUrl": "https://www.ufms.br",
+   "confidence": 0.7,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

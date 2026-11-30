@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02jjdwm75",
+ "ids": {
+  "wikidata": "Q283501",
+  "ror": "02jjdwm75"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4a/4a12ce1388c1df7204cb3a3db37f6c355989d0dd89e98eafab4f90ead8b6e2ff.webp",
+   "hosted": true,
+   "sha256": "4a12ce1388c1df7204cb3a3db37f6c355989d0dd89e98eafab4f90ead8b6e2ff",
+   "mime": "image/webp",
+   "width": 242,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IE_University_logo.svg",
+   "license": "Public domain",
+   "attribution": "CreiterAdam45z",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:IE_University_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

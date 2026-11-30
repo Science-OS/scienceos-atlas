@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37578",
+ "ids": {
+  "arxiv": "2611.37578"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/21/2112a74cf5d604eda99ad064196f416906c4fedacfd729c9b8b64a32aaeafa74.jpg",
+   "hosted": true,
+   "sha256": "2112a74cf5d604eda99ad064196f416906c4fedacfd729c9b8b64a32aaeafa74",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37578",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Damián G. Hernández, arXiv:2611.37578",
+   "attributionUrl": "https://arxiv.org/abs/2611.37578",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

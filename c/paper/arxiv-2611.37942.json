@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37942",
+ "ids": {
+  "arxiv": "2611.37942"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ee/eefb2ab669c50b1dfe86ed10af7495c4f825d84e4bfaaaf277ea67f5818c42fa.jpg",
+   "hosted": true,
+   "sha256": "eefb2ab669c50b1dfe86ed10af7495c4f825d84e4bfaaaf277ea67f5818c42fa",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37942",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Stephen Chung et al., arXiv:2611.37942",
+   "attributionUrl": "https://arxiv.org/abs/2611.37942",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

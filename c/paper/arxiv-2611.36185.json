@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.36185",
+ "ids": {
+  "arxiv": "2611.36185"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5d/5d1f82ebb1e523c2dea8d32e0e567f62b1cc2c2371e2b427a8f6320718793a2a.jpg",
+   "hosted": true,
+   "sha256": "5d1f82ebb1e523c2dea8d32e0e567f62b1cc2c2371e2b427a8f6320718793a2a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.36185",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "McClain Thiel et al., arXiv:2611.36185",
+   "attributionUrl": "https://arxiv.org/abs/2611.36185",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.24578",
+ "ids": {
+  "arxiv": "2611.24578"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9d/9dc208d6cde1bd0c121a9c3ba7bf5866da5a0c7201ac05307fd53a028ff2018e.jpg",
+   "hosted": true,
+   "sha256": "9dc208d6cde1bd0c121a9c3ba7bf5866da5a0c7201ac05307fd53a028ff2018e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.24578",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mingda Zhang et al., arXiv:2611.24578",
+   "attributionUrl": "https://arxiv.org/abs/2611.24578",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

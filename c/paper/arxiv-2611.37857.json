@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37857",
+ "ids": {
+  "arxiv": "2611.37857"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/06/06b0ac2f70ac1270da5c022425f4c37e4463cc717dfc843c84be9d78c732f3fc.jpg",
+   "hosted": true,
+   "sha256": "06b0ac2f70ac1270da5c022425f4c37e4463cc717dfc843c84be9d78c732f3fc",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37857",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Carlo Alfano et al., arXiv:2611.37857",
+   "attributionUrl": "https://arxiv.org/abs/2611.37857",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3551751",
+ "ids": {
+  "wikidata": "Q3551751",
+  "ror": "037wegn60"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0c/0c3e64cd88f8e8f34cf71e01e44f046c4fadff11fa3d1ff15029b4e194532799.webp",
+   "hosted": true,
+   "sha256": "0c3e64cd88f8e8f34cf71e01e44f046c4fadff11fa3d1ff15029b4e194532799",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 123,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_the_District_of_Columbia_text_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of the District of Columbia",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_the_District_of_Columbia_text_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

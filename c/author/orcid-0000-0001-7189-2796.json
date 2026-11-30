@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-7189-2796",
+ "ids": {
+  "orcid": "0000-0001-7189-2796",
+  "wikidata": "Q41777585",
+  "openalex": "A5034994700",
+  "github": "fmsuchanek"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c7/c7b91e6e18f20b326423ae5663c7f23a200e02c6418f0be29e7877422f3e136b.webp",
+   "hosted": true,
+   "sha256": "c7b91e6e18f20b326423ae5663c7f23a200e02c6418f0be29e7877422f3e136b",
+   "mime": "image/webp",
+   "width": 171,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabian_M_Suchanek-IMG_2216.JPG",
+   "license": "CC BY-SA 3.0 fr",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+   "attribution": "Rama",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Fabian_M_Suchanek-IMG_2216.JPG",
+   "confidence": 0.95,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  },
+  {
+   "role": "photo",
+   "url": "https://github.com/fmsuchanek.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @fmsuchanek",
+   "attributionUrl": "https://github.com/fmsuchanek",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

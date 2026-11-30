@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.36611",
+ "ids": {
+  "arxiv": "2611.36611"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a1/a11c6909a3d56a856cd21dc373d58561add38cc8ab72884ba1638863909a6a1b.jpg",
+   "hosted": true,
+   "sha256": "a11c6909a3d56a856cd21dc373d58561add38cc8ab72884ba1638863909a6a1b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.36611",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Anaelia Ovalle et al., arXiv:2611.36611",
+   "attributionUrl": "https://arxiv.org/abs/2611.36611",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

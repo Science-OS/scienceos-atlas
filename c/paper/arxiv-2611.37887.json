@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37887",
+ "ids": {
+  "arxiv": "2611.37887"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1d/1d85543f81272799ab056e96c1f884f2151a955f5c9c12434b09ab5f95ab915a.jpg",
+   "hosted": true,
+   "sha256": "1d85543f81272799ab056e96c1f884f2151a955f5c9c12434b09ab5f95ab915a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37887",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Keisuke Murota et al., arXiv:2611.37887",
+   "attributionUrl": "https://arxiv.org/abs/2611.37887",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

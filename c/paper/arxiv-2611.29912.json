@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.29912",
+ "ids": {
+  "arxiv": "2611.29912"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c3/c3daf94dee3a1f1d2dfa3334297dd53d9f484a099be9f97ba32db6e77b67f9af.jpg",
+   "hosted": true,
+   "sha256": "c3daf94dee3a1f1d2dfa3334297dd53d9f484a099be9f97ba32db6e77b67f9af",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.29912",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Jiarui Guo et al., arXiv:2611.29912",
+   "attributionUrl": "https://arxiv.org/abs/2611.29912",
+   "confidence": 1.0,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

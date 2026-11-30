@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q4705896",
+ "ids": {
+  "wikidata": "Q4705896",
+  "ror": "0019h0z47"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8a/8a99facf0e9c1cd06a5c1bb53ea65d19622845a3edfe0744e29a82afeb3e5f2d.webp",
+   "hosted": true,
+   "sha256": "8a99facf0e9c1cd06a5c1bb53ea65d19622845a3edfe0744e29a82afeb3e5f2d",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 180,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AIU_New_Logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Alamein International University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:AIU_New_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}

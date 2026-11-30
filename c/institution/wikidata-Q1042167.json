@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1042167",
+ "ids": {
+  "wikidata": "Q1042167",
+  "ror": "01mv9t934"
+ },
+ "updatedAt": "2026-11-30T17:14:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/19/199aeec4881f88d29f78d96731ad3ebe6d6832bff2bb18650f0813e26daf03b4.webp",
+   "hosted": true,
+   "sha256": "199aeec4881f88d29f78d96731ad3ebe6d6832bff2bb18650f0813e26daf03b4",
+   "mime": "image/webp",
+   "width": 236,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg",
+   "license": "Public domain",
+   "attribution": "multiple authors, such as Lin Huiyin and Liang Sicheng",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E5%9C%8B%E5%BE%BD.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-11-30T17:14:03Z"
+  }
+ ]
+}
