@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.36487",
+ "ids": {
+  "arxiv": "2611.36487"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/95/9517b69388c0523d1e1a0af7add247b286c0f5564c1f0e0b6739afe187fc64a6.jpg",
+   "hosted": true,
+   "sha256": "9517b69388c0523d1e1a0af7add247b286c0f5564c1f0e0b6739afe187fc64a6",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.36487",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Amy Xin et al., arXiv:2611.36487",
+   "attributionUrl": "https://arxiv.org/abs/2611.36487",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

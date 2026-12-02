@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.03617",
+ "ids": {
+  "arxiv": "2611.03617"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/88/8816e96c31a573a527873d024d90eb77619c94e83cb44270af3e4751cb793a3b.jpg",
+   "hosted": true,
+   "sha256": "8816e96c31a573a527873d024d90eb77619c94e83cb44270af3e4751cb793a3b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.03617",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Arda Uzunoglu et al., arXiv:2611.03617",
+   "attributionUrl": "https://arxiv.org/abs/2611.03617",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

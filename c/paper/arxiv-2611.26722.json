@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.26722",
+ "ids": {
+  "arxiv": "2611.26722"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/83/836e83887b3bf84a8d17831733d04a2458586e8d0c2e69af6b0e468276862dc2.jpg",
+   "hosted": true,
+   "sha256": "836e83887b3bf84a8d17831733d04a2458586e8d0c2e69af6b0e468276862dc2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.26722",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Moritz Pötzsch et al., arXiv:2611.26722",
+   "attributionUrl": "https://arxiv.org/abs/2611.26722",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

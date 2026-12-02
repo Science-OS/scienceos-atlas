@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.34067",
+ "ids": {
+  "arxiv": "2611.34067"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/60/609ccf24bdbe2f7c64ced41cc5e944af8d94ba5760630b05534d4a23d352b9e7.jpg",
+   "hosted": true,
+   "sha256": "609ccf24bdbe2f7c64ced41cc5e944af8d94ba5760630b05534d4a23d352b9e7",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.34067",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+   "attribution": "Wenting Luan et al., arXiv:2611.34067",
+   "attributionUrl": "https://arxiv.org/abs/2611.34067",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

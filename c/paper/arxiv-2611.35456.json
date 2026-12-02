@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.35456",
+ "ids": {
+  "arxiv": "2611.35456"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cb/cbb98df8f08e99276df9e3898842233c4fc7de5e2dc8fec555bbb1adb8c471c4.jpg",
+   "hosted": true,
+   "sha256": "cbb98df8f08e99276df9e3898842233c4fc7de5e2dc8fec555bbb1adb8c471c4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.35456",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ahmadreza Jeddi et al., arXiv:2611.35456",
+   "attributionUrl": "https://arxiv.org/abs/2611.35456",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

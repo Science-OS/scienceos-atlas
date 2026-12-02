@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.33474",
+ "ids": {
+  "arxiv": "2611.33474"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5c/5c775cbfcdde2d27e8173926f8c944684213412142cdebd01e4d69bf5a8d164c.jpg",
+   "hosted": true,
+   "sha256": "5c775cbfcdde2d27e8173926f8c944684213412142cdebd01e4d69bf5a8d164c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.33474",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zhi Yang et al., arXiv:2611.33474",
+   "attributionUrl": "https://arxiv.org/abs/2611.33474",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37090",
+ "ids": {
+  "arxiv": "2611.37090"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f1/f1fe354d2ef77cedf1f6205e573dc105a41a5256228284f073eb178e0d98230e.jpg",
+   "hosted": true,
+   "sha256": "f1fe354d2ef77cedf1f6205e573dc105a41a5256228284f073eb178e0d98230e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37090",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mingju Gao et al., arXiv:2611.37090",
+   "attributionUrl": "https://arxiv.org/abs/2611.37090",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.34785",
+ "ids": {
+  "arxiv": "2611.34785"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f6/f60b0631da4848f88dc1c5be689cb2891c8c2a64f0f9d5d98f89af5b95cf7a82.jpg",
+   "hosted": true,
+   "sha256": "f60b0631da4848f88dc1c5be689cb2891c8c2a64f0f9d5d98f89af5b95cf7a82",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.34785",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Bich Ngoc Doan et al., arXiv:2611.34785",
+   "attributionUrl": "https://arxiv.org/abs/2611.34785",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

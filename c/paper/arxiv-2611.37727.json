@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37727",
+ "ids": {
+  "arxiv": "2611.37727"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/93/93135409842804df685e3bd7612b822ead3580dbd33bd0e52583f076f3e718d8.jpg",
+   "hosted": true,
+   "sha256": "93135409842804df685e3bd7612b822ead3580dbd33bd0e52583f076f3e718d8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37727",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ahmed Nassar et al., arXiv:2611.37727",
+   "attributionUrl": "https://arxiv.org/abs/2611.37727",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

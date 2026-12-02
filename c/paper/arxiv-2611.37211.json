@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.37211",
+ "ids": {
+  "arxiv": "2611.37211"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ee/ee4eb2777c5ba736c2fa78f51b3d92590e9aa994e8ac870ad04bf963b46e3957.jpg",
+   "hosted": true,
+   "sha256": "ee4eb2777c5ba736c2fa78f51b3d92590e9aa994e8ac870ad04bf963b46e3957",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.37211",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Christian Bianchi et al., arXiv:2611.37211",
+   "attributionUrl": "https://arxiv.org/abs/2611.37211",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-052bz7812",
+ "ids": {
+  "wikidata": "Q1546437",
+  "ror": "052bz7812"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6d/6d90fa4c9f165038664022419c24ed671c1222301f25e20af4c72884c89f3b9e.webp",
+   "hosted": true,
+   "sha256": "6d90fa4c9f165038664022419c24ed671c1222301f25e20af4c72884c89f3b9e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 36,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dauphine_logo_2019_-_Bleu.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Dauphine-PSL",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Dauphine_logo_2019_-_Bleu.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

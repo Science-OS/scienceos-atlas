@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-012zs8222",
+ "ids": {
+  "wikidata": "Q1780816",
+  "ror": "012zs8222"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a3/a36ac9de7322a07d091631a10367e4f970464a550195d870aadd8fd9fce1c467.webp",
+   "hosted": true,
+   "sha256": "a36ac9de7322a07d091631a10367e4f970464a550195d870aadd8fd9fce1c467",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 181,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albany_Great_Danes_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Albany_Great_Danes_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}

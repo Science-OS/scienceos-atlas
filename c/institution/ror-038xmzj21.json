@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-038xmzj21",
+ "ids": {
+  "ror": "038xmzj21"
+ },
+ "updatedAt": "2026-12-02T00:05:53Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.shanghaieasthospital.com/wp-content/uploads/2019/08/MGC-e1567006243438.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.shanghaieasthospital.com/",
+   "attributionUrl": "http://www.shanghaieasthospital.com/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-02T00:05:53Z"
+  }
+ ]
+}
