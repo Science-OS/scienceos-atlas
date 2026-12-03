@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03n86v874",
+ "ids": {
+  "ror": "03n86v874"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.zillowstatic.com/bedrock/app/uploads/sites/60/2026/06/Zillow_Logo-Mark_VizID-360x360.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.zillowgroup.com/",
+   "attributionUrl": "https://www.zillowgroup.com/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

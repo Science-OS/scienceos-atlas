@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q788091",
+ "ids": {
+  "wikidata": "Q788091",
+  "ror": "01cby8j38"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/34/3499e684e6933f2936b8a5337851a7d6decd95032424065aa42b202d02a2d232.webp",
+   "hosted": true,
+   "sha256": "3499e684e6933f2936b8a5337851a7d6decd95032424065aa42b202d02a2d232",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_UAM.jpg",
+   "license": "Public domain",
+   "attribution": "Universidad Autónoma de Madrid",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_UAM.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04mte1k06",
+ "ids": {
+  "wikidata": "Q1437507",
+  "ror": "04mte1k06"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/30/3083ef1bde601c2542ce26e81476c1f8d7dd6595e8b0e4e818b80072c53aa92a.webp",
+   "hosted": true,
+   "sha256": "3083ef1bde601c2542ce26e81476c1f8d7dd6595e8b0e4e818b80072c53aa92a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 40,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Research_Council_%28Canada%29_logo.svg",
+   "license": "Public domain",
+   "attribution": "Achiu31 from the English Wikipedia",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:National_Research_Council_(Canada)_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

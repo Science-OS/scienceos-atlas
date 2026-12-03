@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1321803",
+ "ids": {
+  "wikidata": "Q1321803",
+  "ror": "01hjzeq58"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/be/be47570055daea67a87e7fc2d93a1f192ddf140f1da522c05e8768b843c82318.webp",
+   "hosted": true,
+   "sha256": "be47570055daea67a87e7fc2d93a1f192ddf140f1da522c05e8768b843c82318",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 61,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiba_Univ._Logo.svg",
+   "license": "Public domain",
+   "attribution": "国立大学法人 千葉大学",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Chiba_Univ._Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

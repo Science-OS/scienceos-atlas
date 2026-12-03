@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00mxe0976",
+ "ids": {
+  "wikidata": "Q7826496",
+  "ror": "00mxe0976"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.torontorehabfoundation.com/img/icon-192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.torontorehabfoundation.com/",
+   "attributionUrl": "http://www.torontorehabfoundation.com/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3671573",
+ "ids": {
+  "wikidata": "Q3671573",
+  "ror": "041jyzp61"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5b/5b83e846c2c01a4091b75bbdfd72676360bc666c0fb86684247bd93a894aedef.webp",
+   "hosted": true,
+   "sha256": "5b83e846c2c01a4091b75bbdfd72676360bc666c0fb86684247bd93a894aedef",
+   "mime": "image/webp",
+   "width": 122,
+   "height": 143,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yyulogo.png",
+   "license": "Public domain",
+   "attribution": "www.yyu.edu.tr",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Yyulogo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

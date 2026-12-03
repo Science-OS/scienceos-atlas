@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.35793",
+ "ids": {
+  "arxiv": "2611.35793"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5e/5e673a5ef0a94d5b24bbb94987043cd25bcb23ba50881a2567459cd08c1a852d.jpg",
+   "hosted": true,
+   "sha256": "5e673a5ef0a94d5b24bbb94987043cd25bcb23ba50881a2567459cd08c1a852d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.35793",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mingzhe Ye et al., arXiv:2611.35793",
+   "attributionUrl": "https://arxiv.org/abs/2611.35793",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

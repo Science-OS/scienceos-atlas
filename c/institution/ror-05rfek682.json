@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05rfek682",
+ "ids": {
+  "wikidata": "Q7074025",
+  "ror": "05rfek682"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fmydoctor.kaiserpermanente.org%2Fncal%2Ffacilities%2Fregion%2Feastbay%2Farea_master%2Fabout_us%2Foakland%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://mydoctor.kaiserpermanente.org/ncal/facilities/region/eastbay/area_master/about_us/oakland/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

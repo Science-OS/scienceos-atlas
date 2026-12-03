@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-7833-1983",
+ "ids": {
+  "orcid": "0000-0001-7833-1983",
+  "wikidata": "Q125397057",
+  "openalex": "A5031809940",
+  "github": "timrudner"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/timrudner.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @timrudner",
+   "attributionUrl": "https://github.com/timrudner",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

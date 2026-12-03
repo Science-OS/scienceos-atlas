@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02c5z9p32",
+ "ids": {
+  "wikidata": "Q452726",
+  "ror": "02c5z9p32"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fa/fa0abc822f453c40d26fa300fa03d095fbd6088ffb072422732bcb1ece5bbc35.webp",
+   "hosted": true,
+   "sha256": "fa0abc822f453c40d26fa300fa03d095fbd6088ffb072422732bcb1ece5bbc35",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 113,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Forvia_Hella_Logo_2022.svg",
+   "license": "Public domain",
+   "attribution": "Hella GmbH & Co. KGaA",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Forvia_Hella_Logo_2022.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

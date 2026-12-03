@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q20718",
+ "ids": {
+  "wikidata": "Q20718",
+  "ror": "020m7t761"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7a/7adaaf5975ecfbe7c816a999737ec33d5f97a4411b4b7e4588472f7633a4e646.webp",
+   "hosted": true,
+   "sha256": "7adaaf5975ecfbe7c816a999737ec33d5f97a4411b4b7e4588472f7633a4e646",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 40,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_wordmark.svg",
+   "license": "Public domain",
+   "attribution": "Samsung",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

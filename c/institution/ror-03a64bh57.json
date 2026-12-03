@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03a64bh57",
+ "ids": {
+  "wikidata": "Q1248821",
+  "ror": "03a64bh57"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/60/60cf1a8325a0d751f062810b34b52d11dbc1b0edc7a415085ed1be04360f957e.webp",
+   "hosted": true,
+   "sha256": "60cf1a8325a0d751f062810b34b52d11dbc1b0edc7a415085ed1be04360f957e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 88,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_UniCT.svg",
+   "license": "Public domain",
+   "attribution": "University of Catania",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_UniCT.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

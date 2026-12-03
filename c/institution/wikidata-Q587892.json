@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q587892",
+ "ids": {
+  "wikidata": "Q587892",
+  "ror": "0082wq496"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/df/dfcff34d67125e340fbb5d944185b50e0dd9e1f6fefdfa6b6feb707ab4a53056.webp",
+   "hosted": true,
+   "sha256": "dfcff34d67125e340fbb5d944185b50e0dd9e1f6fefdfa6b6feb707ab4a53056",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 82,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SALUD_Logo_%282024%29.png",
+   "license": "Public domain",
+   "attribution": "Gobierno de México",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:SALUD_Logo_(2024).png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

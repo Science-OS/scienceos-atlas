@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q578326",
+ "ids": {
+  "wikidata": "Q578326",
+  "ror": "05n3dz165"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.jyu.fi/themes/custom/jyu/images/icons/favicons/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.jyu.fi",
+   "attributionUrl": "https://www.jyu.fi",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}

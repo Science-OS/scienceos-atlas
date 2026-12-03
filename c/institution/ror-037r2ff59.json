@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-037r2ff59",
+ "ids": {
+  "wikidata": "Q744149",
+  "ror": "037r2ff59"
+ },
+ "updatedAt": "2026-12-03T05:24:10Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/48/483fdae1d8e16fe1099a37e05d4497561cb760cc19119b13f28c3a5c7f0c58c8.webp",
+   "hosted": true,
+   "sha256": "483fdae1d8e16fe1099a37e05d4497561cb760cc19119b13f28c3a5c7f0c58c8",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wells_Fargo_Logo_%282020%29.svg",
+   "license": "Public domain",
+   "attribution": "Wells Fargo",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Wells_Fargo_Logo_(2020).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-03T05:24:10Z"
+  }
+ ]
+}
