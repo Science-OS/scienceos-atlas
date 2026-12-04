@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06293",
+ "ids": {
+  "arxiv": "2612.06293"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f4/f47494639c3ad16e9f402bc8656c71c7b3d915b3e696e1a52544e7b9765d073c.jpg",
+   "hosted": true,
+   "sha256": "f47494639c3ad16e9f402bc8656c71c7b3d915b3e696e1a52544e7b9765d073c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06293",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Saman Motamed et al., arXiv:2612.06293",
+   "attributionUrl": "https://arxiv.org/abs/2612.06293",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

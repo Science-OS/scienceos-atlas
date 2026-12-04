@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04haebc03",
+ "ids": {
+  "wikidata": "Q1895354",
+  "ror": "04haebc03"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1d/1d6fdd2eddaa4f7cc187eb84aa3c276bb17fa76f3c7b9bea947b61a6a3862a29.webp",
+   "hosted": true,
+   "sha256": "1d6fdd2eddaa4f7cc187eb84aa3c276bb17fa76f3c7b9bea947b61a6a3862a29",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 148,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial_University_of_Newfoundland_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Memorial_University_of_Newfoundland_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

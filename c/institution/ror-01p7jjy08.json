@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01p7jjy08",
+ "ids": {
+  "wikidata": "Q734774",
+  "ror": "01p7jjy08"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.slu.edu/ico/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.slu.edu/",
+   "attributionUrl": "https://www.slu.edu/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02napvw46",
+ "ids": {
+  "wikidata": "Q5461457",
+  "ror": "02napvw46"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ihmc.us/favicon-196x196.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.ihmc.us/",
+   "attributionUrl": "http://www.ihmc.us/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

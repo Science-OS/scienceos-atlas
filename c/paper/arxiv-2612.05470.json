@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05470",
+ "ids": {
+  "arxiv": "2612.05470"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3d/3d83a1c72329eca91e80b68106e792577fa8de723c872f6fc20e5e174e2f1053.jpg",
+   "hosted": true,
+   "sha256": "3d83a1c72329eca91e80b68106e792577fa8de723c872f6fc20e5e174e2f1053",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05470",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ikjun Choi et al., arXiv:2612.05470",
+   "attributionUrl": "https://arxiv.org/abs/2612.05470",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

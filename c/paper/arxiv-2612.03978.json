@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.03978",
+ "ids": {
+  "arxiv": "2612.03978"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c4b5af2ad63d14afd9f22a1220c2d012e9c25093879fd4d05e889e8c410d8199.jpg",
+   "hosted": true,
+   "sha256": "c4b5af2ad63d14afd9f22a1220c2d012e9c25093879fd4d05e889e8c410d8199",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.03978",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Kai Zhu et al., arXiv:2612.03978",
+   "attributionUrl": "https://arxiv.org/abs/2612.03978",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

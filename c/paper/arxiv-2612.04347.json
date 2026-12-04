@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04347",
+ "ids": {
+  "arxiv": "2612.04347"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/75/75ccc0b3e9e5940d382118a3799d2bbf62d7fa51253a8ece26687a2890688d88.jpg",
+   "hosted": true,
+   "sha256": "75ccc0b3e9e5940d382118a3799d2bbf62d7fa51253a8ece26687a2890688d88",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04347",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Duochao Shi et al., arXiv:2612.04347",
+   "attributionUrl": "https://arxiv.org/abs/2612.04347",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

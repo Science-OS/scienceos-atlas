@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04772",
+ "ids": {
+  "arxiv": "2612.04772"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ad/ad6efcb9606cdca0ac5b53c63b30a90abbb8a4b382dcae4a0ef2765d9d5b6a81.jpg",
+   "hosted": true,
+   "sha256": "ad6efcb9606cdca0ac5b53c63b30a90abbb8a4b382dcae4a0ef2765d9d5b6a81",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04772",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mahalakshmi Sabanayagam et al., arXiv:2612.04772",
+   "attributionUrl": "https://arxiv.org/abs/2612.04772",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

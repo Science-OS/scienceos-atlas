@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05980",
+ "ids": {
+  "arxiv": "2612.05980"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/eb/eb2168f116847a0f9660b033a20d485da26b07cf552ac464c6f52ebe2102b53d.jpg",
+   "hosted": true,
+   "sha256": "eb2168f116847a0f9660b033a20d485da26b07cf552ac464c6f52ebe2102b53d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05980",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hamza Ruzayqat et al., arXiv:2612.05980",
+   "attributionUrl": "https://arxiv.org/abs/2612.05980",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

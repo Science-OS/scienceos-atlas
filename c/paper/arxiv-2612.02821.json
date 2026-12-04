@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02821",
+ "ids": {
+  "arxiv": "2612.02821"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e3/e33c1bd5e359c10c785fc51938e102ddb54afa408a13fb496e289187a2b55f55.jpg",
+   "hosted": true,
+   "sha256": "e33c1bd5e359c10c785fc51938e102ddb54afa408a13fb496e289187a2b55f55",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02821",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zijian Chen et al., arXiv:2612.02821",
+   "attributionUrl": "https://arxiv.org/abs/2612.02821",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

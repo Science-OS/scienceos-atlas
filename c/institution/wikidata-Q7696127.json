@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q7696127",
+ "ids": {
+  "wikidata": "Q7696127",
+  "ror": "00a1gne75"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1d/1d61eb7d33df4463d7b1600e4d1119ece061c86f01cffc9d56a36f2d381648d4.webp",
+   "hosted": true,
+   "sha256": "1d61eb7d33df4463d7b1600e4d1119ece061c86f01cffc9d56a36f2d381648d4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 60,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Teledyne_logo.svg",
+   "license": "Public domain",
+   "attribution": "Teledyne Technologies Inc.",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Teledyne_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

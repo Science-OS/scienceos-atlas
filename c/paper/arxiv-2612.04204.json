@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04204",
+ "ids": {
+  "arxiv": "2612.04204"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d1/d186287a656233d4a782c637ea1d923ee4ca95a3a0d2dee34123395f65ba26ef.jpg",
+   "hosted": true,
+   "sha256": "d186287a656233d4a782c637ea1d923ee4ca95a3a0d2dee34123395f65ba26ef",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04204",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Taha Koleilat et al., arXiv:2612.04204",
+   "attributionUrl": "https://arxiv.org/abs/2612.04204",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

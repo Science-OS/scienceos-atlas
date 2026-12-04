@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05439",
+ "ids": {
+  "arxiv": "2612.05439"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/13/130a4ed8569f303552eb8b5d230679f5b5ec9381c1e7c6f4a600f00e7463c2b7.jpg",
+   "hosted": true,
+   "sha256": "130a4ed8569f303552eb8b5d230679f5b5ec9381c1e7c6f4a600f00e7463c2b7",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05439",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lan Luo et al., arXiv:2612.05439",
+   "attributionUrl": "https://arxiv.org/abs/2612.05439",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

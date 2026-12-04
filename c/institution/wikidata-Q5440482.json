@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5440482",
+ "ids": {
+  "wikidata": "Q5440482",
+  "ror": "00qdc6m37"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ca/ca3c17be5265551760b42dcc1ce05c9029e36c24c6a54c23e9b73e01a3f54711.webp",
+   "hosted": true,
+   "sha256": "ca3c17be5265551760b42dcc1ce05c9029e36c24c6a54c23e9b73e01a3f54711",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 187,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logomarca_UFSCAR.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logomarca_UFSCAR.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

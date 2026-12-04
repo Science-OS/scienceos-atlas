@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05310",
+ "ids": {
+  "arxiv": "2612.05310"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d8/d8d240bcbb02855f5e11057143e90308590cea56b533226fa86f38d70cce1c59.jpg",
+   "hosted": true,
+   "sha256": "d8d240bcbb02855f5e11057143e90308590cea56b533226fa86f38d70cce1c59",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05310",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yu-Chia Lin, arXiv:2612.05310",
+   "attributionUrl": "https://arxiv.org/abs/2612.05310",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

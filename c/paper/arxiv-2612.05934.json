@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05934",
+ "ids": {
+  "arxiv": "2612.05934"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/af/afe72c0eaebf6648fa310809b15df38590ed5c8955a846b29cd88c5194182eeb.jpg",
+   "hosted": true,
+   "sha256": "afe72c0eaebf6648fa310809b15df38590ed5c8955a846b29cd88c5194182eeb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05934",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tamal K. Dey et al., arXiv:2612.05934",
+   "attributionUrl": "https://arxiv.org/abs/2612.05934",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

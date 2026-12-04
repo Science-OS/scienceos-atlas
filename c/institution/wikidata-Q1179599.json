@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1179599",
+ "ids": {
+  "wikidata": "Q1179599",
+  "ror": "02mks6v46"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6e/6e0360a954f620e54ea243cd5d3e0486885c706a48ff80306009e5c3a8f18cc2.webp",
+   "hosted": true,
+   "sha256": "6e0360a954f620e54ea243cd5d3e0486885c706a48ff80306009e5c3a8f18cc2",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 72,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Depauw_univ_textlogo.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Depauw_univ_textlogo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

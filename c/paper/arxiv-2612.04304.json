@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04304",
+ "ids": {
+  "arxiv": "2612.04304"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4f/4f1d2df60a36d9cdbb933c88fcbb10326cb4219ab93350572f271caef34086f4.jpg",
+   "hosted": true,
+   "sha256": "4f1d2df60a36d9cdbb933c88fcbb10326cb4219ab93350572f271caef34086f4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04304",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Saar Shoer et al., arXiv:2612.04304",
+   "attributionUrl": "https://arxiv.org/abs/2612.04304",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.03411",
+ "ids": {
+  "arxiv": "2612.03411"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ac/aca40689adfa26f37e14a57e8f192a67ad3dfbbca9b507e542b0bbb3d3c88b9f.jpg",
+   "hosted": true,
+   "sha256": "aca40689adfa26f37e14a57e8f192a67ad3dfbbca9b507e542b0bbb3d3c88b9f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.03411",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chuanrui Zhang et al., arXiv:2612.03411",
+   "attributionUrl": "https://arxiv.org/abs/2612.03411",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

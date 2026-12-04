@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06030",
+ "ids": {
+  "arxiv": "2612.06030"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/64/64450d7ba174673cc7017890baa5fbe9aa89f23b8fe0d86f1b5222e655fe6ba2.jpg",
+   "hosted": true,
+   "sha256": "64450d7ba174673cc7017890baa5fbe9aa89f23b8fe0d86f1b5222e655fe6ba2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06030",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Anne Gierich et al., arXiv:2612.06030",
+   "attributionUrl": "https://arxiv.org/abs/2612.06030",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

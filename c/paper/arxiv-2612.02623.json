@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02623",
+ "ids": {
+  "arxiv": "2612.02623"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8e/8ea55ecbe46a164670cf9371809cd7bd74afe2e12488aadf7dbdf8650d16b6f4.jpg",
+   "hosted": true,
+   "sha256": "8ea55ecbe46a164670cf9371809cd7bd74afe2e12488aadf7dbdf8650d16b6f4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02623",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zonglin Lyu et al., arXiv:2612.02623",
+   "attributionUrl": "https://arxiv.org/abs/2612.02623",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

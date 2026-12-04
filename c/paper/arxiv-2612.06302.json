@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06302",
+ "ids": {
+  "arxiv": "2612.06302"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/92/92c88964309efa528ab7d816981335fd6decde070265d3feb9cc38c32915c4c4.jpg",
+   "hosted": true,
+   "sha256": "92c88964309efa528ab7d816981335fd6decde070265d3feb9cc38c32915c4c4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06302",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Maya Vishnevsky et al., arXiv:2612.06302",
+   "attributionUrl": "https://arxiv.org/abs/2612.06302",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

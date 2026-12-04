@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01xcepn55",
+ "ids": {
+  "wikidata": "Q156238",
+  "ror": "01xcepn55"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7f/7f20cb466746aa4e6466afc90b50e332dc86356fb904b529ca265f45a412122e.webp",
+   "hosted": true,
+   "sha256": "7f20cb466746aa4e6466afc90b50e332dc86356fb904b529ca265f45a412122e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 49,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Exxon_Mobil_Logo.svg",
+   "license": "Public domain",
+   "attribution": "The original uploader was KUsam at English Wikipedia .",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Exxon_Mobil_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

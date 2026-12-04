@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-0018qct18",
+ "ids": {
+  "ror": "0018qct18"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://web.nlp.gov.ph/wp-content/themes/yootheme/vendor/yootheme/theme-wordpress/assets/images/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://web.nlp.gov.ph/nlp/",
+   "attributionUrl": "http://web.nlp.gov.ph/nlp/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

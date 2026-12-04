@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01w6wtk13",
+ "ids": {
+  "wikidata": "Q1151045",
+  "ror": "01w6wtk13"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.shizuoka.ac.jp/common/images/favicon/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.shizuoka.ac.jp/",
+   "attributionUrl": "http://www.shizuoka.ac.jp/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

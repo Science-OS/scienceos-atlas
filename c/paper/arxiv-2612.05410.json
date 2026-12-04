@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05410",
+ "ids": {
+  "arxiv": "2612.05410"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8c/8ceb3b66a8f15779137dfe0e7029eb94db6229597bfe296adc52063366ac4ce5.jpg",
+   "hosted": true,
+   "sha256": "8ceb3b66a8f15779137dfe0e7029eb94db6229597bfe296adc52063366ac4ce5",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05410",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Bagzhan Karl, arXiv:2612.05410",
+   "attributionUrl": "https://arxiv.org/abs/2612.05410",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

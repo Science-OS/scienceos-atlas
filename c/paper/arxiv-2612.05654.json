@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05654",
+ "ids": {
+  "arxiv": "2612.05654"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/02/0211f75d5c8a1e0374ec64c071f01b1d13a1b2d93905ba7f5a36a4b9c06edc75.jpg",
+   "hosted": true,
+   "sha256": "0211f75d5c8a1e0374ec64c071f01b1d13a1b2d93905ba7f5a36a4b9c06edc75",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05654",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wei Qiang et al., arXiv:2612.05654",
+   "attributionUrl": "https://arxiv.org/abs/2612.05654",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}

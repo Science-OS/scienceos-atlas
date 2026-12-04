@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06230",
+ "ids": {
+  "arxiv": "2612.06230"
+ },
+ "updatedAt": "2026-12-04T06:10:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/55/55072c1093d35dcf6d6aad7d33b6691cdb5269c8e3fd902cc8948c5a2c3c7f83.jpg",
+   "hosted": true,
+   "sha256": "55072c1093d35dcf6d6aad7d33b6691cdb5269c8e3fd902cc8948c5a2c3c7f83",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06230",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Arnab Auddy et al., arXiv:2612.06230",
+   "attributionUrl": "https://arxiv.org/abs/2612.06230",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-04T06:10:19Z"
+  }
+ ]
+}
