@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.00140",
+ "ids": {
+  "arxiv": "2612.00140"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/41/412f3a05bb289ee75768f71dcffbd0b3ef152ae5386b57e8be23503915ef3540.jpg",
+   "hosted": true,
+   "sha256": "412f3a05bb289ee75768f71dcffbd0b3ef152ae5386b57e8be23503915ef3540",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.00140",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mingrui Wu et al., arXiv:2612.00140",
+   "attributionUrl": "https://arxiv.org/abs/2612.00140",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

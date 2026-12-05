@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06254",
+ "ids": {
+  "arxiv": "2612.06254"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/51/51cb00b87693f0a874bca41cb67204bc0cafba8cf4e61b0fe1a16747842f199e.jpg",
+   "hosted": true,
+   "sha256": "51cb00b87693f0a874bca41cb67204bc0cafba8cf4e61b0fe1a16747842f199e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06254",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Michele Papucci et al., arXiv:2612.06254",
+   "attributionUrl": "https://arxiv.org/abs/2612.06254",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

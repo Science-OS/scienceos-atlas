@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06318",
+ "ids": {
+  "arxiv": "2612.06318"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/13/138d45dc0a2af417e119203b92d17c061d696e4a6e42abb7d3b6eb97bb7136ce.jpg",
+   "hosted": true,
+   "sha256": "138d45dc0a2af417e119203b92d17c061d696e4a6e42abb7d3b6eb97bb7136ce",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06318",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mian-Heng Shan et al., arXiv:2612.06318",
+   "attributionUrl": "https://arxiv.org/abs/2612.06318",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

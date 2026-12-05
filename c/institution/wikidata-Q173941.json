@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q173941",
+ "ids": {
+  "wikidata": "Q173941",
+  "ror": "0269t5q92"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fd/fd9d6768aaa2c979fa891c22990263e2afef8d1eb64152f23434f9c8dbd947b7.webp",
+   "hosted": true,
+   "sha256": "fd9d6768aaa2c979fa891c22990263e2afef8d1eb64152f23434f9c8dbd947b7",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 38,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Electronic_Arts_2020.svg",
+   "license": "Public domain",
+   "attribution": "Electronic Arts - Skylight Collective",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Electronic_Arts_2020.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

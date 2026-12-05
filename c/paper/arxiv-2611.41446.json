@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.41446",
+ "ids": {
+  "arxiv": "2611.41446"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8e/8ec69751297bff0520aa1ce688dabbe1bff98dbc096f7827e7377110721f3396.jpg",
+   "hosted": true,
+   "sha256": "8ec69751297bff0520aa1ce688dabbe1bff98dbc096f7827e7377110721f3396",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.41446",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Daehyeon Choi et al., arXiv:2611.41446",
+   "attributionUrl": "https://arxiv.org/abs/2611.41446",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

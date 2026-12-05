@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.01153",
+ "ids": {
+  "arxiv": "2612.01153"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/82/82865b985c267145c3f8217998b699cd0a2660493d212c4023776c82ecddb1aa.jpg",
+   "hosted": true,
+   "sha256": "82865b985c267145c3f8217998b699cd0a2660493d212c4023776c82ecddb1aa",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.01153",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Heng-Zhuang Li et al., arXiv:2612.01153",
+   "attributionUrl": "https://arxiv.org/abs/2612.01153",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

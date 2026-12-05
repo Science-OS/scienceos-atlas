@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.41862",
+ "ids": {
+  "arxiv": "2611.41862"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2f/2f64b7b4a3b4804d0db231333526119348009fc74ec46b1104331729212dfc0d.jpg",
+   "hosted": true,
+   "sha256": "2f64b7b4a3b4804d0db231333526119348009fc74ec46b1104331729212dfc0d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.41862",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Milad Aghajohari et al., arXiv:2611.41862",
+   "attributionUrl": "https://arxiv.org/abs/2611.41862",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

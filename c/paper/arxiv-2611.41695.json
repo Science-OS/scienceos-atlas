@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.41695",
+ "ids": {
+  "arxiv": "2611.41695"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/28/28cc53b0a8cdd833736121c685505a19e6996120eaf73b405dffbc7cfd865744.jpg",
+   "hosted": true,
+   "sha256": "28cc53b0a8cdd833736121c685505a19e6996120eaf73b405dffbc7cfd865744",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.41695",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Runyu Chen et al., arXiv:2611.41695",
+   "attributionUrl": "https://arxiv.org/abs/2611.41695",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

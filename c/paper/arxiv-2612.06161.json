@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06161",
+ "ids": {
+  "arxiv": "2612.06161"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8a/8a02bfaeead047c0bcd37092c3fc4bc3f65f3a36e299df006739ce4e16ed8fdd.jpg",
+   "hosted": true,
+   "sha256": "8a02bfaeead047c0bcd37092c3fc4bc3f65f3a36e299df006739ce4e16ed8fdd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06161",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jonathan Liu et al., arXiv:2612.06161",
+   "attributionUrl": "https://arxiv.org/abs/2612.06161",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

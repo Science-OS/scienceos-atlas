@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-012vbss82",
+ "ids": {
+  "ror": "012vbss82"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://cdn.prod.website-files.com/66239f0441b09824acb92c75/671b6f6054736f752438334f_Positive.jpg",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.primeintellect.ai",
+   "attributionUrl": "https://www.primeintellect.ai",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

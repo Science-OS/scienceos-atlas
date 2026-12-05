@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06314",
+ "ids": {
+  "arxiv": "2612.06314"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9e/9edc67ea30bcba3615b3a397eabf71a75564a5196c67733851abdc32ce1937aa.jpg",
+   "hosted": true,
+   "sha256": "9edc67ea30bcba3615b3a397eabf71a75564a5196c67733851abdc32ce1937aa",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06314",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yusuf Dalva et al., arXiv:2612.06314",
+   "attributionUrl": "https://arxiv.org/abs/2612.06314",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

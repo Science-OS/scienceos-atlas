@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.40240",
+ "ids": {
+  "arxiv": "2611.40240"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/12/125261c126882344ce5b261263debfa4589b0ee9f45c8350af48d24c19a458e6.jpg",
+   "hosted": true,
+   "sha256": "125261c126882344ce5b261263debfa4589b0ee9f45c8350af48d24c19a458e6",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.40240",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Umberto Tomasini et al., arXiv:2611.40240",
+   "attributionUrl": "https://arxiv.org/abs/2611.40240",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

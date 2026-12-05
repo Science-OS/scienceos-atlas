@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.38800",
+ "ids": {
+  "arxiv": "2611.38800"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a2/a2946a7ec36a65fa823fddb4154bd6a936dba9bcd14d756e56d813d46d8473fa.jpg",
+   "hosted": true,
+   "sha256": "a2946a7ec36a65fa823fddb4154bd6a936dba9bcd14d756e56d813d46d8473fa",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.38800",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Pengfei Zhou et al., arXiv:2611.38800",
+   "attributionUrl": "https://arxiv.org/abs/2611.38800",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

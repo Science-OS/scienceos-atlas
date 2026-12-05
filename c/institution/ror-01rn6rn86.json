@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01rn6rn86",
+ "ids": {
+  "ror": "01rn6rn86"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.paloaltonetworks.com/etc/clientlibs/pan/img/favicons2020/favicon-194x194.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.paloaltonetworks.com/",
+   "attributionUrl": "https://www.paloaltonetworks.com/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

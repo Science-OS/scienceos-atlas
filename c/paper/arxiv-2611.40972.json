@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.40972",
+ "ids": {
+  "arxiv": "2611.40972"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/25/254c157c8d7cb9fb5e7eaf81de85c179380eef54f062636dedf68c6ff5faff0f.jpg",
+   "hosted": true,
+   "sha256": "254c157c8d7cb9fb5e7eaf81de85c179380eef54f062636dedf68c6ff5faff0f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.40972",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yi Wang et al., arXiv:2611.40972",
+   "attributionUrl": "https://arxiv.org/abs/2611.40972",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

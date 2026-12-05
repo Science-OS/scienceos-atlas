@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02425",
+ "ids": {
+  "arxiv": "2612.02425"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cc/ccdcebb5ef0aac645a054830224088a2b281f67a6a5bade58f88da796b732b26.jpg",
+   "hosted": true,
+   "sha256": "ccdcebb5ef0aac645a054830224088a2b281f67a6a5bade58f88da796b732b26",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02425",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Prateek Humane et al., arXiv:2612.02425",
+   "attributionUrl": "https://arxiv.org/abs/2612.02425",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

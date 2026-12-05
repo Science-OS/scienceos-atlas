@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.01514",
+ "ids": {
+  "arxiv": "2612.01514"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/37/37aded26eec75b0fa3898a5cd36caff7b7348307c8aa58dc6db99c913378d19c.jpg",
+   "hosted": true,
+   "sha256": "37aded26eec75b0fa3898a5cd36caff7b7348307c8aa58dc6db99c913378d19c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.01514",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "George Kaissis et al., arXiv:2612.01514",
+   "attributionUrl": "https://arxiv.org/abs/2612.01514",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

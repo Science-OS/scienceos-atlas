@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.40699",
+ "ids": {
+  "arxiv": "2611.40699"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/59/59844beec5916be2be95588bb10f12ff09ab036550a3b57c52ab9428af8a52c2.jpg",
+   "hosted": true,
+   "sha256": "59844beec5916be2be95588bb10f12ff09ab036550a3b57c52ab9428af8a52c2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.40699",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Guanzhou Lan et al., arXiv:2611.40699",
+   "attributionUrl": "https://arxiv.org/abs/2611.40699",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

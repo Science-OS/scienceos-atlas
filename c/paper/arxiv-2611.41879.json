@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.41879",
+ "ids": {
+  "arxiv": "2611.41879"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e6/e67c977423e3463e7f2050b9487d334334ec262258db1498707b753ae59a5a57.jpg",
+   "hosted": true,
+   "sha256": "e67c977423e3463e7f2050b9487d334334ec262258db1498707b753ae59a5a57",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.41879",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Dong Chen et al., arXiv:2611.41879",
+   "attributionUrl": "https://arxiv.org/abs/2611.41879",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

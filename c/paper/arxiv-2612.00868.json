@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.00868",
+ "ids": {
+  "arxiv": "2612.00868"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2f/2f80eb19afddcd2833681ddb922237d0bcd7cb8961ec9c0389a0164079d3219a.jpg",
+   "hosted": true,
+   "sha256": "2f80eb19afddcd2833681ddb922237d0bcd7cb8961ec9c0389a0164079d3219a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.00868",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Siqiao Xue et al., arXiv:2612.00868",
+   "attributionUrl": "https://arxiv.org/abs/2612.00868",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

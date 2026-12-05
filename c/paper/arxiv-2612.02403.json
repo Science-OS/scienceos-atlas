@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02403",
+ "ids": {
+  "arxiv": "2612.02403"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/58/589a47d719b51ce9b1ff39380d4d981cf6e66c89eb625530e4c1be955097e666.jpg",
+   "hosted": true,
+   "sha256": "589a47d719b51ce9b1ff39380d4d981cf6e66c89eb625530e4c1be955097e666",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02403",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jinfa Huang et al., arXiv:2612.02403",
+   "attributionUrl": "https://arxiv.org/abs/2612.02403",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

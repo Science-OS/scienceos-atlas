@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.00565",
+ "ids": {
+  "arxiv": "2612.00565"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/02/026d5cde33054a3884f8bca8ada086dcb32471bc52e7a274d9a16f702e8e65de.jpg",
+   "hosted": true,
+   "sha256": "026d5cde33054a3884f8bca8ada086dcb32471bc52e7a274d9a16f702e8e65de",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.00565",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Vikash Singh et al., arXiv:2612.00565",
+   "attributionUrl": "https://arxiv.org/abs/2612.00565",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

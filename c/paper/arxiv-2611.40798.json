@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.40798",
+ "ids": {
+  "arxiv": "2611.40798"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/14/14f6227f46164f56eae932725c7b21c8aea943da5d09a5092ade1a0eeb8c73fe.jpg",
+   "hosted": true,
+   "sha256": "14f6227f46164f56eae932725c7b21c8aea943da5d09a5092ade1a0eeb8c73fe",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.40798",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lian Fu et al., arXiv:2611.40798",
+   "attributionUrl": "https://arxiv.org/abs/2611.40798",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

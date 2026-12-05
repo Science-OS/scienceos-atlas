@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02012",
+ "ids": {
+  "arxiv": "2612.02012"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/41/41aa2910141834162af7bbea76de062a27ee9508f49b834164997f5fcd5fd813.jpg",
+   "hosted": true,
+   "sha256": "41aa2910141834162af7bbea76de062a27ee9508f49b834164997f5fcd5fd813",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02012",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kaining Ying et al., arXiv:2612.02012",
+   "attributionUrl": "https://arxiv.org/abs/2612.02012",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

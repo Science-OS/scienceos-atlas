@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.01501",
+ "ids": {
+  "arxiv": "2612.01501"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ef/eff1c1cc2b0dcfaa66b120aa86baaa8990d26ca990cc1ca7a65984b5a9078224.jpg",
+   "hosted": true,
+   "sha256": "eff1c1cc2b0dcfaa66b120aa86baaa8990d26ca990cc1ca7a65984b5a9078224",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.01501",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Junpeng Jing et al., arXiv:2612.01501",
+   "attributionUrl": "https://arxiv.org/abs/2612.01501",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

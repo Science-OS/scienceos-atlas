@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02426",
+ "ids": {
+  "arxiv": "2612.02426"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/20/200f9c96c4ee41feb95d2055f3f943346e9ada34c4206946f6f4079894251711.jpg",
+   "hosted": true,
+   "sha256": "200f9c96c4ee41feb95d2055f3f943346e9ada34c4206946f6f4079894251711",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02426",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Devroop Kar et al., arXiv:2612.02426",
+   "attributionUrl": "https://arxiv.org/abs/2612.02426",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

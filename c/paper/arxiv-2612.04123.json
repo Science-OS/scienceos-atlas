@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04123",
+ "ids": {
+  "arxiv": "2612.04123"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/69/69b4622be4b77bdbca0fab09ff6c8f67bc2093200fb060aa5ac5eb2f9f101c1b.jpg",
+   "hosted": true,
+   "sha256": "69b4622be4b77bdbca0fab09ff6c8f67bc2093200fb060aa5ac5eb2f9f101c1b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04123",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Francesco Ortame et al., arXiv:2612.04123",
+   "attributionUrl": "https://arxiv.org/abs/2612.04123",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

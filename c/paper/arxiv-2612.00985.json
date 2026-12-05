@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.00985",
+ "ids": {
+  "arxiv": "2612.00985"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3b/3b0644dcb43c66d510bb294047cca67369830741b4694f07729ed9843fe9b559.jpg",
+   "hosted": true,
+   "sha256": "3b0644dcb43c66d510bb294047cca67369830741b4694f07729ed9843fe9b559",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.00985",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Henry Yuan, arXiv:2612.00985",
+   "attributionUrl": "https://arxiv.org/abs/2612.00985",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

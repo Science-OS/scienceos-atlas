@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.41722",
+ "ids": {
+  "arxiv": "2611.41722"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1c/1c989c6dcea2001e8e1286db32048a2c63260c0eef323e49f8f1ed267c83ff5c.jpg",
+   "hosted": true,
+   "sha256": "1c989c6dcea2001e8e1286db32048a2c63260c0eef323e49f8f1ed267c83ff5c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.41722",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+   "attribution": "Jincheng Xiong et al., arXiv:2611.41722",
+   "attributionUrl": "https://arxiv.org/abs/2611.41722",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}

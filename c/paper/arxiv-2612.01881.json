@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.01881",
+ "ids": {
+  "arxiv": "2612.01881"
+ },
+ "updatedAt": "2026-12-05T14:35:52Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a3/a380a78d404acd46237d0f218989ee741799c588bc65f4caa292727b165f6091.jpg",
+   "hosted": true,
+   "sha256": "a380a78d404acd46237d0f218989ee741799c588bc65f4caa292727b165f6091",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.01881",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Dolly Sah et al., arXiv:2612.01881",
+   "attributionUrl": "https://arxiv.org/abs/2612.01881",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-05T14:35:52Z"
+  }
+ ]
+}
