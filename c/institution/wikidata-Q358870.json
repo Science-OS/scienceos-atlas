@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q358870",
+ "ids": {
+  "wikidata": "Q358870",
+  "ror": "030j5vf66"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/33/33ecbf2f46a9e0147f8d211cbf32fb3cda7e6e342e665d997d9dd966e55a4f21.webp",
+   "hosted": true,
+   "sha256": "33ecbf2f46a9e0147f8d211cbf32fb3cda7e6e342e665d997d9dd966e55a4f21",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 112,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Statistik-Austria-Logo.svg",
+   "license": "Public domain",
+   "attribution": "Statistik Austria",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Statistik-Austria-Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

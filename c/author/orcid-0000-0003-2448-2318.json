@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0003-2448-2318",
+ "ids": {
+  "orcid": "0000-0003-2448-2318",
+  "wikidata": "Q29472684",
+  "openalex": "A5021908609"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/23/239a9d8f20bb73abb153d4f0083e51131f277bf90846e7da6f3a19892289bdb8.webp",
+   "hosted": true,
+   "sha256": "239a9d8f20bb73abb153d4f0083e51131f277bf90846e7da6f3a19892289bdb8",
+   "mime": "image/webp",
+   "width": 192,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ETH-BIB-Pollefeys%2C_Marc_%281971-%29-Portr_19969.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Giulia Marthaler",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Pollefeys,_Marc_(1971-)-Portr_19969.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

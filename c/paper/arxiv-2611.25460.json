@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.25460",
+ "ids": {
+  "arxiv": "2611.25460"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8f/8fed3ef6259a40ff70c1fff284dba95743a805e6d583bc0591bf3ed5381bae80.jpg",
+   "hosted": true,
+   "sha256": "8fed3ef6259a40ff70c1fff284dba95743a805e6d583bc0591bf3ed5381bae80",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.25460",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "LoongForge Team, arXiv:2611.25460",
+   "attributionUrl": "https://arxiv.org/abs/2611.25460",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

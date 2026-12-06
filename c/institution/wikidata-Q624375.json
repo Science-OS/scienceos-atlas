@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q624375",
+ "ids": {
+  "wikidata": "Q624375",
+  "ror": "02jfw4p72"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3c/3cc298757fc7bf53c69b820b0193b2ca90b207b47c5a1ce5aad1717740a1569c.webp",
+   "hosted": true,
+   "sha256": "3cc298757fc7bf53c69b820b0193b2ca90b207b47c5a1ce5aad1717740a1569c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 32,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CVS_Health_Logo.svg",
+   "license": "Public domain",
+   "attribution": "CVS Health",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:CVS_Health_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

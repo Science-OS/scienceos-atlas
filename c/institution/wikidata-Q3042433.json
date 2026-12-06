@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3042433",
+ "ids": {
+  "wikidata": "Q3042433",
+  "ror": "01f5wp925"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e0/e0ac06c7189db3771b58a4e15863ba1a2ed29d6c0d1833e621f63a2869bdb882.webp",
+   "hosted": true,
+   "sha256": "e0ac06c7189db3771b58a4e15863ba1a2ed29d6c0d1833e621f63a2869bdb882",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 91,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_UOC.svg",
+   "license": "Public domain",
+   "attribution": "Universitat Oberta de Catalunya",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logotipo_UOC.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

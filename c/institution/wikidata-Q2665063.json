@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2665063",
+ "ids": {
+  "wikidata": "Q2665063",
+  "ror": "00a5pe906"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.uowm.gr/wp-content/uploads/2023/05/cropped-UOWM_Logo_Gr-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.uowm.gr",
+   "attributionUrl": "https://www.uowm.gr",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

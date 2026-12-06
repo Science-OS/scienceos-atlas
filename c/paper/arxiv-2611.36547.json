@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.36547",
+ "ids": {
+  "arxiv": "2611.36547"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b6/b6af8ab84c6ec3f3477e02827a19a2f1279dffe92b2ad2c0384097ba9d79dc36.jpg",
+   "hosted": true,
+   "sha256": "b6af8ab84c6ec3f3477e02827a19a2f1279dffe92b2ad2c0384097ba9d79dc36",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.36547",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Maximilian Kleinegger et al., arXiv:2611.36547",
+   "attributionUrl": "https://arxiv.org/abs/2611.36547",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

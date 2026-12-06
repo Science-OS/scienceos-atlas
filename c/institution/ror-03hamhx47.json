@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03hamhx47",
+ "ids": {
+  "wikidata": "Q15143",
+  "ror": "03hamhx47"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7c/7ca4bed87835db6d20a35ef041e104b529bdc5ad3f8bd637153f91f862a0b792.webp",
+   "hosted": true,
+   "sha256": "7ca4bed87835db6d20a35ef041e104b529bdc5ad3f8bd637153f91f862a0b792",
+   "mime": "image/webp",
+   "width": 209,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UMass_Lowell_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of Massachusetts Lowell",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UMass_Lowell_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

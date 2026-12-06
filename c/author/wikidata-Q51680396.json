@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q51680396",
+ "ids": {
+  "orcid": "0000-0002-2239-283X",
+  "wikidata": "Q51680396",
+  "openalex": "A5030948871"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7d/7d2788e6d966b81d3d800f68663abef4e448a396171616744469a6aca79e11ae.webp",
+   "hosted": true,
+   "sha256": "7d2788e6d966b81d3d800f68663abef4e448a396171616744469a6aca79e11ae",
+   "mime": "image/webp",
+   "width": 166,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rita_Cucchiara_Rettrice_1.jpg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Lasek",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Rita_Cucchiara_Rettrice_1.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

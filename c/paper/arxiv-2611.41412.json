@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.41412",
+ "ids": {
+  "arxiv": "2611.41412"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c1/c1561a3ad440e7f317cc9b6e24f21eb347ce8989c6caeb4972f6d88647494e6b.jpg",
+   "hosted": true,
+   "sha256": "c1561a3ad440e7f317cc9b6e24f21eb347ce8989c6caeb4972f6d88647494e6b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.41412",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Guillaume Astruc et al., arXiv:2611.41412",
+   "attributionUrl": "https://arxiv.org/abs/2611.41412",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

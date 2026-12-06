@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5023936439",
+ "ids": {
+  "orcid": "0000-0001-8469-9573",
+  "wikidata": "Q107035044",
+  "openalex": "A5023936439"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a4/a4734f25dba921a81ee93002416e51fe6c0aef4b0e96b3b823a736e39855bf9a.webp",
+   "hosted": true,
+   "sha256": "a4734f25dba921a81ee93002416e51fe6c0aef4b0e96b3b823a736e39855bf9a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Fitzek_at_AAAS_2025_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "John Sears",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Frank_Fitzek_at_AAAS_2025_02.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q12204499",
+ "ids": {
+  "wikidata": "Q12204499",
+  "ror": "036kgyt43"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/09/09c7bf700a9e2077b85a8e4a1312962f9dd8da1c74c0754a1071c38d2a9d4fb9.webp",
+   "hosted": true,
+   "sha256": "09c7bf700a9e2077b85a8e4a1312962f9dd8da1c74c0754a1071c38d2a9d4fb9",
+   "mime": "image/webp",
+   "width": 225,
+   "height": 120,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo-UCD.jpg",
+   "license": "Public domain",
+   "attribution": "enssup",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo-UCD.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1005540",
+ "ids": {
+  "wikidata": "Q1005540",
+  "ror": "03x516a66"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/73/73dff2e57ebd13aaff0a00589dd9d82cfb16f948e6f3775b4482de09fa2c8556.webp",
+   "hosted": true,
+   "sha256": "73dff2e57ebd13aaff0a00589dd9d82cfb16f948e6f3775b4482de09fa2c8556",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 182,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Bundesanstalt_fuer_Materialforschung_und_-pruefung_BAM.svg",
+   "license": "Public domain",
+   "attribution": "Bundesanstalt für Materialforschung und -prüfung",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Bundesanstalt_fuer_Materialforschung_und_-pruefung_BAM.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

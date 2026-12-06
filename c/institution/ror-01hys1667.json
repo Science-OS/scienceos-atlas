@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01hys1667",
+ "ids": {
+  "wikidata": "Q6467302",
+  "ror": "01hys1667"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Flip.pt&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://lip.pt",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

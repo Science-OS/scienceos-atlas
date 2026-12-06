@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01jmxt844",
+ "ids": {
+  "wikidata": "Q1201513",
+  "ror": "01jmxt844"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5b/5b6113680e13bf08b437cc572e759aa6e58acd0113f32f90bea2ffd8deacb5c0.webp",
+   "hosted": true,
+   "sha256": "5b6113680e13bf08b437cc572e759aa6e58acd0113f32f90bea2ffd8deacb5c0",
+   "mime": "image/webp",
+   "width": 197,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Otago_Logo.jpg",
+   "license": "Public domain",
+   "attribution": "Ulrich Lange, Dunedin, New Zealand",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Otago_Logo.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

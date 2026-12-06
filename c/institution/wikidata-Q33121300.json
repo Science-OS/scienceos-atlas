@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q33121300",
+ "ids": {
+  "wikidata": "Q33121300",
+  "ror": "02kkwkt79"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.hefr.ch/android-chrome-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.hefr.ch/",
+   "attributionUrl": "https://www.hefr.ch/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

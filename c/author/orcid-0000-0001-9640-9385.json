@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-9640-9385",
+ "ids": {
+  "orcid": "0000-0001-9640-9385",
+  "wikidata": "Q89561059",
+  "openalex": "A5066519737",
+  "github": "marcellacornia"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/marcellacornia.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @marcellacornia",
+   "attributionUrl": "https://github.com/marcellacornia",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

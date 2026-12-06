@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0003-1308-5202",
+ "ids": {
+  "orcid": "0000-0003-1308-5202",
+  "wikidata": "Q55098319",
+  "openalex": "A5085756092"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8c/8c1db1fb112af0b29d04c06bc0ff2e38d855f20149946a777e256437057c6a8c.webp",
+   "hosted": true,
+   "sha256": "8c1db1fb112af0b29d04c06bc0ff2e38d855f20149946a777e256437057c6a8c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gary_Shiu_Chinese-American_theoretical_physicist.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Rickinasia",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Gary_Shiu_Chinese-American_theoretical_physicist.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-032n1tr36",
+ "ids": {
+  "wikidata": "Q1591067",
+  "ror": "032n1tr36"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/23/23c6dfe4c86a5369276447997ccbab332b4ca121e974900170d3ec9738595553.webp",
+   "hosted": true,
+   "sha256": "23c6dfe4c86a5369276447997ccbab332b4ca121e974900170d3ec9738595553",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 124,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_HCM.jpg",
+   "license": "Public domain",
+   "attribution": "Hausdorffcenter",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_HCM.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q9396",
+ "ids": {
+  "wikidata": "Q9396",
+  "ror": "00m8prc86"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/03/038cf0036546dd2d12234724fbc6da0e445a03ab4fc101be5523c1e044bf30c3.webp",
+   "hosted": true,
+   "sha256": "038cf0036546dd2d12234724fbc6da0e445a03ab4fc101be5523c1e044bf30c3",
+   "mime": "image/webp",
+   "width": 215,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Deutsche_Telekom_2022.svg",
+   "license": "Public domain",
+   "attribution": "Deutsche Telekom",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_2022.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

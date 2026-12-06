@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5016656924",
+ "ids": {
+  "orcid": "0000-0002-0610-9168",
+  "wikidata": "Q59094550",
+  "openalex": "A5016656924"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7d/7d8a8a5aa1bfe345784c831a628f5c1c4b0e502d5410619e7c4e03338f4b6f0d.webp",
+   "hosted": true,
+   "sha256": "7d8a8a5aa1bfe345784c831a628f5c1c4b0e502d5410619e7c4e03338f4b6f0d",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cervello_IMG_9120_%2830032587064%29.jpg",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "attribution": "Festival della Scienza from Genova",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Cervello_IMG_9120_(30032587064).jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

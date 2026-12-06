@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q111512704",
+ "ids": {
+  "wikidata": "Q111512704",
+  "ror": "02kfbaj13"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9e/9e6a3f0a8217b4d3d62898f6195e879580d70c73cea27f3cf9084185653d2d10.webp",
+   "hosted": true,
+   "sha256": "9e6a3f0a8217b4d3d62898f6195e879580d70c73cea27f3cf9084185653d2d10",
+   "mime": "image/webp",
+   "width": 242,
+   "height": 99,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CeTI_Logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "CeTI Dresden",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:CeTI_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

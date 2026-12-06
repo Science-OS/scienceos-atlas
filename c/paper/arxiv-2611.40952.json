@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.40952",
+ "ids": {
+  "arxiv": "2611.40952"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b9/b995849255bce8f08040bcf5aa379f16a4f0bca964e4ddbbd29d8ff82b9d0d92.jpg",
+   "hosted": true,
+   "sha256": "b995849255bce8f08040bcf5aa379f16a4f0bca964e4ddbbd29d8ff82b9d0d92",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.40952",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Meng Yang et al., arXiv:2611.40952",
+   "attributionUrl": "https://arxiv.org/abs/2611.40952",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

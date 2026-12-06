@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.34778",
+ "ids": {
+  "arxiv": "2611.34778"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0c/0cda55e3104ff4a3f5429c2f6973df91a80e1c22dfd783c865255761d8cba9f8.jpg",
+   "hosted": true,
+   "sha256": "0cda55e3104ff4a3f5429c2f6973df91a80e1c22dfd783c865255761d8cba9f8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.34778",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yuxiang Lai et al., arXiv:2611.34778",
+   "attributionUrl": "https://arxiv.org/abs/2611.34778",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

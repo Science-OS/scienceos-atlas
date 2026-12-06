@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-6974-6797",
+ "ids": {
+  "orcid": "0000-0002-6974-6797",
+  "wikidata": "Q29167831",
+  "openalex": "A5014498545"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ce/ce38d589330c73107e9afa4ac293ca60f6676f40927d7b98c9c8291df5e055a6.webp",
+   "hosted": true,
+   "sha256": "ce38d589330c73107e9afa4ac293ca60f6676f40927d7b98c9c8291df5e055a6",
+   "mime": "image/webp",
+   "width": 222,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anima_Anandkumar_speaking_at_AAAS_2026.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Runawaymo",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Anima_Anandkumar_speaking_at_AAAS_2026.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

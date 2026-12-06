@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03ttqt747",
+ "ids": {
+  "wikidata": "Q6904341",
+  "ror": "03ttqt747"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cd/cd8d70508aa2f3265393cdaa5c008c1fae251f8106b39127a4a12d69dfac9bd2.webp",
+   "hosted": true,
+   "sha256": "cd8d70508aa2f3265393cdaa5c008c1fae251f8106b39127a4a12d69dfac9bd2",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 62,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Montana_tech_univ_logo.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Montana_tech_univ_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

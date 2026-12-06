@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03zryq964",
+ "ids": {
+  "wikidata": "Q103528505",
+  "ror": "03zryq964"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.microsoft.com%2Fen-in%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.microsoft.com/en-in/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

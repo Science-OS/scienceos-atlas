@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03jqp6d56",
+ "ids": {
+  "ror": "03jqp6d56"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://fh-ooe.at/dist/favicons/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://fh-ooe.at/",
+   "attributionUrl": "https://fh-ooe.at/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

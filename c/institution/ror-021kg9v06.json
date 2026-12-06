@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-021kg9v06",
+ "ids": {
+  "wikidata": "Q684775",
+  "ror": "021kg9v06"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d6/d68e6199d2ec0d92566b514d1f6f2a11abeb3fe1a6ae5dafac8b98c16ff86e96.webp",
+   "hosted": true,
+   "sha256": "d68e6199d2ec0d92566b514d1f6f2a11abeb3fe1a6ae5dafac8b98c16ff86e96",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 126,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Management_Center_Innsbruck_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Management Center Innsbruck",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Management_Center_Innsbruck_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}

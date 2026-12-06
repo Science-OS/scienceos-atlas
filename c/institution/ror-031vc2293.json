@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-031vc2293",
+ "ids": {
+  "wikidata": "Q689854",
+  "ror": "031vc2293"
+ },
+ "updatedAt": "2026-12-06T14:35:25Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/40/40e40faf0d5777ea7474ac1460ae1ea9a4844ba6c1a715ba38386e74df3a1446.webp",
+   "hosted": true,
+   "sha256": "40e40faf0d5777ea7474ac1460ae1ea9a4844ba6c1a715ba38386e74df3a1446",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 91,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TUBAF_Logo.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Bergakademie",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:TUBAF_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-06T14:35:25Z"
+  }
+ ]
+}
