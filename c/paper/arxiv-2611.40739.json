@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.40739",
+ "ids": {
+  "arxiv": "2611.40739"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b5/b5c9cf9a72908bcbcf91f2143ddbc5a41fee1a33de29e3d158f75df3d3707b3a.jpg",
+   "hosted": true,
+   "sha256": "b5c9cf9a72908bcbcf91f2143ddbc5a41fee1a33de29e3d158f75df3d3707b3a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.40739",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Angyuan Ma et al., arXiv:2611.40739",
+   "attributionUrl": "https://arxiv.org/abs/2611.40739",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

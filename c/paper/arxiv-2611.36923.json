@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.36923",
+ "ids": {
+  "arxiv": "2611.36923"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6a/6a1857b3bdb4f2df8c0ee41b401d610565e21dada7f7203b66f1d57dc3def0ce.jpg",
+   "hosted": true,
+   "sha256": "6a1857b3bdb4f2df8c0ee41b401d610565e21dada7f7203b66f1d57dc3def0ce",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.36923",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Suyun Lee et al., arXiv:2611.36923",
+   "attributionUrl": "https://arxiv.org/abs/2611.36923",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

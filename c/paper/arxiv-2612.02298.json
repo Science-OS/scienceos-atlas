@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02298",
+ "ids": {
+  "arxiv": "2612.02298"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/70/70efaf02f79603427924f778d2546949abe4d37e604de150d90b194dbc075176.jpg",
+   "hosted": true,
+   "sha256": "70efaf02f79603427924f778d2546949abe4d37e604de150d90b194dbc075176",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02298",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Chenting Xu et al., arXiv:2612.02298",
+   "attributionUrl": "https://arxiv.org/abs/2612.02298",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

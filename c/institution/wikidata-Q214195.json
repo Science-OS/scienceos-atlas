@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q214195",
+ "ids": {
+  "wikidata": "Q214195",
+  "ror": "05a5k9h08"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/25/258955124852e031b7ff43fd3bd8bc4ec97d0668251081ced580c8d58071e270.webp",
+   "hosted": true,
+   "sha256": "258955124852e031b7ff43fd3bd8bc4ec97d0668251081ced580c8d58071e270",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 44,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ISTAT_-_logo_%28Italy%2C_2005%29.svg",
+   "license": "Public domain",
+   "attribution": "Istat",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:ISTAT_-_logo_(Italy,_2005).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.03336",
+ "ids": {
+  "arxiv": "2612.03336"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/97/975c740f41602f37b0762fa53136a20ae7b142215d534d3373127fc79c18fad8.jpg",
+   "hosted": true,
+   "sha256": "975c740f41602f37b0762fa53136a20ae7b142215d534d3373127fc79c18fad8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.03336",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Conghao Xiong et al., arXiv:2612.03336",
+   "attributionUrl": "https://arxiv.org/abs/2612.03336",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

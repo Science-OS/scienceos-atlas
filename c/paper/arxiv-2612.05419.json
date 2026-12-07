@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05419",
+ "ids": {
+  "arxiv": "2612.05419"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/24/24c5b9163bacdb6bd6e30e0ba82eaf476be8929172298f3c0eaa715e7c6f2e3a.jpg",
+   "hosted": true,
+   "sha256": "24c5b9163bacdb6bd6e30e0ba82eaf476be8929172298f3c0eaa715e7c6f2e3a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05419",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "León Begiristain et al., arXiv:2612.05419",
+   "attributionUrl": "https://arxiv.org/abs/2612.05419",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

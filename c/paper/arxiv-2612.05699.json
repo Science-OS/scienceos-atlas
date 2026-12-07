@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05699",
+ "ids": {
+  "arxiv": "2612.05699"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6e/6eff9d7a6bc882b174568777078ce437298f2bf4c332d59f7419f0b362af56fa.jpg",
+   "hosted": true,
+   "sha256": "6eff9d7a6bc882b174568777078ce437298f2bf4c332d59f7419f0b362af56fa",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05699",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Pengyu Yan et al., arXiv:2612.05699",
+   "attributionUrl": "https://arxiv.org/abs/2612.05699",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

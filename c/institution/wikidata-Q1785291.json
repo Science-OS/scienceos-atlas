@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1785291",
+ "ids": {
+  "wikidata": "Q1785291",
+  "ror": "05r9xgf14"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f4/f4b04373894054d23c3f47d057595ab1d42855ba695c6a10ae393a964cc80709.webp",
+   "hosted": true,
+   "sha256": "f4b04373894054d23c3f47d057595ab1d42855ba695c6a10ae393a964cc80709",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 38,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Web_wordmark1.png",
+   "license": "Public domain",
+   "attribution": "Washington and Lee University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Web_wordmark1.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

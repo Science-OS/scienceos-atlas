@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06382",
+ "ids": {
+  "arxiv": "2612.06382"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b2/b277fe2466547e6eec90b99046909d04db39795492c4ffd07283ea507af6a976.jpg",
+   "hosted": true,
+   "sha256": "b277fe2466547e6eec90b99046909d04db39795492c4ffd07283ea507af6a976",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06382",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tohid Atashbar, arXiv:2612.06382",
+   "attributionUrl": "https://arxiv.org/abs/2612.06382",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

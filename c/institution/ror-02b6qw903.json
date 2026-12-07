@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02b6qw903",
+ "ids": {
+  "wikidata": "Q1024426",
+  "ror": "02b6qw903"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d7/d7f03c5c15d45efa5b274f6066475ed22c7bc6aebebaaece7ebfe301c88db4e8.webp",
+   "hosted": true,
+   "sha256": "d7f03c5c15d45efa5b274f6066475ed22c7bc6aebebaaece7ebfe301c88db4e8",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 50,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Usc_logo_simple.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Usc_logo_simple.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

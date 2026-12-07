@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04093",
+ "ids": {
+  "arxiv": "2612.04093"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4f/4f605ad9b124f95748a98ef51ce6848c9118a0191264a04bf3cdb61ae7fc50a8.jpg",
+   "hosted": true,
+   "sha256": "4f605ad9b124f95748a98ef51ce6848c9118a0191264a04bf3cdb61ae7fc50a8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04093",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lang Gao et al., arXiv:2612.04093",
+   "attributionUrl": "https://arxiv.org/abs/2612.04093",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

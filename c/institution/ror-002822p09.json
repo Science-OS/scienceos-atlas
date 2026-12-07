@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-002822p09",
+ "ids": {
+  "ror": "002822p09"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.pku.edu.cn/pku_logo_red.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://eecs.pku.edu.cn/xxkxjsxy/info/1303/5137.htm",
+   "attributionUrl": "https://eecs.pku.edu.cn/xxkxjsxy/info/1303/5137.htm",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

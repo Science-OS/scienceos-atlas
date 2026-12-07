@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04585",
+ "ids": {
+  "arxiv": "2612.04585"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/18/18d9ec4f90e5e94d448682edfea77ba4ad1323e96069ddb767ac0c304dc6de8c.jpg",
+   "hosted": true,
+   "sha256": "18d9ec4f90e5e94d448682edfea77ba4ad1323e96069ddb767ac0c304dc6de8c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04585",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tiange Xiang et al., arXiv:2612.04585",
+   "attributionUrl": "https://arxiv.org/abs/2612.04585",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

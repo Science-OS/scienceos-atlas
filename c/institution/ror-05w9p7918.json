@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05w9p7918",
+ "ids": {
+  "wikidata": "Q119718658",
+  "ror": "05w9p7918"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cc/cc8df0745656fbf149596b79d7fe03ee2af114e16cfdc48d72081354666e7e80.webp",
+   "hosted": true,
+   "sha256": "cc8df0745656fbf149596b79d7fe03ee2af114e16cfdc48d72081354666e7e80",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 181,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mistral_AI_logo_%282025%E2%80%93%29.svg",
+   "license": "Public domain",
+   "attribution": "Original: Mistral AI Vector: Pantarch",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mistral_AI_logo_(2025%E2%80%93).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

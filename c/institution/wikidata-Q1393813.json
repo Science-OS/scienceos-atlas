@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1393813",
+ "ids": {
+  "wikidata": "Q1393813",
+  "ror": "010rfe342"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://tu-dresden.de/touch_icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://tu-dresden.de/bu/verkehr",
+   "attributionUrl": "https://tu-dresden.de/bu/verkehr",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

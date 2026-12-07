@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5055493660",
+ "ids": {
+  "orcid": "0000-0003-3125-5199",
+  "wikidata": "Q6287258",
+  "openalex": "A5055493660"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0c/0c352e4e5948e10b404ca76545bc72c006ecea13c0b8265512adc26341322b2c.webp",
+   "hosted": true,
+   "sha256": "0c352e4e5948e10b404ca76545bc72c006ecea13c0b8265512adc26341322b2c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8%E6%A0%A1%E9%95%B7%E6%B2%88%E7%A5%96%E5%A0%AF.jpg",
+   "license": "Public domain",
+   "attribution": "美國之音湯惠芸",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8%E6%A0%A1%E9%95%B7%E6%B2%88%E7%A5%96%E5%A0%AF.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

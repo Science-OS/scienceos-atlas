@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5091366774",
+ "ids": {
+  "orcid": "0000-0002-3180-7961",
+  "wikidata": "Q7364027",
+  "openalex": "A5091366774"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/25/25bfbad7241ea2077f734ba604d1b249655c19ea82247adc3c87d12f6623db16.webp",
+   "hosted": true,
+   "sha256": "25bfbad7241ea2077f734ba604d1b249655c19ea82247adc3c87d12f6623db16",
+   "mime": "image/webp",
+   "width": 206,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RonKimmel-2.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "ניצן זוהר",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:RonKimmel-2.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}

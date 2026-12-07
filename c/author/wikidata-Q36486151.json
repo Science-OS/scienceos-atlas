@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q36486151",
+ "ids": {
+  "orcid": "0000-0003-3831-9706",
+  "wikidata": "Q36486151",
+  "openalex": "A5026648049"
+ },
+ "updatedAt": "2026-12-07T17:22:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a5/a5167b77e46d7fcaceb6d25344e30db59db13c521a64547642dcdfd292f768d5.webp",
+   "hosted": true,
+   "sha256": "a5167b77e46d7fcaceb6d25344e30db59db13c521a64547642dcdfd292f768d5",
+   "mime": "image/webp",
+   "width": 235,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Roberto_Navigli.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Robykiwi",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Roberto_Navigli.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-07T17:22:14Z"
+  }
+ ]
+}
