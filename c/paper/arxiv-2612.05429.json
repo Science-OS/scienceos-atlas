@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.05429",
+ "ids": {
+  "arxiv": "2612.05429"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e4/e44c403dc9e209ad39c255463f6b4e4d743291b5bbd8be92c2f69d0029469d94.jpg",
+   "hosted": true,
+   "sha256": "e44c403dc9e209ad39c255463f6b4e4d743291b5bbd8be92c2f69d0029469d94",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.05429",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jintao Zhang et al., arXiv:2612.05429",
+   "attributionUrl": "https://arxiv.org/abs/2612.05429",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

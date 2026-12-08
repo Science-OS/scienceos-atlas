@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5010019244",
+ "ids": {
+  "orcid": "0000-0001-6747-9499",
+  "wikidata": "Q6387683",
+  "openalex": "A5010019244"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/da/da861a2feb44419c94ae1fb3b3af52727e67957987c70b5c4735fd0f77b209ee.webp",
+   "hosted": true,
+   "sha256": "da861a2feb44419c94ae1fb3b3af52727e67957987c70b5c4735fd0f77b209ee",
+   "mime": "image/webp",
+   "width": 205,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ken-Goldberg-Apr-2019-med-res.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Notkengoldberg",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ken-Goldberg-Apr-2019-med-res.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

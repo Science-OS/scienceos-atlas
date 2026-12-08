@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q670723",
+ "ids": {
+  "wikidata": "Q670723",
+  "ror": "00nkcmy90"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2e/2e22908a7d9698ff71223f98fede8ce616351e8871b6aa68a7d5c5a097a3a363.webp",
+   "hosted": true,
+   "sha256": "2e22908a7d9698ff71223f98fede8ce616351e8871b6aa68a7d5c5a097a3a363",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 75,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oesterreichische_Nationalbank_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Oesterreichische_Nationalbank_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

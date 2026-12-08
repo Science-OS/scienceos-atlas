@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q204181",
+ "ids": {
+  "wikidata": "Q204181",
+  "ror": "03z77qz90"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/04/04575aefe484acb698a7f1a155d2e323f8c7ae66d04ad007cd7c6773fb7d081b.webp",
+   "hosted": true,
+   "sha256": "04575aefe484acb698a7f1a155d2e323f8c7ae66d04ad007cd7c6773fb7d081b",
+   "mime": "image/webp",
+   "width": 251,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Tartu_circular_logo_in_EST_and_ENG.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "University of Tartu",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Tartu_circular_logo_in_EST_and_ENG.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

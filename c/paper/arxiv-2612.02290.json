@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.02290",
+ "ids": {
+  "arxiv": "2612.02290"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2d/2df95a3c5d8970209c823a4522a24c2a4d823f59f7831190737791a17c5e863e.jpg",
+   "hosted": true,
+   "sha256": "2df95a3c5d8970209c823a4522a24c2a4d823f59f7831190737791a17c5e863e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.02290",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Egor Cherepanov et al., arXiv:2612.02290",
+   "attributionUrl": "https://arxiv.org/abs/2612.02290",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

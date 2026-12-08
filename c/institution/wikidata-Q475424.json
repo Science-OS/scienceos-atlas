@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q475424",
+ "ids": {
+  "wikidata": "Q475424",
+  "ror": "04grmx538"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/48/48d505ca2f691ad9e2ac05caaeff6178e2324df016e2fd4d90819f2a336aa15f.webp",
+   "hosted": true,
+   "sha256": "48d505ca2f691ad9e2ac05caaeff6178e2324df016e2fd4d90819f2a336aa15f",
+   "mime": "image/webp",
+   "width": 75,
+   "height": 100,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NBER_Logo.gif",
+   "license": "Public domain",
+   "attribution": "National Bureau of Economic Research",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:NBER_Logo.gif",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04831",
+ "ids": {
+  "arxiv": "2612.04831"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/98/98a41fb745ef5dc4dc94cebcbf7d0b23393cad2ab020078240b3a323dbb361c8.jpg",
+   "hosted": true,
+   "sha256": "98a41fb745ef5dc4dc94cebcbf7d0b23393cad2ab020078240b3a323dbb361c8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04831",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yi Wang, arXiv:2612.04831",
+   "attributionUrl": "https://arxiv.org/abs/2612.04831",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q684783",
+ "ids": {
+  "wikidata": "Q684783",
+  "ror": "02hwp6a56"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6b/6bdee50ea8a4d4fb6185ee8187b5bfc21e25e339f0790298a4098764472ea084.webp",
+   "hosted": true,
+   "sha256": "6bdee50ea8a4d4fb6185ee8187b5bfc21e25e339f0790298a4098764472ea084",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 71,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa_University_logo.png",
+   "license": "Public domain",
+   "attribution": "金沢大学",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kanazawa_University_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

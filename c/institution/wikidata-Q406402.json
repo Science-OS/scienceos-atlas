@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q406402",
+ "ids": {
+  "wikidata": "Q406402",
+  "ror": "032hdk172"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/35/35dba567a89d6756a4259ec7d6bbfccc10a3c4aa1e12b9f43b4ae62b4cac54b5.webp",
+   "hosted": true,
+   "sha256": "35dba567a89d6756a4259ec7d6bbfccc10a3c4aa1e12b9f43b4ae62b4cac54b5",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 26,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Mumbai_wordmark.svg",
+   "license": "Public domain",
+   "attribution": "University of Mumbai",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Mumbai_wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

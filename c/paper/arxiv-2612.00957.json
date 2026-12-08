@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.00957",
+ "ids": {
+  "arxiv": "2612.00957"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/59/596418a6200c462ecaea456628a2b5431f5dbc7ce96893913fb36da6d230fec0.jpg",
+   "hosted": true,
+   "sha256": "596418a6200c462ecaea456628a2b5431f5dbc7ce96893913fb36da6d230fec0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.00957",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Bingxuan Li et al., arXiv:2612.00957",
+   "attributionUrl": "https://arxiv.org/abs/2612.00957",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

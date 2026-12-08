@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2471216",
+ "ids": {
+  "wikidata": "Q2471216",
+  "ror": "00ysqcn41"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.jefferson.edu/etc.clientlibs/academic/clientlibs/core-resources/resources/icon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.jefferson.edu",
+   "attributionUrl": "https://www.jefferson.edu",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

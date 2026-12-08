@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-037hqgd69",
+ "ids": {
+  "wikidata": "Q19891082",
+  "ror": "037hqgd69"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://asb.edu.my/wp-content/uploads/2023/10/cropped-asb-grown-up-baby-logo-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://asb.edu.my",
+   "attributionUrl": "https://asb.edu.my",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

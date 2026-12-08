@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.34397",
+ "ids": {
+  "arxiv": "2611.34397"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ab/ab7b338896a36981ef3c70878cc80c7d57e0c1d37b290b2b11bad78dd0654430.jpg",
+   "hosted": true,
+   "sha256": "ab7b338896a36981ef3c70878cc80c7d57e0c1d37b290b2b11bad78dd0654430",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.34397",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wenzheng Chang et al., arXiv:2611.34397",
+   "attributionUrl": "https://arxiv.org/abs/2611.34397",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

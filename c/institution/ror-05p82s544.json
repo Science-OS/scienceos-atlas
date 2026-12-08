@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05p82s544",
+ "ids": {
+  "ror": "05p82s544"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://cemmap.ac.uk/wp-content/uploads/2020/08/cropped-favicon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.cemmap.ac.uk/",
+   "attributionUrl": "https://www.cemmap.ac.uk/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

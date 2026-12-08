@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04jc43x05",
+ "ids": {
+  "wikidata": "Q883813",
+  "ror": "04jc43x05"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b9/b9b580b44329611d0575eed9a1ee5fd0834ae95b75ddb1a834e5571f6efb0f8f.webp",
+   "hosted": true,
+   "sha256": "b9b580b44329611d0575eed9a1ee5fd0834ae95b75ddb1a834e5571f6efb0f8f",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 114,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinikum_rechts_der_Isar_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Klinikum_rechts_der_Isar_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

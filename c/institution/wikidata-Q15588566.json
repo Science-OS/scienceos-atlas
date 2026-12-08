@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q15588566",
+ "ids": {
+  "wikidata": "Q15588566",
+  "ror": "04r1cjx59"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fifs.org.uk&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://ifs.org.uk",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}

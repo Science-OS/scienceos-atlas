@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2611.40377",
+ "ids": {
+  "arxiv": "2611.40377"
+ },
+ "updatedAt": "2026-12-08T16:58:19Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a2/a2bc273d27cbf437a133e69969bd6583cfd71795bdb9f2cda90132db1e0e9742.jpg",
+   "hosted": true,
+   "sha256": "a2bc273d27cbf437a133e69969bd6583cfd71795bdb9f2cda90132db1e0e9742",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2611.40377",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ahmed Elshabrawy et al., arXiv:2611.40377",
+   "attributionUrl": "https://arxiv.org/abs/2611.40377",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-08T16:58:19Z"
+  }
+ ]
+}
