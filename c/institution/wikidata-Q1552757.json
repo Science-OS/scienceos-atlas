@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1552757",
+ "ids": {
+  "wikidata": "Q1552757",
+  "ror": "02c9qn167"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8d/8d94d91520b4dad0f2c126589dfbf974349b19c0949a1c8e6d6446e90de377a4.webp",
+   "hosted": true,
+   "sha256": "8d94d91520b4dad0f2c126589dfbf974349b19c0949a1c8e6d6446e90de377a4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 192,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guangxi_University.JPG",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "attribution": "Geographer ( talk )",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Guangxi_University.JPG",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

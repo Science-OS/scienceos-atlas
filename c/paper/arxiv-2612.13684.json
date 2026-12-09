@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13684",
+ "ids": {
+  "arxiv": "2612.13684"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1d/1d07fcc7a25b92923e7f1e8b4655ce1af5ab97f4648fe8f6867665e99ca8ed1f.jpg",
+   "hosted": true,
+   "sha256": "1d07fcc7a25b92923e7f1e8b4655ce1af5ab97f4648fe8f6867665e99ca8ed1f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13684",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Jiaqi Li et al., arXiv:2612.13684",
+   "attributionUrl": "https://arxiv.org/abs/2612.13684",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

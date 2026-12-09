@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13700",
+ "ids": {
+  "arxiv": "2612.13700"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a3/a3c2c9872b53331ad277a7be610ca6ab9ccd0576d4e0227d1fc3a68752bd1b41.jpg",
+   "hosted": true,
+   "sha256": "a3c2c9872b53331ad277a7be610ca6ab9ccd0576d4e0227d1fc3a68752bd1b41",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13700",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mengting Chen et al., arXiv:2612.13700",
+   "attributionUrl": "https://arxiv.org/abs/2612.13700",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

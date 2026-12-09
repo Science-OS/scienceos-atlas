@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11172",
+ "ids": {
+  "arxiv": "2612.11172"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5b/5be29e2902aab46a3f1f24bd662a24428d16ba71b5f095664688bdd7e71677c0.jpg",
+   "hosted": true,
+   "sha256": "5be29e2902aab46a3f1f24bd662a24428d16ba71b5f095664688bdd7e71677c0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11172",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hen Davidov et al., arXiv:2612.11172",
+   "attributionUrl": "https://arxiv.org/abs/2612.11172",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

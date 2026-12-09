@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q52413",
+ "ids": {
+  "wikidata": "Q52413",
+  "ror": "001tmjg57"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/93/9354fcc2caaaad503b09df7fe233994c7eb118d57372f50374ec7b7e801af8d9.webp",
+   "hosted": true,
+   "sha256": "9354fcc2caaaad503b09df7fe233994c7eb118d57372f50374ec7b7e801af8d9",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 58,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Kansas_wordmark.svg",
+   "license": "Public domain",
+   "attribution": "University of Kansas",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Kansas_wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

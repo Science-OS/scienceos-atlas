@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12681",
+ "ids": {
+  "arxiv": "2612.12681"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4f/4fd012220982a3e1c7e41816dcce73ec43538138d11ae8ddffef5c02a320d5b3.jpg",
+   "hosted": true,
+   "sha256": "4fd012220982a3e1c7e41816dcce73ec43538138d11ae8ddffef5c02a320d5b3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12681",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Baicheng Chen et al., arXiv:2612.12681",
+   "attributionUrl": "https://arxiv.org/abs/2612.12681",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

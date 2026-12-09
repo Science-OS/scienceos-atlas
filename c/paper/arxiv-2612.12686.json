@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12686",
+ "ids": {
+  "arxiv": "2612.12686"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a7/a7b6bb5b4f509210346c041b54c561182528d3eabb2aef736214ccaa431ddce0.jpg",
+   "hosted": true,
+   "sha256": "a7b6bb5b4f509210346c041b54c561182528d3eabb2aef736214ccaa431ddce0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 826,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12686",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Satoshi Kanno et al., arXiv:2612.12686",
+   "attributionUrl": "https://arxiv.org/abs/2612.12686",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

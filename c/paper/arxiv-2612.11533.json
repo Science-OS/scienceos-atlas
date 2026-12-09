@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11533",
+ "ids": {
+  "arxiv": "2612.11533"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b8/b80622e03be1e01d9b146b4560f233fc0bcd525f4a484b2fad4a9a159925799c.jpg",
+   "hosted": true,
+   "sha256": "b80622e03be1e01d9b146b4560f233fc0bcd525f4a484b2fad4a9a159925799c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11533",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Haiquan Lu et al., arXiv:2612.11533",
+   "attributionUrl": "https://arxiv.org/abs/2612.11533",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

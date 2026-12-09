@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.10531",
+ "ids": {
+  "arxiv": "2612.10531"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/41/412b0f477a91a6b7abadb06ea8c19e628e67786e88cd64717713a36c8f0951a1.jpg",
+   "hosted": true,
+   "sha256": "412b0f477a91a6b7abadb06ea8c19e628e67786e88cd64717713a36c8f0951a1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.10531",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ruoliu Yang et al., arXiv:2612.10531",
+   "attributionUrl": "https://arxiv.org/abs/2612.10531",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13444",
+ "ids": {
+  "arxiv": "2612.13444"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e9/e96651afe6113f59fff3ff7a3f233f123ec3420288e13ccd41e3e46c448058d5.jpg",
+   "hosted": true,
+   "sha256": "e96651afe6113f59fff3ff7a3f233f123ec3420288e13ccd41e3e46c448058d5",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13444",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tardelli Ronan Coelho Stekel, arXiv:2612.13444",
+   "attributionUrl": "https://arxiv.org/abs/2612.13444",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

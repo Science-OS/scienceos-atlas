@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04vrgjp38",
+ "ids": {
+  "wikidata": "Q1333162",
+  "ror": "04vrgjp38"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ea/eab6e737689c06546938266020839deddce838eba49fc9b18f27c77b6765dc2c.webp",
+   "hosted": true,
+   "sha256": "eab6e737689c06546938266020839deddce838eba49fc9b18f27c77b6765dc2c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 123,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WSP_logo.svg",
+   "license": "Public domain",
+   "attribution": "WSP",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:WSP_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

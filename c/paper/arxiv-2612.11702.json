@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11702",
+ "ids": {
+  "arxiv": "2612.11702"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9b/9bf824646ba15e3f4b49b84d388ea545667434bdd31b0cc19269ad72b6bc429c.jpg",
+   "hosted": true,
+   "sha256": "9bf824646ba15e3f4b49b84d388ea545667434bdd31b0cc19269ad72b6bc429c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11702",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chaofan Luo et al., arXiv:2612.11702",
+   "attributionUrl": "https://arxiv.org/abs/2612.11702",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13591",
+ "ids": {
+  "arxiv": "2612.13591"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e1/e1a50783c671121c63906f973a7b91c65195c51a62e88c147735ef2b90e700dd.jpg",
+   "hosted": true,
+   "sha256": "e1a50783c671121c63906f973a7b91c65195c51a62e88c147735ef2b90e700dd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13591",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Artem Vergazov et al., arXiv:2612.13591",
+   "attributionUrl": "https://arxiv.org/abs/2612.13591",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

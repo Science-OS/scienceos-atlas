@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04srd9d93",
+ "ids": {
+  "wikidata": "Q14799",
+  "ror": "04srd9d93"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f9/f99bc30b5ce7459c60dbbdf8febc01fa1fe150e37a5c1d7e25bba96dc47db9a4.webp",
+   "hosted": true,
+   "sha256": "f99bc30b5ce7459c60dbbdf8febc01fa1fe150e37a5c1d7e25bba96dc47db9a4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 52,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lenovo_logo_%282015_onwards%29_2.svg",
+   "license": "Public domain",
+   "attribution": "Lenovo Group",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Lenovo_logo_(2015_onwards)_2.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

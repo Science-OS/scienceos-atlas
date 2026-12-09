@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13564",
+ "ids": {
+  "arxiv": "2612.13564"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/96/966c40e508b8ffef97c3ddabb5f7b357ec31d5c02e10d6741d0af6cfe0bc18e1.jpg",
+   "hosted": true,
+   "sha256": "966c40e508b8ffef97c3ddabb5f7b357ec31d5c02e10d6741d0af6cfe0bc18e1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13564",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Dionysis Christopoulos et al., arXiv:2612.13564",
+   "attributionUrl": "https://arxiv.org/abs/2612.13564",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

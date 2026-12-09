@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11484",
+ "ids": {
+  "arxiv": "2612.11484"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0a/0a7b16754a3d4c51e18b81bc0c75016b847c0422fcb034e78b55985a1febc308.jpg",
+   "hosted": true,
+   "sha256": "0a7b16754a3d4c51e18b81bc0c75016b847c0422fcb034e78b55985a1febc308",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11484",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "MiniMax et al., arXiv:2612.11484",
+   "attributionUrl": "https://arxiv.org/abs/2612.11484",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12500",
+ "ids": {
+  "arxiv": "2612.12500"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5d/5d7121572d40053b36e6ca5c412f8541765164c7b2c74d36543611cb6349497a.jpg",
+   "hosted": true,
+   "sha256": "5d7121572d40053b36e6ca5c412f8541765164c7b2c74d36543611cb6349497a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12500",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Rahul Chandelkar, arXiv:2612.12500",
+   "attributionUrl": "https://arxiv.org/abs/2612.12500",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13360",
+ "ids": {
+  "arxiv": "2612.13360"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d1/d142d9897b49f1397691a08ce1092886f9f630973b5da2159d3f3b100acc9aff.jpg",
+   "hosted": true,
+   "sha256": "d142d9897b49f1397691a08ce1092886f9f630973b5da2159d3f3b100acc9aff",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13360",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Naren Akash et al., arXiv:2612.13360",
+   "attributionUrl": "https://arxiv.org/abs/2612.13360",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.10398",
+ "ids": {
+  "arxiv": "2612.10398"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/be/becb32abcc1bd460d9d0060c8bf144d7170781323d826bd862483ad817393162.jpg",
+   "hosted": true,
+   "sha256": "becb32abcc1bd460d9d0060c8bf144d7170781323d826bd862483ad817393162",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.10398",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zipeng Wang et al., arXiv:2612.10398",
+   "attributionUrl": "https://arxiv.org/abs/2612.10398",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.10424",
+ "ids": {
+  "arxiv": "2612.10424"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ea/ea4c068b1d72235ea9c627f7b3a25b5a301204bf06f3688a30385f1f9463f5de.jpg",
+   "hosted": true,
+   "sha256": "ea4c068b1d72235ea9c627f7b3a25b5a301204bf06f3688a30385f1f9463f5de",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.10424",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Keda Tao et al., arXiv:2612.10424",
+   "attributionUrl": "https://arxiv.org/abs/2612.10424",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

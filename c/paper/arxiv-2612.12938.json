@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12938",
+ "ids": {
+  "arxiv": "2612.12938"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ab/abf82d09aa0a80c33610cf17c4a6ad6353193e0b76ee17ebdbad28cdb5bc278d.jpg",
+   "hosted": true,
+   "sha256": "abf82d09aa0a80c33610cf17c4a6ad6353193e0b76ee17ebdbad28cdb5bc278d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12938",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Michael Drmota et al., arXiv:2612.12938",
+   "attributionUrl": "https://arxiv.org/abs/2612.12938",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

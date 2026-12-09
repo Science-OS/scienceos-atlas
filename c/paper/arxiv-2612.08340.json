@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.08340",
+ "ids": {
+  "arxiv": "2612.08340"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fc/fccd0817369d1d02749b2a20a3d5f73f4919c88c2a5e8ef01ea34e87d546783d.jpg",
+   "hosted": true,
+   "sha256": "fccd0817369d1d02749b2a20a3d5f73f4919c88c2a5e8ef01ea34e87d546783d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.08340",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Haolin Chen et al., arXiv:2612.08340",
+   "attributionUrl": "https://arxiv.org/abs/2612.08340",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

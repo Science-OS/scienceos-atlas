@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.09674",
+ "ids": {
+  "arxiv": "2612.09674"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b9/b9e2f3d2f5c2af1c56d8e52dd02ad2c19af61daf3043ae773b0dc493f2aec8f0.jpg",
+   "hosted": true,
+   "sha256": "b9e2f3d2f5c2af1c56d8e52dd02ad2c19af61daf3043ae773b0dc493f2aec8f0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.09674",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yatai Ji et al., arXiv:2612.09674",
+   "attributionUrl": "https://arxiv.org/abs/2612.09674",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

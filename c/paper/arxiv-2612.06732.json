@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06732",
+ "ids": {
+  "arxiv": "2612.06732"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/82/82d67ca3439d169e4bd79d0655c12b6b811a852db9f34bfa23e9e3f7ae0afabb.jpg",
+   "hosted": true,
+   "sha256": "82d67ca3439d169e4bd79d0655c12b6b811a852db9f34bfa23e9e3f7ae0afabb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06732",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jiho Park et al., arXiv:2612.06732",
+   "attributionUrl": "https://arxiv.org/abs/2612.06732",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

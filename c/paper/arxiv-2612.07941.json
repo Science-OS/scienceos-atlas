@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07941",
+ "ids": {
+  "arxiv": "2612.07941"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c47e77dc87ff5198d46f442d1566f0dfcb100aeaa384aae4f73333359d131b56.jpg",
+   "hosted": true,
+   "sha256": "c47e77dc87ff5198d46f442d1566f0dfcb100aeaa384aae4f73333359d131b56",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07941",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Dongwon Kim et al., arXiv:2612.07941",
+   "attributionUrl": "https://arxiv.org/abs/2612.07941",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

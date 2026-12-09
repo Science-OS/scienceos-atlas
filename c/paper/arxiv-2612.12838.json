@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12838",
+ "ids": {
+  "arxiv": "2612.12838"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1f/1f3168aa57ad232b042d3ab96eecb221643b6414c22c890ffaeecc09bae54003.jpg",
+   "hosted": true,
+   "sha256": "1f3168aa57ad232b042d3ab96eecb221643b6414c22c890ffaeecc09bae54003",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12838",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xinyu Ye et al., arXiv:2612.12838",
+   "attributionUrl": "https://arxiv.org/abs/2612.12838",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

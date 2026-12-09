@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12957",
+ "ids": {
+  "arxiv": "2612.12957"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/78/78c55911cffeee2fe89aed075b951428f33bf7d15d11bd37c747a704e09867ab.jpg",
+   "hosted": true,
+   "sha256": "78c55911cffeee2fe89aed075b951428f33bf7d15d11bd37c747a704e09867ab",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12957",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jeffrey T. H. Wong et al., arXiv:2612.12957",
+   "attributionUrl": "https://arxiv.org/abs/2612.12957",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

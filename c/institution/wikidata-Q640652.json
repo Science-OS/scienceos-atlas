@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q640652",
+ "ids": {
+  "wikidata": "Q640652",
+  "ror": "02aqsxs83"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/98/988e192e9496b3c686ec700e1cfec24e1d4843174a9c746c2c3c10a2d0fea044.webp",
+   "hosted": true,
+   "sha256": "988e192e9496b3c686ec700e1cfec24e1d4843174a9c746c2c3c10a2d0fea044",
+   "mime": "image/webp",
+   "width": 198,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oklahoma_Sooners_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of Oklahoma",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Oklahoma_Sooners_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

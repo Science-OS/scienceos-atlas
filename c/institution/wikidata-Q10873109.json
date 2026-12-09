@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q10873109",
+ "ids": {
+  "wikidata": "Q10873109",
+  "ror": "04rj1td02"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.mod.gov.cn%2Fservices%2F2017-06%2F15%2Fcontent_4783023.htm&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.mod.gov.cn/services/2017-06/15/content_4783023.htm",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

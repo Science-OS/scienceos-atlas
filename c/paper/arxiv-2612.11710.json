@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11710",
+ "ids": {
+  "arxiv": "2612.11710"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/79/79e451d6098ea4d64831a3d9b8f75f6446a66af88dd44f99aae4698e59eb7f8c.jpg",
+   "hosted": true,
+   "sha256": "79e451d6098ea4d64831a3d9b8f75f6446a66af88dd44f99aae4698e59eb7f8c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11710",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Shantanu Jaiswal et al., arXiv:2612.11710",
+   "attributionUrl": "https://arxiv.org/abs/2612.11710",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

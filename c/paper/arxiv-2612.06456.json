@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06456",
+ "ids": {
+  "arxiv": "2612.06456"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/06/061c09d4db87f3877b3f97fee113de346f4c7e37aeb6bdcadf9d554456af85de.jpg",
+   "hosted": true,
+   "sha256": "061c09d4db87f3877b3f97fee113de346f4c7e37aeb6bdcadf9d554456af85de",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06456",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Afshin Sadeghi et al., arXiv:2612.06456",
+   "attributionUrl": "https://arxiv.org/abs/2612.06456",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

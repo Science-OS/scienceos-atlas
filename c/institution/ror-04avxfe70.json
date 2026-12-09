@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04avxfe70",
+ "ids": {
+  "ror": "04avxfe70"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.cssc.eu/wp-content/uploads/2026/03/cropped-online-casino-buitenland-favicon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.cssc.eu/",
+   "attributionUrl": "http://www.cssc.eu/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13344",
+ "ids": {
+  "arxiv": "2612.13344"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/30/30054a9940988750cb2050e1bf0f504a5b82a109344c7ca397d35a51e110dace.jpg",
+   "hosted": true,
+   "sha256": "30054a9940988750cb2050e1bf0f504a5b82a109344c7ca397d35a51e110dace",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13344",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Abdessamad El-Kabid et al., arXiv:2612.13344",
+   "attributionUrl": "https://arxiv.org/abs/2612.13344",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

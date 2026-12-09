@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-2733-2078",
+ "ids": {
+  "orcid": "0000-0002-2733-2078",
+  "wikidata": "Q114574746",
+  "openalex": "A5029186201",
+  "github": "yaringal"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/yaringal.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @yaringal",
+   "attributionUrl": "https://github.com/yaringal",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

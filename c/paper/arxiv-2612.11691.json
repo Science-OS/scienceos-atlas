@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11691",
+ "ids": {
+  "arxiv": "2612.11691"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9f/9fea8cb75be725161229340710fabcf08848b6253a1d7a4885e2f9db907e1891.jpg",
+   "hosted": true,
+   "sha256": "9fea8cb75be725161229340710fabcf08848b6253a1d7a4885e2f9db907e1891",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11691",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Liang Yue et al., arXiv:2612.11691",
+   "attributionUrl": "https://arxiv.org/abs/2612.11691",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

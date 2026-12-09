@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-027n0k361",
+ "ids": {
+  "wikidata": "Q118299570",
+  "ror": "027n0k361"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.cbas.ac.cn&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.cbas.ac.cn",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

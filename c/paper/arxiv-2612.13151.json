@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13151",
+ "ids": {
+  "arxiv": "2612.13151"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/08/08e161f0fed853b3161655f4d77e906c0e9d257c064885e6d43018dff255d0aa.jpg",
+   "hosted": true,
+   "sha256": "08e161f0fed853b3161655f4d77e906c0e9d257c064885e6d43018dff255d0aa",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13151",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Clarence Chew et al., arXiv:2612.13151",
+   "attributionUrl": "https://arxiv.org/abs/2612.13151",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

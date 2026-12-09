@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11618",
+ "ids": {
+  "arxiv": "2612.11618"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/27/2705c94f1ffa999cadaf8ce407e5498d044d29a5efd0a91280227997f698a04a.jpg",
+   "hosted": true,
+   "sha256": "2705c94f1ffa999cadaf8ce407e5498d044d29a5efd0a91280227997f698a04a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 826,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11618",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Alessio Marta et al., arXiv:2612.11618",
+   "attributionUrl": "https://arxiv.org/abs/2612.11618",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q136484",
+ "ids": {
+  "wikidata": "Q136484",
+  "ror": "00rjhhq63"
+ },
+ "updatedAt": "2026-12-09T19:12:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/43/439b33198957e626d1240b66cc05dcd2594245b5dfec1631f38cecd80c76cbc5.webp",
+   "hosted": true,
+   "sha256": "439b33198957e626d1240b66cc05dcd2594245b5dfec1631f38cecd80c76cbc5",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 124,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ZTE-logo.svg",
+   "license": "Public domain",
+   "attribution": "ZTE Corporation",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:ZTE-logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-09T19:12:40Z"
+  }
+ ]
+}
