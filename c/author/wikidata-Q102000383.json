@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q102000383",
+ "ids": {
+  "orcid": "0000-0002-1892-1188",
+  "wikidata": "Q102000383",
+  "openalex": "A5080731595"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/72/727d39fb76216562c14447c0b27e5c8c27d75a6e9b84d741433f205cacc8acc7.webp",
+   "hosted": true,
+   "sha256": "727d39fb76216562c14447c0b27e5c8c27d75a6e9b84d741433f205cacc8acc7",
+   "mime": "image/webp",
+   "width": 199,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tina_Eliassi-Rad.jpg",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "attribution": "WDL HSE",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Tina_Eliassi-Rad.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

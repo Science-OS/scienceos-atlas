@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15215",
+ "ids": {
+  "arxiv": "2612.15215"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/99/99b1c8260156c4d3defc5813f74d27d53e01e613ab6e85235ce8a02460d72b3b.jpg",
+   "hosted": true,
+   "sha256": "99b1c8260156c4d3defc5813f74d27d53e01e613ab6e85235ce8a02460d72b3b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 799,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15215",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Michele Caprio, arXiv:2612.15215",
+   "attributionUrl": "https://arxiv.org/abs/2612.15215",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15489",
+ "ids": {
+  "arxiv": "2612.15489"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/04/042734633b1ba62b799f72cdf2166aee05493b16b8a9e719de9be567fec8993c.jpg",
+   "hosted": true,
+   "sha256": "042734633b1ba62b799f72cdf2166aee05493b16b8a9e719de9be567fec8993c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15489",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Thao Nguyen et al., arXiv:2612.15489",
+   "attributionUrl": "https://arxiv.org/abs/2612.15489",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

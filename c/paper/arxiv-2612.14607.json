@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14607",
+ "ids": {
+  "arxiv": "2612.14607"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e4/e4431ab993cf7b57be40d60c4fbfde0fc4ed5aad127bd722b5a55e8d6def19b3.jpg",
+   "hosted": true,
+   "sha256": "e4431ab993cf7b57be40d60c4fbfde0fc4ed5aad127bd722b5a55e8d6def19b3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14607",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xukun Qin et al., arXiv:2612.14607",
+   "attributionUrl": "https://arxiv.org/abs/2612.14607",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

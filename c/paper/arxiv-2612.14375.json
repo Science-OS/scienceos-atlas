@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14375",
+ "ids": {
+  "arxiv": "2612.14375"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b6/b60d010c564361828c0f3e1455c144340478b1669f3aefb5b8a0c93a3d0d1599.jpg",
+   "hosted": true,
+   "sha256": "b60d010c564361828c0f3e1455c144340478b1669f3aefb5b8a0c93a3d0d1599",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14375",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wenqi Guo et al., arXiv:2612.14375",
+   "attributionUrl": "https://arxiv.org/abs/2612.14375",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

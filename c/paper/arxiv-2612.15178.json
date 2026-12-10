@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15178",
+ "ids": {
+  "arxiv": "2612.15178"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f7/f7e69aa1426e55bd75ebd994b087d5e39a79b0d4fd278dad74468f777de9cbdf.jpg",
+   "hosted": true,
+   "sha256": "f7e69aa1426e55bd75ebd994b087d5e39a79b0d4fd278dad74468f777de9cbdf",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15178",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Riccardo Revalor et al., arXiv:2612.15178",
+   "attributionUrl": "https://arxiv.org/abs/2612.15178",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15122",
+ "ids": {
+  "arxiv": "2612.15122"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9e/9ef1268848c35ce62a3820b5e63a2c672af97859003eb1d16b82273ce8eb5d24.jpg",
+   "hosted": true,
+   "sha256": "9ef1268848c35ce62a3820b5e63a2c672af97859003eb1d16b82273ce8eb5d24",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15122",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Elkaïoum M. Moutuou et al., arXiv:2612.15122",
+   "attributionUrl": "https://arxiv.org/abs/2612.15122",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

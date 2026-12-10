@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07754",
+ "ids": {
+  "arxiv": "2612.07754"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4b/4b3f3c706e533bde40d953e4431cac5b94fc16e79f1719507a5c03d089950cdd.jpg",
+   "hosted": true,
+   "sha256": "4b3f3c706e533bde40d953e4431cac5b94fc16e79f1719507a5c03d089950cdd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07754",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mihailo Stojnic, arXiv:2612.07754",
+   "attributionUrl": "https://arxiv.org/abs/2612.07754",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

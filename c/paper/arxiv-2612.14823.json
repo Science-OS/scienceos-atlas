@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14823",
+ "ids": {
+  "arxiv": "2612.14823"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b1/b1af3176ef89eab099837fc2a195aee6d2564d6a44b42456ecf0751a7196196c.jpg",
+   "hosted": true,
+   "sha256": "b1af3176ef89eab099837fc2a195aee6d2564d6a44b42456ecf0751a7196196c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14823",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wenyan Chen et al., arXiv:2612.14823",
+   "attributionUrl": "https://arxiv.org/abs/2612.14823",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

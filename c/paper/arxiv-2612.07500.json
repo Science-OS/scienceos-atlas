@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07500",
+ "ids": {
+  "arxiv": "2612.07500"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7c/7c9f0cf2720403cd08a20c12ba3862b359302b62fac0dcec274b685c3216ce66.jpg",
+   "hosted": true,
+   "sha256": "7c9f0cf2720403cd08a20c12ba3862b359302b62fac0dcec274b685c3216ce66",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07500",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Guannan Lai et al., arXiv:2612.07500",
+   "attributionUrl": "https://arxiv.org/abs/2612.07500",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

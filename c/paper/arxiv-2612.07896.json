@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07896",
+ "ids": {
+  "arxiv": "2612.07896"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7e/7e22dc05561004f7a82c9ebc0b27d68d1e6086c07d71c9c467e6704cf287cce3.jpg",
+   "hosted": true,
+   "sha256": "7e22dc05561004f7a82c9ebc0b27d68d1e6086c07d71c9c467e6704cf287cce3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07896",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Amartya Hatua et al., arXiv:2612.07896",
+   "attributionUrl": "https://arxiv.org/abs/2612.07896",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07321",
+ "ids": {
+  "arxiv": "2612.07321"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/28/28bbc067b97a57076631123ecb5517196d311990e66715f7186c48f305c0ba89.jpg",
+   "hosted": true,
+   "sha256": "28bbc067b97a57076631123ecb5517196d311990e66715f7186c48f305c0ba89",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07321",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Georg A. Gottwald, arXiv:2612.07321",
+   "attributionUrl": "https://arxiv.org/abs/2612.07321",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14582",
+ "ids": {
+  "arxiv": "2612.14582"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2e/2e2dece4b0c8d404139237af8e1a0ccd6b7734166f9167afcc6522db98b04985.jpg",
+   "hosted": true,
+   "sha256": "2e2dece4b0c8d404139237af8e1a0ccd6b7734166f9167afcc6522db98b04985",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14582",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Abolfazl Younesi et al., arXiv:2612.14582",
+   "attributionUrl": "https://arxiv.org/abs/2612.14582",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

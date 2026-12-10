@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01k6wgm65",
+ "ids": {
+  "wikidata": "Q105335883",
+  "ror": "01k6wgm65"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://ump.vnu.edu.vn/images/logo.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://ump.vnu.edu.vn",
+   "attributionUrl": "https://ump.vnu.edu.vn",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

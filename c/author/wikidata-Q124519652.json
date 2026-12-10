@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q124519652",
+ "ids": {
+  "orcid": "0000-0002-5811-3230",
+  "wikidata": "Q124519652",
+  "openalex": "A5073159336",
+  "github": "carlomarxdk",
+  "bluesky": "savcisens.com"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/carlomarxdk.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @carlomarxdk",
+   "attributionUrl": "https://github.com/carlomarxdk",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  },
+  {
+   "role": "photo",
+   "url": "https://cdn.bsky.app/img/avatar/plain/did:plc:spc3ac5g7antula7dcnqbp3u/bafkreicvrychmo4hijtzqaqvibnr2hsgodzwuducljpe6ee7d6ziemad7u",
+   "hosted": false,
+   "source": "bluesky",
+   "attribution": "Bluesky profile @savcisens.com",
+   "attributionUrl": "https://bsky.app/profile/savcisens.com",
+   "confidence": 0.85,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

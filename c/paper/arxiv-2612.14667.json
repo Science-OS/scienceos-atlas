@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14667",
+ "ids": {
+  "arxiv": "2612.14667"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0f/0f4d439127596c34f69f4e3f5becb1fbfb482ef6fb85eeb194860bcaac6617e0.jpg",
+   "hosted": true,
+   "sha256": "0f4d439127596c34f69f4e3f5becb1fbfb482ef6fb85eeb194860bcaac6617e0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14667",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xuan-Phuc Phan-Nguyen et al., arXiv:2612.14667",
+   "attributionUrl": "https://arxiv.org/abs/2612.14667",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

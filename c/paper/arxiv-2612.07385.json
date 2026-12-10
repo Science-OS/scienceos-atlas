@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07385",
+ "ids": {
+  "arxiv": "2612.07385"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9f/9f6e1656ba4b078567a89690dae6fd8cbde26161868c26228a7d20d395225c2c.jpg",
+   "hosted": true,
+   "sha256": "9f6e1656ba4b078567a89690dae6fd8cbde26161868c26228a7d20d395225c2c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07385",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Asbjørn Munk et al., arXiv:2612.07385",
+   "attributionUrl": "https://arxiv.org/abs/2612.07385",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

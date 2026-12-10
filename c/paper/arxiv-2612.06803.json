@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06803",
+ "ids": {
+  "arxiv": "2612.06803"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d0/d01c28f6a7201779afd88f39ccafd33f7f1329164aec2245dc7bed5052f394bb.jpg",
+   "hosted": true,
+   "sha256": "d01c28f6a7201779afd88f39ccafd33f7f1329164aec2245dc7bed5052f394bb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06803",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yusen Peng et al., arXiv:2612.06803",
+   "attributionUrl": "https://arxiv.org/abs/2612.06803",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

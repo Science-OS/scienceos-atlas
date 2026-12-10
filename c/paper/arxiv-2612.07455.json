@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07455",
+ "ids": {
+  "arxiv": "2612.07455"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/af/af8b77e96428f2997e5a126cc22955c9013359c29a211853d449df79888526ac.jpg",
+   "hosted": true,
+   "sha256": "af8b77e96428f2997e5a126cc22955c9013359c29a211853d449df79888526ac",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07455",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Guangyuan Wang et al., arXiv:2612.07455",
+   "attributionUrl": "https://arxiv.org/abs/2612.07455",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

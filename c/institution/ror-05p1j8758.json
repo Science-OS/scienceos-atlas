@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05p1j8758",
+ "ids": {
+  "wikidata": "Q31249",
+  "ror": "05p1j8758"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5a/5a4222b708229fd60ad2573b6e3a890fbe5483a4d733402cffa54a9865a28f1f.webp",
+   "hosted": true,
+   "sha256": "5a4222b708229fd60ad2573b6e3a890fbe5483a4d733402cffa54a9865a28f1f",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 61,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kansas_State_University_wordmark.svg",
+   "license": "Public domain",
+   "attribution": "Kansas State University.",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kansas_State_University_wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

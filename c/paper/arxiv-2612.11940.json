@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11940",
+ "ids": {
+  "arxiv": "2612.11940"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/af/af93fd71e8cb5720ac21cf560a302c64519ebefa3f4ac3f66065eef45a42e619.jpg",
+   "hosted": true,
+   "sha256": "af93fd71e8cb5720ac21cf560a302c64519ebefa3f4ac3f66065eef45a42e619",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11940",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Monish Soundar Raj, arXiv:2612.11940",
+   "attributionUrl": "https://arxiv.org/abs/2612.11940",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15356",
+ "ids": {
+  "arxiv": "2612.15356"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ad/ad945d2d3ce1f649d4747894ab295015a7b22bd02099dac7593d17df67e65735.jpg",
+   "hosted": true,
+   "sha256": "ad945d2d3ce1f649d4747894ab295015a7b22bd02099dac7593d17df67e65735",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15356",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Piergiulio Tempesta, arXiv:2612.15356",
+   "attributionUrl": "https://arxiv.org/abs/2612.15356",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

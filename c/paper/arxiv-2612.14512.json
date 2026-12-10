@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14512",
+ "ids": {
+  "arxiv": "2612.14512"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/48/482c8cf7c4fa97d6adbfa67cfdf9279343567b3ad2dee154d10fdff6a0962e56.jpg",
+   "hosted": true,
+   "sha256": "482c8cf7c4fa97d6adbfa67cfdf9279343567b3ad2dee154d10fdff6a0962e56",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14512",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Bastien Dubail, arXiv:2612.14512",
+   "attributionUrl": "https://arxiv.org/abs/2612.14512",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

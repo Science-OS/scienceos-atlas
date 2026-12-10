@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07765",
+ "ids": {
+  "arxiv": "2612.07765"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c3/c3e385fd8e10f18037eda6b4e4cfd6d3459d407a26285179e3e5cf0d2a2d44a2.jpg",
+   "hosted": true,
+   "sha256": "c3e385fd8e10f18037eda6b4e4cfd6d3459d407a26285179e3e5cf0d2a2d44a2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07765",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Gyujun Jeong et al., arXiv:2612.07765",
+   "attributionUrl": "https://arxiv.org/abs/2612.07765",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

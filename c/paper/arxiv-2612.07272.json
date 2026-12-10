@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07272",
+ "ids": {
+  "arxiv": "2612.07272"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/00/00b6b98df6c54d3e511fbae08c847941a35c64915f4e236c8598e60a0abfdf72.jpg",
+   "hosted": true,
+   "sha256": "00b6b98df6c54d3e511fbae08c847941a35c64915f4e236c8598e60a0abfdf72",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07272",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tamás P. Papp et al., arXiv:2612.07272",
+   "attributionUrl": "https://arxiv.org/abs/2612.07272",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

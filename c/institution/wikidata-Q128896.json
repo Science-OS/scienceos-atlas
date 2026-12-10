@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q128896",
+ "ids": {
+  "wikidata": "Q128896",
+  "ror": "04kd6c783"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d4/d4f3e7cacc5be335b2dee6356e25135cc2c12b25af51afa03d192d20e5392259.webp",
+   "hosted": true,
+   "sha256": "d4f3e7cacc5be335b2dee6356e25135cc2c12b25af51afa03d192d20e5392259",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 61,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AMD_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Advanced Micro Devices, Inc.",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:AMD_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

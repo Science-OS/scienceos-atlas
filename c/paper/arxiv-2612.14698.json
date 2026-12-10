@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14698",
+ "ids": {
+  "arxiv": "2612.14698"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ea/ea203356c4187f514e6efb325353beadf26ad229ea1423bfa6c6cd4ce2f1c482.jpg",
+   "hosted": true,
+   "sha256": "ea203356c4187f514e6efb325353beadf26ad229ea1423bfa6c6cd4ce2f1c482",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14698",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Martin Hohmann, arXiv:2612.14698",
+   "attributionUrl": "https://arxiv.org/abs/2612.14698",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

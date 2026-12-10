@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13678",
+ "ids": {
+  "arxiv": "2612.13678"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ed/ed52823c7b4bf79a9ebca9690f1ef6f73fb04fade024f0b456f70085dc8f4c66.jpg",
+   "hosted": true,
+   "sha256": "ed52823c7b4bf79a9ebca9690f1ef6f73fb04fade024f0b456f70085dc8f4c66",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13678",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Niladri Shekhar Dutt et al., arXiv:2612.13678",
+   "attributionUrl": "https://arxiv.org/abs/2612.13678",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

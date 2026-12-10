@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07727",
+ "ids": {
+  "arxiv": "2612.07727"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/de/de1e80e477517f6afbd6e15836ed47d7fa2c3514441dcb3a3a8d35e9dca370ce.jpg",
+   "hosted": true,
+   "sha256": "de1e80e477517f6afbd6e15836ed47d7fa2c3514441dcb3a3a8d35e9dca370ce",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07727",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Yirui Wang et al., arXiv:2612.07727",
+   "attributionUrl": "https://arxiv.org/abs/2612.07727",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

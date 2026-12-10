@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14941",
+ "ids": {
+  "arxiv": "2612.14941"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a3/a38986308fd5e2dd7f00355e403544fced5fe26713f5b78cdd93a336214794c1.jpg",
+   "hosted": true,
+   "sha256": "a38986308fd5e2dd7f00355e403544fced5fe26713f5b78cdd93a336214794c1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14941",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Junwei Su et al., arXiv:2612.14941",
+   "attributionUrl": "https://arxiv.org/abs/2612.14941",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

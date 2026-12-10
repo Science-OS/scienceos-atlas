@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13810",
+ "ids": {
+  "arxiv": "2612.13810"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/db/db572d383fc1bcc50ba15750012fcaa0e2ae9ef86c56c8bdf9429e3da5300724.jpg",
+   "hosted": true,
+   "sha256": "db572d383fc1bcc50ba15750012fcaa0e2ae9ef86c56c8bdf9429e3da5300724",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13810",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Weijie Zhou et al., arXiv:2612.13810",
+   "attributionUrl": "https://arxiv.org/abs/2612.13810",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

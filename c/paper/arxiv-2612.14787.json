@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14787",
+ "ids": {
+  "arxiv": "2612.14787"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/36/365238a5146125156ecfe5eb113a4fa2ac9bc76cb87b83a102681c1c17a32431.jpg",
+   "hosted": true,
+   "sha256": "365238a5146125156ecfe5eb113a4fa2ac9bc76cb87b83a102681c1c17a32431",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14787",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lanpeng Ji et al., arXiv:2612.14787",
+   "attributionUrl": "https://arxiv.org/abs/2612.14787",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q29122978",
+ "ids": {
+  "wikidata": "Q29122978",
+  "ror": "04185av43"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ihi.co.jp/icon/icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.ihi.co.jp/en/",
+   "attributionUrl": "https://www.ihi.co.jp/en/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

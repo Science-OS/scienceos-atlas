@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q4005887",
+ "ids": {
+  "wikidata": "Q4005887",
+  "ror": "03znjxt55"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/11/1103dafd65c3e963f2754d23009e25dcbcaf245453771f346a1bfad96fc12d73.webp",
+   "hosted": true,
+   "sha256": "1103dafd65c3e963f2754d23009e25dcbcaf245453771f346a1bfad96fc12d73",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 89,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Unimercatorum_logo.svg",
+   "license": "Public domain",
+   "attribution": "Logo: Università Telematica Universitas Mercatorum Vector: Arrow303",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Unimercatorum_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

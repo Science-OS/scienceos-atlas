@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15037",
+ "ids": {
+  "arxiv": "2612.15037"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/58/58723ec91a3721eb472c590071bc2c68f47641d6c4ad9629b74c4af485d410e1.jpg",
+   "hosted": true,
+   "sha256": "58723ec91a3721eb472c590071bc2c68f47641d6c4ad9629b74c4af485d410e1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15037",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Davide Caffagni et al., arXiv:2612.15037",
+   "attributionUrl": "https://arxiv.org/abs/2612.15037",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

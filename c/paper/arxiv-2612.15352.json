@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15352",
+ "ids": {
+  "arxiv": "2612.15352"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2f/2fb552ef181f83a24cccd0534289f3719d20ee2e371e99b8bed1ac3102ad7c29.jpg",
+   "hosted": true,
+   "sha256": "2fb552ef181f83a24cccd0534289f3719d20ee2e371e99b8bed1ac3102ad7c29",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15352",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jiaji Deng et al., arXiv:2612.15352",
+   "attributionUrl": "https://arxiv.org/abs/2612.15352",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

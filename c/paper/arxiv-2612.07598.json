@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07598",
+ "ids": {
+  "arxiv": "2612.07598"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ca/caf2df5874e7b669d07610f630f65e19b8a6ebc6b33f26f68a032496e21f1b25.jpg",
+   "hosted": true,
+   "sha256": "caf2df5874e7b669d07610f630f65e19b8a6ebc6b33f26f68a032496e21f1b25",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07598",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Maria Rigaki et al., arXiv:2612.07598",
+   "attributionUrl": "https://arxiv.org/abs/2612.07598",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}

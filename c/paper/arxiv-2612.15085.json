@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15085",
+ "ids": {
+  "arxiv": "2612.15085"
+ },
+ "updatedAt": "2026-12-10T21:07:18Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/77/77004a280a1d1ab5aa4ecad4b960f2e92b2055d2037b22a006f7a4f0ab56fc64.jpg",
+   "hosted": true,
+   "sha256": "77004a280a1d1ab5aa4ecad4b960f2e92b2055d2037b22a006f7a4f0ab56fc64",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15085",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tabea Frisch et al., arXiv:2612.15085",
+   "attributionUrl": "https://arxiv.org/abs/2612.15085",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-10T21:07:18Z"
+  }
+ ]
+}
