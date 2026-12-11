@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.06810",
+ "ids": {
+  "arxiv": "2612.06810"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/28/283b2e66bcd41b0950b713ff41bc4cc7d3a8bf2ee178d33cbbd3f10162aa26cd.jpg",
+   "hosted": true,
+   "sha256": "283b2e66bcd41b0950b713ff41bc4cc7d3a8bf2ee178d33cbbd3f10162aa26cd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.06810",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kangqiao Liu, arXiv:2612.06810",
+   "attributionUrl": "https://arxiv.org/abs/2612.06810",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

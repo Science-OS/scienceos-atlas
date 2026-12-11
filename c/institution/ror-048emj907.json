@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-048emj907",
+ "ids": {
+  "wikidata": "Q7270344",
+  "ror": "048emj907"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.uhb.nhs.uk%2Fabout-us.htm&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.uhb.nhs.uk/about-us.htm",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

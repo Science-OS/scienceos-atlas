@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14376",
+ "ids": {
+  "arxiv": "2612.14376"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/20/202ad4d048d6838082f040b1278b7e315fb26a0c25186cb9a035599c461f040e.jpg",
+   "hosted": true,
+   "sha256": "202ad4d048d6838082f040b1278b7e315fb26a0c25186cb9a035599c461f040e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14376",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xingjian Zhang, arXiv:2612.14376",
+   "attributionUrl": "https://arxiv.org/abs/2612.14376",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

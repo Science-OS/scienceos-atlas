@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05njkjr15",
+ "ids": {
+  "ror": "05njkjr15"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.manchesterbrc.nihr.ac.uk/wp-content/uploads/2026/07/favicon-200x200.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.manchesterbrc.nihr.ac.uk/",
+   "attributionUrl": "https://www.manchesterbrc.nihr.ac.uk/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

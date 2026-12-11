@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16918",
+ "ids": {
+  "arxiv": "2612.16918"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/45/453991df87a9de8f2e586e66c9f241465dbba76bceae3636e3369e4a6dd274c9.jpg",
+   "hosted": true,
+   "sha256": "453991df87a9de8f2e586e66c9f241465dbba76bceae3636e3369e4a6dd274c9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16918",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Weiyu Zhao et al., arXiv:2612.16918",
+   "attributionUrl": "https://arxiv.org/abs/2612.16918",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

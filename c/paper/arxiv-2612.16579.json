@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16579",
+ "ids": {
+  "arxiv": "2612.16579"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0c/0c5f40dc69a6468f204c67c0cfb3faf52214800ecc814ff1383563607edab351.jpg",
+   "hosted": true,
+   "sha256": "0c5f40dc69a6468f204c67c0cfb3faf52214800ecc814ff1383563607edab351",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16579",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wolin Liang et al., arXiv:2612.16579",
+   "attributionUrl": "https://arxiv.org/abs/2612.16579",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

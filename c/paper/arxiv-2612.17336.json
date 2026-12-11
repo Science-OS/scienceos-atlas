@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17336",
+ "ids": {
+  "arxiv": "2612.17336"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/07/0752065924b2eb99785a40fc26ad19b23a4b71685ef02576878996729104dbcb.jpg",
+   "hosted": true,
+   "sha256": "0752065924b2eb99785a40fc26ad19b23a4b71685ef02576878996729104dbcb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17336",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Cheng-De Fan et al., arXiv:2612.17336",
+   "attributionUrl": "https://arxiv.org/abs/2612.17336",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

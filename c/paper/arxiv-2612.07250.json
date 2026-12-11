@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07250",
+ "ids": {
+  "arxiv": "2612.07250"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/97/973bb52ceb4e111f1408f6b6712726b7758195221fc5e351b3714864034850ba.jpg",
+   "hosted": true,
+   "sha256": "973bb52ceb4e111f1408f6b6712726b7758195221fc5e351b3714864034850ba",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07250",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Liam Cregg et al., arXiv:2612.07250",
+   "attributionUrl": "https://arxiv.org/abs/2612.07250",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

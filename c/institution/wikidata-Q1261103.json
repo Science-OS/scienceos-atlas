@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1261103",
+ "ids": {
+  "wikidata": "Q1261103",
+  "ror": "0131d6623"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6a/6a3711c1215336e2aac1ce837a30b7649a685f35e3fe352d5e75b339d0e7452f.webp",
+   "hosted": true,
+   "sha256": "6a3711c1215336e2aac1ce837a30b7649a685f35e3fe352d5e75b339d0e7452f",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 79,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Algoma_University_wordmark.svg",
+   "license": "Public domain",
+   "attribution": "Algoma University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Algoma_University_wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

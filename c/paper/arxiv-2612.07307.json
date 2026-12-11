@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07307",
+ "ids": {
+  "arxiv": "2612.07307"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b8/b893de968a009c3e995bece89a13efaa1e822ac09ce49129697ebdc8c6c0e14e.jpg",
+   "hosted": true,
+   "sha256": "b893de968a009c3e995bece89a13efaa1e822ac09ce49129697ebdc8c6c0e14e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07307",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Peiyang Liu et al., arXiv:2612.07307",
+   "attributionUrl": "https://arxiv.org/abs/2612.07307",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

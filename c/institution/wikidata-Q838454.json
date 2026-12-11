@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q838454",
+ "ids": {
+  "wikidata": "Q838454",
+  "ror": "0309cs235"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4b/4b45cc987dfe76d4a460b4e9a7804ba65eabfd795129e9c7092aefab0d56fcfe.webp",
+   "hosted": true,
+   "sha256": "4b45cc987dfe76d4a460b4e9a7804ba65eabfd795129e9c7092aefab0d56fcfe",
+   "mime": "image/webp",
+   "width": 175,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_ENSTA_Paris.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Nico.sigh",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_ENSTA_Paris.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

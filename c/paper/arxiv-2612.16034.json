@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16034",
+ "ids": {
+  "arxiv": "2612.16034"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/bb/bbdce3374c1bbe60b5327c69e27ecb8459b1fe9a32b92ebee99cca300cd02eeb.jpg",
+   "hosted": true,
+   "sha256": "bbdce3374c1bbe60b5327c69e27ecb8459b1fe9a32b92ebee99cca300cd02eeb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16034",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Guanqun Yang et al., arXiv:2612.16034",
+   "attributionUrl": "https://arxiv.org/abs/2612.16034",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

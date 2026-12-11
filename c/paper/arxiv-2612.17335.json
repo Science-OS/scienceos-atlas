@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17335",
+ "ids": {
+  "arxiv": "2612.17335"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d5/d5fe9b465dbae5897be43bf41b86f0bfa4638d3a7e7fe8cf54e10aa3b6799d09.jpg",
+   "hosted": true,
+   "sha256": "d5fe9b465dbae5897be43bf41b86f0bfa4638d3a7e7fe8cf54e10aa3b6799d09",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17335",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Honggyu An et al., arXiv:2612.17335",
+   "attributionUrl": "https://arxiv.org/abs/2612.17335",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17246",
+ "ids": {
+  "arxiv": "2612.17246"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/87/875b1c92a1de7fb384c3a4feb86aa5b88e63004e4ffef6b9f973440e6fa43350.jpg",
+   "hosted": true,
+   "sha256": "875b1c92a1de7fb384c3a4feb86aa5b88e63004e4ffef6b9f973440e6fa43350",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17246",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Fei Shen et al., arXiv:2612.17246",
+   "attributionUrl": "https://arxiv.org/abs/2612.17246",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

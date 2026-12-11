@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.08720",
+ "ids": {
+  "arxiv": "2612.08720"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/99/999ac59323cd8c2cc274db72d49e3c867c8f36fc13ea1ea246f8d13e014f6689.jpg",
+   "hosted": true,
+   "sha256": "999ac59323cd8c2cc274db72d49e3c867c8f36fc13ea1ea246f8d13e014f6689",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.08720",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ruqiya Bin Safi, arXiv:2612.08720",
+   "attributionUrl": "https://arxiv.org/abs/2612.08720",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

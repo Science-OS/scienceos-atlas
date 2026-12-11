@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16168",
+ "ids": {
+  "arxiv": "2612.16168"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b2/b25fd88bd6d441fbfab7f108cdd5adfaac8a0a36455c11be088ac06ddd55025c.jpg",
+   "hosted": true,
+   "sha256": "b25fd88bd6d441fbfab7f108cdd5adfaac8a0a36455c11be088ac06ddd55025c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16168",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jize Zhang et al., arXiv:2612.16168",
+   "attributionUrl": "https://arxiv.org/abs/2612.16168",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

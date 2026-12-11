@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q10814056",
+ "ids": {
+  "wikidata": "Q10814056",
+  "ror": "03ydkyb10"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1c/1cf04445cbe478d07d87a272e5fd2e4ea787845747b2065d787c289538fbdba0.webp",
+   "hosted": true,
+   "sha256": "1cf04445cbe478d07d87a272e5fd2e4ea787845747b2065d787c289538fbdba0",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 71,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universities_of_Wisconsin_wordmark.svg",
+   "license": "Public domain",
+   "attribution": "Universities of Wisconsin",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universities_of_Wisconsin_wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

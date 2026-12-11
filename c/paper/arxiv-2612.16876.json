@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16876",
+ "ids": {
+  "arxiv": "2612.16876"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b5/b5861716ac2ff59d64fd61929b6fb49d119e363c735ea9b8d161b6d91bdaed32.jpg",
+   "hosted": true,
+   "sha256": "b5861716ac2ff59d64fd61929b6fb49d119e363c735ea9b8d161b6d91bdaed32",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16876",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Daniel Seifert et al., arXiv:2612.16876",
+   "attributionUrl": "https://arxiv.org/abs/2612.16876",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

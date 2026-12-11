@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15683",
+ "ids": {
+  "arxiv": "2612.15683"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/58/586189fc9f132a18dd14e7ccdbdfca67696f84da9b85226ee8bcb96ecb4f2dd3.jpg",
+   "hosted": true,
+   "sha256": "586189fc9f132a18dd14e7ccdbdfca67696f84da9b85226ee8bcb96ecb4f2dd3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15683",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Daniel Zou et al., arXiv:2612.15683",
+   "attributionUrl": "https://arxiv.org/abs/2612.15683",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

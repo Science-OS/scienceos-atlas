@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05ccjmp23",
+ "ids": {
+  "ror": "05ccjmp23"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.birminghambrc.nihr.ac.uk/wp-content/uploads/2026/08/cropped-android-chrome-512x512-1-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.birminghambrc.nihr.ac.uk/",
+   "attributionUrl": "https://www.birminghambrc.nihr.ac.uk/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

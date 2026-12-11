@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17331",
+ "ids": {
+  "arxiv": "2612.17331"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/60/60c543cdd622888c3fdf7a591412edd64449b8f4d4006e9d095ee900e8d9ff30.jpg",
+   "hosted": true,
+   "sha256": "60c543cdd622888c3fdf7a591412edd64449b8f4d4006e9d095ee900e8d9ff30",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17331",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Clinton Enwerem et al., arXiv:2612.17331",
+   "attributionUrl": "https://arxiv.org/abs/2612.17331",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

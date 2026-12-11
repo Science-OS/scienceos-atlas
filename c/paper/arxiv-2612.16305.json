@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16305",
+ "ids": {
+  "arxiv": "2612.16305"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/39/3915c3c3b61c2287ed53bd19442d42d591e1f9daa2ab1f58a713e16b4ae1e4cb.jpg",
+   "hosted": true,
+   "sha256": "3915c3c3b61c2287ed53bd19442d42d591e1f9daa2ab1f58a713e16b4ae1e4cb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16305",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Anqi Li, arXiv:2612.16305",
+   "attributionUrl": "https://arxiv.org/abs/2612.16305",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

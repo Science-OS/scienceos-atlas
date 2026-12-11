@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17291",
+ "ids": {
+  "arxiv": "2612.17291"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/df/df3ecd5ce92268096f4b67634d2f5a5e2bb3cc43819b543bb752b8b0e9ba2a74.jpg",
+   "hosted": true,
+   "sha256": "df3ecd5ce92268096f4b67634d2f5a5e2bb3cc43819b543bb752b8b0e9ba2a74",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17291",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Le Shen, arXiv:2612.17291",
+   "attributionUrl": "https://arxiv.org/abs/2612.17291",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

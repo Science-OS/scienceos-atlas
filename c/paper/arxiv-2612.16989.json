@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16989",
+ "ids": {
+  "arxiv": "2612.16989"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a2/a2701b3500b78f5a8f3bfd489a10ababa430ad666aefe64bc22821364f31e5c1.jpg",
+   "hosted": true,
+   "sha256": "a2701b3500b78f5a8f3bfd489a10ababa430ad666aefe64bc22821364f31e5c1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16989",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Trung Hoa Dinh et al., arXiv:2612.16989",
+   "attributionUrl": "https://arxiv.org/abs/2612.16989",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

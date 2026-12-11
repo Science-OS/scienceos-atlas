@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14114",
+ "ids": {
+  "arxiv": "2612.14114"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0d/0de8d9df3ebf5f12e76be21965cb1e02a5f71bbc0b8d338a9264bf0dd052be1c.jpg",
+   "hosted": true,
+   "sha256": "0de8d9df3ebf5f12e76be21965cb1e02a5f71bbc0b8d338a9264bf0dd052be1c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14114",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Runsheng Yu et al., arXiv:2612.14114",
+   "attributionUrl": "https://arxiv.org/abs/2612.14114",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}

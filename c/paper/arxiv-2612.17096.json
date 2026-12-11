@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17096",
+ "ids": {
+  "arxiv": "2612.17096"
+ },
+ "updatedAt": "2026-12-11T22:13:05Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ad/adf0b27c8621f5a942eb5d9c0f65044ae66373b964c6d194b514617e3918c521.jpg",
+   "hosted": true,
+   "sha256": "adf0b27c8621f5a942eb5d9c0f65044ae66373b964c6d194b514617e3918c521",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17096",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tom Yates et al., arXiv:2612.17096",
+   "attributionUrl": "https://arxiv.org/abs/2612.17096",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-11T22:13:05Z"
+  }
+ ]
+}
