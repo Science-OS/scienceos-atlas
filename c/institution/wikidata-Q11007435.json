@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q11007435",
+ "ids": {
+  "wikidata": "Q11007435",
+  "ror": "009yjbg58"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.nddu.edu.ph/wp-content/uploads/2021/06/cropped-NDDU-Site-Favicon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.nddu.edu.ph/",
+   "attributionUrl": "http://www.nddu.edu.ph/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}

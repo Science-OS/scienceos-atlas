@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-029jj9438",
+ "ids": {
+  "wikidata": "Q1817686",
+  "ror": "029jj9438"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5d/5d95d41dba7c948f09965ba06592edbc28dcbec3c3f7f77f4a9cf236f129c54a.webp",
+   "hosted": true,
+   "sha256": "5d95d41dba7c948f09965ba06592edbc28dcbec3c3f7f77f4a9cf236f129c54a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 150,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Troy_University_logo.png",
+   "license": "Public domain",
+   "attribution": "Troy University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Troy_University_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}

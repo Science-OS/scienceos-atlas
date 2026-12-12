@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1518320",
+ "ids": {
+  "wikidata": "Q1518320",
+  "ror": "05qt8tf94"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.cut.ac.cy/digitalAssets/17/17780_100CUT-LOGO-EN-WEB.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.cut.ac.cy",
+   "attributionUrl": "https://www.cut.ac.cy",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}

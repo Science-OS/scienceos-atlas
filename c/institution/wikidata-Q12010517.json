@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q12010517",
+ "ids": {
+  "wikidata": "Q12010517",
+  "ror": "03tqeft14"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e7/e7181cbfd2482f9cc8159df475d7e303da85abc5ca0fcfbfacdb4dfd2592bac5.webp",
+   "hosted": true,
+   "sha256": "e7181cbfd2482f9cc8159df475d7e303da85abc5ca0fcfbfacdb4dfd2592bac5",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 47,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wentworth_institute_logo.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Wentworth_institute_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}

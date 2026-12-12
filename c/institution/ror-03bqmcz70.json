@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03bqmcz70",
+ "ids": {
+  "wikidata": "Q189441",
+  "ror": "03bqmcz70"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/09/093c806cfbddb3bc095e2270dabb0b8f9f4bcfb31a0ed50b063157b7f822adca.webp",
+   "hosted": true,
+   "sha256": "093c806cfbddb3bc095e2270dabb0b8f9f4bcfb31a0ed50b063157b7f822adca",
+   "mime": "image/webp",
+   "width": 154,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Herb_Uniwersytetu_Jagiello%C5%84skiego.svg",
+   "license": "Public domain",
+   "attribution": "Uniwersytet Jagielloński",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Herb_Uniwersytetu_Jagiello%C5%84skiego.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}

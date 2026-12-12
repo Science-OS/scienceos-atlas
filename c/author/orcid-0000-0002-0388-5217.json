@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-0388-5217",
+ "ids": {
+  "orcid": "0000-0002-0388-5217",
+  "wikidata": "Q52555649",
+  "openalex": "A5018609918"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/21/21f4ea4bf001603ffd0747744e65d4fca89ae022c4a01b7c9423ada0be56f18c.webp",
+   "hosted": true,
+   "sha256": "21f4ea4bf001603ffd0747744e65d4fca89ae022c4a01b7c9423ada0be56f18c",
+   "mime": "image/webp",
+   "width": 184,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serge_Belongie_in_Copenhagen.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Dicklyon",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Serge_Belongie_in_Copenhagen.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}

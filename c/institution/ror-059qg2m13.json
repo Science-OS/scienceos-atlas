@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-059qg2m13",
+ "ids": {
+  "wikidata": "Q1683113",
+  "ror": "059qg2m13"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c0/c0115479e7bb95e2add7cc4054997a07edb886fe9ed4233290c3337b6b3a8708.webp",
+   "hosted": true,
+   "sha256": "c0115479e7bb95e2add7cc4054997a07edb886fe9ed4233290c3337b6b3a8708",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emblem_of_JAMSTEC.svg",
+   "license": "Public domain",
+   "attribution": "国立研究開発法人 海洋研究開発機構",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Emblem_of_JAMSTEC.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00z7gjv76",
+ "ids": {
+  "wikidata": "Q30266377",
+  "ror": "00z7gjv76"
+ },
+ "updatedAt": "2026-12-12T20:56:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ttri.or.jp/cms/wp-content/uploads/2020/08/cropped-279066583b3c2d97db6430645137c36e-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.ttri.or.jp/",
+   "attributionUrl": "https://www.ttri.or.jp/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-12T20:56:03Z"
+  }
+ ]
+}
