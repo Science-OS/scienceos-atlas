@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q737835",
+ "ids": {
+  "wikidata": "Q737835",
+  "ror": "05vf56z40"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fut.ac.ir&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://ut.ac.ir",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

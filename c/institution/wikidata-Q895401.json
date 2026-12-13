@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q895401",
+ "ids": {
+  "wikidata": "Q895401",
+  "ror": "03gh96r95"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a6/a624122b6bd4eb669301a2e771a3b143d14ed02e382720f864b1e01c557b17a0.webp",
+   "hosted": true,
+   "sha256": "a624122b6bd4eb669301a2e771a3b143d14ed02e382720f864b1e01c557b17a0",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 52,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bowdoin_college_blacklogo.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Bowdoin_college_blacklogo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

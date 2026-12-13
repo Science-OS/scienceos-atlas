@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01ythxj32",
+ "ids": {
+  "wikidata": "Q782116",
+  "ror": "01ythxj32"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4f/4f7341eb4e0a7e804b159f4b3570cdcc32aa84f21873301763eee1c3cd7ebc36.webp",
+   "hosted": true,
+   "sha256": "4f7341eb4e0a7e804b159f4b3570cdcc32aa84f21873301763eee1c3cd7ebc36",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 107,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oakland_University_logo.png",
+   "license": "Public domain",
+   "attribution": "Oakland University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Oakland_University_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

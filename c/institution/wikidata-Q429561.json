@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q429561",
+ "ids": {
+  "wikidata": "Q429561",
+  "ror": "00c4e7y75"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a2/a2492ca7209fd6dc6109ed2f58c34748ccec2d4ec5ce6201572d7afdc6665e23.webp",
+   "hosted": true,
+   "sha256": "a2492ca7209fd6dc6109ed2f58c34748ccec2d4ec5ce6201572d7afdc6665e23",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 60,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wichita_State_University_logo.svg",
+   "license": "Public domain",
+   "attribution": "Wichita State University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Wichita_State_University_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

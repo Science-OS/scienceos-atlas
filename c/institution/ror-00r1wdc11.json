@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00r1wdc11",
+ "ids": {
+  "wikidata": "Q1451983",
+  "ror": "00r1wdc11"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e3/e3c9d7f62fc08b1c93ddfb47098e1fbbb2b62c9796d296dc1431c6d48ec271e9.webp",
+   "hosted": true,
+   "sha256": "e3c9d7f62fc08b1c93ddfb47098e1fbbb2b62c9796d296dc1431c6d48ec271e9",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 74,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fraunhofer-IESE_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Fraunhofer-IESE_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

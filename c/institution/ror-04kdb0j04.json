@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04kdb0j04",
+ "ids": {
+  "ror": "04kdb0j04"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.hzdr.de/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.hzdr.de/db/Cms?pNid=2423",
+   "attributionUrl": "http://www.hzdr.de/db/Cms?pNid=2423",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

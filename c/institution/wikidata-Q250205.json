@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q250205",
+ "ids": {
+  "wikidata": "Q250205",
+  "ror": "02xawj266"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/98/981a45edf8f80957bf8a44f775ae370fd986ba159b582b6864c7d6e84c7cf2ff.webp",
+   "hosted": true,
+   "sha256": "981a45edf8f80957bf8a44f775ae370fd986ba159b582b6864c7d6e84c7cf2ff",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 161,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Central_Michigan_University_wordmark.svg",
+   "license": "Public domain",
+   "attribution": "The University Uploaded by Two Hearted River at en.wikipedia",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Central_Michigan_University_wordmark.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

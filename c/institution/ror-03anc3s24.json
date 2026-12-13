@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03anc3s24",
+ "ids": {
+  "wikidata": "Q299015",
+  "ror": "03anc3s24"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1b/1b4c8ae28c6541a23deefd763d25bfddba0b31b02f86ee29a53925eb6f0ca09c.webp",
+   "hosted": true,
+   "sha256": "1b4c8ae28c6541a23deefd763d25bfddba0b31b02f86ee29a53925eb6f0ca09c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 112,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OEAW_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Österreichische Akadememie der Wissenschaften",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:OEAW_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

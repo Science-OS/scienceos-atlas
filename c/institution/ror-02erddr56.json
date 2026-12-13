@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02erddr56",
+ "ids": {
+  "wikidata": "Q16511698",
+  "ror": "02erddr56"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Flaboratoire-albert-fert.cnrs-thales.fr&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://laboratoire-albert-fert.cnrs-thales.fr",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

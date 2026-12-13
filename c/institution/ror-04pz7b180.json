@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04pz7b180",
+ "ids": {
+  "wikidata": "Q492234",
+  "ror": "04pz7b180"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9d/9d7baa1ebec7a7eacd1cfae0c55e6c49ed6706be3323983f1c30401774415158.webp",
+   "hosted": true,
+   "sha256": "9d7baa1ebec7a7eacd1cfae0c55e6c49ed6706be3323983f1c30401774415158",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 133,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BMFTR_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Press and Information Office of the Federal Government of Germany - Bundesministerium für Forschung, Technologie und Raumfahrt ( BMFTR )",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:BMFTR_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

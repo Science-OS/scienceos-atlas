@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-6986-5270",
+ "ids": {
+  "orcid": "0000-0001-6986-5270",
+  "wikidata": "Q90172077",
+  "openalex": "A5035220690"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a9/a95a10b5c9dc9f9fb0cdeb51e3b0cc70d80d69d545c3d14da5bd121522dda627.webp",
+   "hosted": true,
+   "sha256": "a95a10b5c9dc9f9fb0cdeb51e3b0cc70d80d69d545c3d14da5bd121522dda627",
+   "mime": "image/webp",
+   "width": 211,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christoph_Gorgulla_at_AAAS2026.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Runawaymo",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Christoph_Gorgulla_at_AAAS2026.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

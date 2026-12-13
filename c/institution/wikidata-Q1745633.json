@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1745633",
+ "ids": {
+  "wikidata": "Q1745633",
+  "ror": "0267vjk41"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/09/091f2f8edcfdcb9cf26b9ac636392e7913f5e3e844a102b5e73921563784563c.webp",
+   "hosted": true,
+   "sha256": "091f2f8edcfdcb9cf26b9ac636392e7913f5e3e844a102b5e73921563784563c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 47,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Hertfordshire_Logo.svg",
+   "license": "Public domain",
+   "attribution": "University of Hertfordshire",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Hertfordshire_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

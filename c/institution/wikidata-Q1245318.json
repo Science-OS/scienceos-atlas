@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1245318",
+ "ids": {
+  "wikidata": "Q1245318",
+  "ror": "05ctdxz19"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/05/053921589b8c46f4eeb56ec0f881c3d5ba63dabe682a38542a882313feae5d10.webp",
+   "hosted": true,
+   "sha256": "053921589b8c46f4eeb56ec0f881c3d5ba63dabe682a38542a882313feae5d10",
+   "mime": "image/webp",
+   "width": 198,
+   "height": 198,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UnimeLogo.gif",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "University of Messina",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UnimeLogo.gif",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

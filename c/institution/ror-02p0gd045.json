@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02p0gd045",
+ "ids": {
+  "wikidata": "Q219694",
+  "ror": "02p0gd045"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/39/39164a33cbe8935272145e8397e25329b48ef6a437805f28635c3680f2f253e9.webp",
+   "hosted": true,
+   "sha256": "39164a33cbe8935272145e8397e25329b48ef6a437805f28635c3680f2f253e9",
+   "mime": "image/webp",
+   "width": 224,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_de_la_Universidad_Complutense_de_Madrid.svg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Comedi",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Escudo_de_la_Universidad_Complutense_de_Madrid.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

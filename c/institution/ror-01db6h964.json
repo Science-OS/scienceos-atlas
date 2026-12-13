@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01db6h964",
+ "ids": {
+  "wikidata": "Q196559",
+  "ror": "01db6h964"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cc/cc9fd27084f2a609fd81b7dcda80d9ebdbfbb783acba87ce877770c5cc476a31.webp",
+   "hosted": true,
+   "sha256": "cc9fd27084f2a609fd81b7dcda80d9ebdbfbb783acba87ce877770c5cc476a31",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 37,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Iceland_Text.svg",
+   "license": "Public domain",
+   "attribution": "University of Iceland",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Iceland_Text.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

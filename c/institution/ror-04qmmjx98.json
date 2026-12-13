@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04qmmjx98",
+ "ids": {
+  "wikidata": "Q702499",
+  "ror": "04qmmjx98"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.uni-osnabrueck.de%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.uni-osnabrueck.de/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

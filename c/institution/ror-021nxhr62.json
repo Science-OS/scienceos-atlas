@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-021nxhr62",
+ "ids": {
+  "wikidata": "Q304878",
+  "ror": "021nxhr62"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e9/e943e12bb176b3567687a68e2798f40ddd93b210f41615f2dac944da73c114e6.webp",
+   "hosted": true,
+   "sha256": "e943e12bb176b3567687a68e2798f40ddd93b210f41615f2dac944da73c114e6",
+   "mime": "image/webp",
+   "width": 255,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NSF_logo.svg",
+   "license": "Public domain",
+   "attribution": "Adrian Apodaca for the National Science Foundation",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:NSF_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

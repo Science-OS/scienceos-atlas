@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5038452125",
+ "ids": {
+  "orcid": "0000-0002-3616-1610",
+  "wikidata": "Q28322492",
+  "openalex": "A5038452125"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/95/950b487bed88c931a60bee990a88bf648e00e767c07fa6f5f8ca3dbe5edd3b85.webp",
+   "hosted": true,
+   "sha256": "950b487bed88c931a60bee990a88bf648e00e767c07fa6f5f8ca3dbe5edd3b85",
+   "mime": "image/webp",
+   "width": 183,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michele_Vendruscolo.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Norris Weals",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Michele_Vendruscolo.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

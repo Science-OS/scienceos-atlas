@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q40326309",
+ "ids": {
+  "orcid": "0000-0002-1262-7252",
+  "wikidata": "Q40326309",
+  "openalex": "A5013638126"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/40/404035537c92b9c7eb20b0467a9443bdbccebc73331b6d3f73d43561f39f43a1.webp",
+   "hosted": true,
+   "sha256": "404035537c92b9c7eb20b0467a9443bdbccebc73331b6d3f73d43561f39f43a1",
+   "mime": "image/webp",
+   "width": 249,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Bronstein.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Michael Bronstein",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Michael_Bronstein.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

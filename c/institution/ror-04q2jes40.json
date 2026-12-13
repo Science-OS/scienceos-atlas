@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04q2jes40",
+ "ids": {
+  "wikidata": "Q3633126",
+  "ror": "04q2jes40"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/49/49bd36f4e34a8a9104e6a278bf69ef7c1c61ce3653dbe531d9134239bf727b08.webp",
+   "hosted": true,
+   "sha256": "49bd36f4e34a8a9104e6a278bf69ef7c1c61ce3653dbe531d9134239bf727b08",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 74,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UPES-New-Logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "UPES",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UPES-New-Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

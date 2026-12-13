@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-0345aqb42",
+ "ids": {
+  "ror": "0345aqb42"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://atuka.com/wp-content/uploads/2024/05/Atuka_Logo_RGB-4.svg",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://atuka.com/",
+   "attributionUrl": "https://atuka.com/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

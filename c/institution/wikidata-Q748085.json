@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q748085",
+ "ids": {
+  "wikidata": "Q748085",
+  "ror": "00x27da85"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ed/edee87f644b08d18eaa2a9cb27fd8330551da3280453af0fa08be469d5259300.webp",
+   "hosted": true,
+   "sha256": "edee87f644b08d18eaa2a9cb27fd8330551da3280453af0fa08be469d5259300",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_unipg.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Francesco Betti Sorbelli",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_unipg.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

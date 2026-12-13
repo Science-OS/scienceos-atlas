@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-031bsb921",
+ "ids": {
+  "wikidata": "Q317070",
+  "ror": "031bsb921"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/40/40d78833cf64593a544a59d9f5f5560810d836bde3312b357f187652cc569a36.webp",
+   "hosted": true,
+   "sha256": "40d78833cf64593a544a59d9f5f5560810d836bde3312b357f187652cc569a36",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 72,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uni-mannheim.svg",
+   "license": "Public domain",
+   "attribution": "Universität Mannheim",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Uni-mannheim.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}

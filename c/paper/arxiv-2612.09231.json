@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.09231",
+ "ids": {
+  "arxiv": "2612.09231"
+ },
+ "updatedAt": "2026-12-13T20:09:22Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4f/4fdd62221b454f7449e14f5501c3f9ec67e0dbc55146cb6d14e3b51081796ea9.jpg",
+   "hosted": true,
+   "sha256": "4fdd62221b454f7449e14f5501c3f9ec67e0dbc55146cb6d14e3b51081796ea9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.09231",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jason Toskov et al., arXiv:2612.09231",
+   "attributionUrl": "https://arxiv.org/abs/2612.09231",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-13T20:09:22Z"
+  }
+ ]
+}
