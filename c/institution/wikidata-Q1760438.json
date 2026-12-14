@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1760438",
+ "ids": {
+  "wikidata": "Q1760438",
+  "ror": "03v8adn41"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3e/3ea7c90494757778fd786cfa65487826595effc18a9d781a060e5f999114c563.webp",
+   "hosted": true,
+   "sha256": "3ea7c90494757778fd786cfa65487826595effc18a9d781a060e5f999114c563",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 85,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Queens_college_logo.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Queens_college_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

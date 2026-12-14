@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q309948",
+ "ids": {
+  "wikidata": "Q309948",
+  "ror": "04tsk2644"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b2/b29800150b42abe0ad1c9f0cb03efadcbae583c81598704b2c006a9676f4964e.webp",
+   "hosted": true,
+   "sha256": "b29800150b42abe0ad1c9f0cb03efadcbae583c81598704b2c006a9676f4964e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruhr-Universit%C3%A4t_Bochum_logo.svg",
+   "license": "Public domain",
+   "attribution": "Ruhr-Universität Bochum",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ruhr-Universit%C3%A4t_Bochum_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

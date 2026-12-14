@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1314158",
+ "ids": {
+  "wikidata": "Q1314158",
+  "ror": "00ty2a548"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.inl.gov%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.inl.gov/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

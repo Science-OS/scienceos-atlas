@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18443",
+ "ids": {
+  "arxiv": "2612.18443"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8e/8e4c405b8ba14605f68884ef11cf931af738a66bfd18f2876c2c173513be6f2e.jpg",
+   "hosted": true,
+   "sha256": "8e4c405b8ba14605f68884ef11cf931af738a66bfd18f2876c2c173513be6f2e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18443",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Katherine Shaw et al., arXiv:2612.18443",
+   "attributionUrl": "https://arxiv.org/abs/2612.18443",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

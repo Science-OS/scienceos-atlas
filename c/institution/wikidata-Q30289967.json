@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q30289967",
+ "ids": {
+  "wikidata": "Q30289967",
+  "ror": "02nc81e13"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ibm.com/content/dam/adobe-cms/default-images/icon-512x512.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.ibm.com/it-it/",
+   "attributionUrl": "https://www.ibm.com/it-it/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

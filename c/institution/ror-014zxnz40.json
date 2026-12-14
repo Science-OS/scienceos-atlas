@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-014zxnz40",
+ "ids": {
+  "wikidata": "Q458666",
+  "ror": "014zxnz40"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.tuiasi.ro/wp-content/uploads/2019/03/cropped-stema-universitatii-tuiasi-1-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.tuiasi.ro",
+   "attributionUrl": "https://www.tuiasi.ro",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

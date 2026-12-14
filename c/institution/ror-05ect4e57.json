@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05ect4e57",
+ "ids": {
+  "wikidata": "Q1521725",
+  "ror": "05ect4e57"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b9/b9cce9e46283c663885b5deb0892e9af066de77e140c0d389e4e046ecfa71919.webp",
+   "hosted": true,
+   "sha256": "b9cce9e46283c663885b5deb0892e9af066de77e140c0d389e4e046ecfa71919",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 80,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louisiana_State_University_%28logo%29.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Louisiana_State_University_(logo).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

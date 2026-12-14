@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2000129",
+ "ids": {
+  "wikidata": "Q2000129",
+  "ror": "01wspgy28"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8c/8c57fd35770803a6c28f5ad2d9ef12bd892b02b562962de80789f1a1ef92f608.webp",
+   "hosted": true,
+   "sha256": "8c57fd35770803a6c28f5ad2d9ef12bd892b02b562962de80789f1a1ef92f608",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 126,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Hawaii_at_Manoa_logo.png",
+   "license": "Public domain",
+   "attribution": "University of Hawaii at Manoa",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Hawaii_at_Manoa_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

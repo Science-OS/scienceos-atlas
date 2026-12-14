@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q79168559",
+ "ids": {
+  "orcid": "0000-0002-6921-6833",
+  "wikidata": "Q79168559",
+  "openalex": "A5085248097",
+  "github": "snavely"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/snavely.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @snavely",
+   "attributionUrl": "https://github.com/snavely",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17179",
+ "ids": {
+  "arxiv": "2612.17179"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f7/f7d7d7aa1eed6334c3118a01e60b45383b7a3232b9db279db2dbdc4a9c20f46b.jpg",
+   "hosted": true,
+   "sha256": "f7d7d7aa1eed6334c3118a01e60b45383b7a3232b9db279db2dbdc4a9c20f46b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17179",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Cristian Gutierrez-Gomez et al., arXiv:2612.17179",
+   "attributionUrl": "https://arxiv.org/abs/2612.17179",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

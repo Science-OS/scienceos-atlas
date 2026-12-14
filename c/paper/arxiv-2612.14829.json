@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14829",
+ "ids": {
+  "arxiv": "2612.14829"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6c/6cb470464bf44ee2804d53ca1e74f4b94e21bb4c77b0396c7bfe3fef19995342.jpg",
+   "hosted": true,
+   "sha256": "6cb470464bf44ee2804d53ca1e74f4b94e21bb4c77b0396c7bfe3fef19995342",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14829",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hengtao Wu et al., arXiv:2612.14829",
+   "attributionUrl": "https://arxiv.org/abs/2612.14829",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

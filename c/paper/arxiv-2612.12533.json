@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12533",
+ "ids": {
+  "arxiv": "2612.12533"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b4/b4fa0ede383c1541a366a89824aeacc1586da714d439b966a28ef5ada59d21bc.jpg",
+   "hosted": true,
+   "sha256": "b4fa0ede383c1541a366a89824aeacc1586da714d439b966a28ef5ada59d21bc",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12533",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Haowen Gao et al., arXiv:2612.12533",
+   "attributionUrl": "https://arxiv.org/abs/2612.12533",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

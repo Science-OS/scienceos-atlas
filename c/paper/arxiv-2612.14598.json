@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.14598",
+ "ids": {
+  "arxiv": "2612.14598"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/30/30d88fc74411e5f91782721a495a15614b188997d74f5435af35b994ab74f3a3.jpg",
+   "hosted": true,
+   "sha256": "30d88fc74411e5f91782721a495a15614b188997d74f5435af35b994ab74f3a3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.14598",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hengjie Zhu et al., arXiv:2612.14598",
+   "attributionUrl": "https://arxiv.org/abs/2612.14598",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

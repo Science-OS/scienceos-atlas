@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04fmkfb67",
+ "ids": {
+  "wikidata": "Q16924332",
+  "ror": "04fmkfb67"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/58/58c89446f15c87486151fc0b91a88272a4bf6ff2e0ed5d0b6e7d094007bb2429.webp",
+   "hosted": true,
+   "sha256": "58c89446f15c87486151fc0b91a88272a4bf6ff2e0ed5d0b6e7d094007bb2429",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 148,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/DJI_Innovations_logo.svg",
+   "license": "Public domain",
+   "attribution": "DJI Innovations",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:DJI_Innovations_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

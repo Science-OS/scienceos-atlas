@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04dawnj30",
+ "ids": {
+  "wikidata": "Q1783178",
+  "ror": "04dawnj30"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5f/5f3b43ce7dee5991f7509ad4c4dbbfef2ebd72e674093a403a82c1a49509e51c.webp",
+   "hosted": true,
+   "sha256": "5f3b43ce7dee5991f7509ad4c4dbbfef2ebd72e674093a403a82c1a49509e51c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 59,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UNC_Charlotte_Main_Horizontal.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Luquire 4201 Congress Street Suite 400 Charlotte, NC 28209",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UNC_Charlotte_Main_Horizontal.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

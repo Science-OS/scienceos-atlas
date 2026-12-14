@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q919256",
+ "ids": {
+  "wikidata": "Q919256",
+  "ror": "02xrw9r68"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4d/4d519c55910944adddd32d79968408660f3a16526f5828b3dd837f798a152ff5.webp",
+   "hosted": true,
+   "sha256": "4d519c55910944adddd32d79968408660f3a16526f5828b3dd837f798a152ff5",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 40,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quebec_univ_uqtr_wordmark.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Quebec_univ_uqtr_wordmark.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16826",
+ "ids": {
+  "arxiv": "2612.16826"
+ },
+ "updatedAt": "2026-12-14T23:03:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/51/51059963e51c07851208e64129b1dd49a6d06c5bf70c5887817a77a7201abd19.jpg",
+   "hosted": true,
+   "sha256": "51059963e51c07851208e64129b1dd49a6d06c5bf70c5887817a77a7201abd19",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16826",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Nicholas Kluge Corrêa et al., arXiv:2612.16826",
+   "attributionUrl": "https://arxiv.org/abs/2612.16826",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-14T23:03:14Z"
+  }
+ ]
+}
