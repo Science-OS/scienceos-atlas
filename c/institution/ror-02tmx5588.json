@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02tmx5588",
+ "ids": {
+  "wikidata": "Q1159256",
+  "ror": "02tmx5588"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/17/178d6a9c5eb13f6cd238bdca0b8f92780f12958479b0daa2e2701b3cfbac44aa.webp",
+   "hosted": true,
+   "sha256": "178d6a9c5eb13f6cd238bdca0b8f92780f12958479b0daa2e2701b3cfbac44aa",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 40,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Danaher_Corporation_logo.svg",
+   "license": "Public domain",
+   "attribution": "KarimKoueider",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Danaher_Corporation_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

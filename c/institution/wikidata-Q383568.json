@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q383568",
+ "ids": {
+  "wikidata": "Q383568",
+  "ror": "043nxc105"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/23/23ec08e26898c621e63e9f8b60aaf4c75e5c3acb29e3d917373d3aea119f5cdf.webp",
+   "hosted": true,
+   "sha256": "23ec08e26898c621e63e9f8b60aaf4c75e5c3acb29e3d917373d3aea119f5cdf",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 100,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitat_de_Val%C3%A8ncia_logo.svg",
+   "license": "Public domain",
+   "attribution": "Andreuvv",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universitat_de_Val%C3%A8ncia_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

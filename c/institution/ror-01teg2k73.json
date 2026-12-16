@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01teg2k73",
+ "ids": {
+  "wikidata": "Q30282179",
+  "ror": "01teg2k73"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://nihe.org.vn/wp-content/uploads/2025/12/Logo-Vien.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://nihe.org.vn",
+   "attributionUrl": "https://nihe.org.vn",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

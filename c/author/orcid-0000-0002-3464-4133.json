@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-3464-4133",
+ "ids": {
+  "orcid": "0000-0002-3464-4133",
+  "wikidata": "Q117254001",
+  "openalex": "A5090714150"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2a/2a0fddca39fa76afcae35dade8da24c569e0ec502c83fea82220f49973d1d5a3.webp",
+   "hosted": true,
+   "sha256": "2a0fddca39fa76afcae35dade8da24c569e0ec502c83fea82220f49973d1d5a3",
+   "mime": "image/webp",
+   "width": 186,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture_EM.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Valetale",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Picture_EM.png",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

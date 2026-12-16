@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23339",
+ "ids": {
+  "arxiv": "2612.23339"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fb/fba7b5d9046280a18314e36471bc17c3c1c0d869d11de255eeb6b5c0cc26458c.jpg",
+   "hosted": true,
+   "sha256": "fba7b5d9046280a18314e36471bc17c3c1c0d869d11de255eeb6b5c0cc26458c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23339",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ruiyang Xu et al., arXiv:2612.23339",
+   "attributionUrl": "https://arxiv.org/abs/2612.23339",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

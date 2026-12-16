@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-0036rpn28",
+ "ids": {
+  "wikidata": "Q12432",
+  "ror": "0036rpn28"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/08/0826b3c83e9cd2f969106390ef60887dad6d7328997916f73d09e68f080c34ee.webp",
+   "hosted": true,
+   "sha256": "0826b3c83e9cd2f969106390ef60887dad6d7328997916f73d09e68f080c34ee",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 85,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michigan_tech_univ_husky_logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Michigan_tech_univ_husky_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

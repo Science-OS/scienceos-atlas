@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01ckdn478",
+ "ids": {
+  "wikidata": "Q1317143",
+  "ror": "01ckdn478"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e8/e88a099fd27d6d00f289bbcf9a3d9ea81018ea1c086aced1501f662abea7dc8a.webp",
+   "hosted": true,
+   "sha256": "e88a099fd27d6d00f289bbcf9a3d9ea81018ea1c086aced1501f662abea7dc8a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 108,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Louisville_Logo.png",
+   "license": "Public domain",
+   "attribution": "The University of Louisville - Louisville",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Louisville_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

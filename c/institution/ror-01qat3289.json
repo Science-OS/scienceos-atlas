@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01qat3289",
+ "ids": {
+  "wikidata": "Q632240",
+  "ror": "01qat3289"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d5/d56ae2b6e08819934f7a377cb0ddaf5bcea4a0b1f0eb93faaeb757a1bdf81aae.webp",
+   "hosted": true,
+   "sha256": "d56ae2b6e08819934f7a377cb0ddaf5bcea4a0b1f0eb93faaeb757a1bdf81aae",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 140,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eli_Lilly_and_Company.svg",
+   "license": "Public domain",
+   "attribution": "Eli Lilly and Company, converted to PNG by Huwmanbeing",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Eli_Lilly_and_Company.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.07945",
+ "ids": {
+  "arxiv": "2612.07945"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ae/ae2d322352e36d92a4d6a772819d7256e47d480d1d3941fab5d81943dcc7e7ad.jpg",
+   "hosted": true,
+   "sha256": "ae2d322352e36d92a4d6a772819d7256e47d480d1d3941fab5d81943dcc7e7ad",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.07945",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Heyuan Li et al., arXiv:2612.07945",
+   "attributionUrl": "https://arxiv.org/abs/2612.07945",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

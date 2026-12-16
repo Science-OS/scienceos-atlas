@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q7232604",
+ "ids": {
+  "wikidata": "Q7232604",
+  "ror": "045hg4108"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cd/cd63ad0a6a6fde843f06ba972e4fc717cf946165369a89a2b2eb804abc54d987.webp",
+   "hosted": true,
+   "sha256": "cd63ad0a6a6fde843f06ba972e4fc717cf946165369a89a2b2eb804abc54d987",
+   "mime": "image/webp",
+   "width": 184,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Afa.png",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Estado Maior da Força Aérea",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Afa.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

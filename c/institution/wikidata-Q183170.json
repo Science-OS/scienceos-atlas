@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q183170",
+ "ids": {
+  "wikidata": "Q183170",
+  "ror": "01kd65564"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/27/27aca81e59f1320b6fd4b1be56c86f2f7511a412edb8203ea88d7303f80a637f.webp",
+   "hosted": true,
+   "sha256": "27aca81e59f1320b6fd4b1be56c86f2f7511a412edb8203ea88d7303f80a637f",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 85,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UTSA_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UTSA_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11004",
+ "ids": {
+  "arxiv": "2612.11004"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/60/603c50bc45e4477c1c3db1b5bfa281d1515299fe67c3361d51721e5c05517379.jpg",
+   "hosted": true,
+   "sha256": "603c50bc45e4477c1c3db1b5bfa281d1515299fe67c3361d51721e5c05517379",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11004",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yijing Chen et al., arXiv:2612.11004",
+   "attributionUrl": "https://arxiv.org/abs/2612.11004",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

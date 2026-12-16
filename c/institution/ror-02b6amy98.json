@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02b6amy98",
+ "ids": {
+  "wikidata": "Q7800212",
+  "ror": "02b6amy98"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.tjcu.edu.cn&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.tjcu.edu.cn",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

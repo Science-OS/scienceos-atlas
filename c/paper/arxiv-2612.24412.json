@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24412",
+ "ids": {
+  "arxiv": "2612.24412"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6a/6a4fbb2b1c17c46965d53b43a6e75b8217d29ae4df2087eafb275e53140c5c9c.jpg",
+   "hosted": true,
+   "sha256": "6a4fbb2b1c17c46965d53b43a6e75b8217d29ae4df2087eafb275e53140c5c9c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24412",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "François-René Rideau, arXiv:2612.24412",
+   "attributionUrl": "https://arxiv.org/abs/2612.24412",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

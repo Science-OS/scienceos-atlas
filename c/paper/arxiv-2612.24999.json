@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24999",
+ "ids": {
+  "arxiv": "2612.24999"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9a/9aeaf651c73a0d5088e31e3e601d13e8cc532c8f2d71a219c02180754b42e6d8.jpg",
+   "hosted": true,
+   "sha256": "9aeaf651c73a0d5088e31e3e601d13e8cc532c8f2d71a219c02180754b42e6d8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24999",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Yunsong Zhou et al., arXiv:2612.24999",
+   "attributionUrl": "https://arxiv.org/abs/2612.24999",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

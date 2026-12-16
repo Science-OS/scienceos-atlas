@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23611",
+ "ids": {
+  "arxiv": "2612.23611"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e9/e93333ff3517a07595b1c255f05a128ee8c1a9f9712cf5f275d64c079dc8eee7.jpg",
+   "hosted": true,
+   "sha256": "e93333ff3517a07595b1c255f05a128ee8c1a9f9712cf5f275d64c079dc8eee7",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23611",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ella C. Davidson et al., arXiv:2612.23611",
+   "attributionUrl": "https://arxiv.org/abs/2612.23611",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

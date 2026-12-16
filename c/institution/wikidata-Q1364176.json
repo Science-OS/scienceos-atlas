@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1364176",
+ "ids": {
+  "wikidata": "Q1364176",
+  "ror": "001ccf545"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/32/321cf028d00b0cd62c2efd95dccd3ddd5b646af905da852c05e7eee85e7557a1.webp",
+   "hosted": true,
+   "sha256": "321cf028d00b0cd62c2efd95dccd3ddd5b646af905da852c05e7eee85e7557a1",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 103,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wipro_new_logo.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Editlogowipro",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Wipro_new_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

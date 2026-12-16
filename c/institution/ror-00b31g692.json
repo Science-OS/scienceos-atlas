@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00b31g692",
+ "ids": {
+  "wikidata": "Q4865798",
+  "ror": "00b31g692"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/24/248ecc9db96658889276c757b979973f4dc47cc99429a57752a8ce7339812c53.webp",
+   "hosted": true,
+   "sha256": "248ecc9db96658889276c757b979973f4dc47cc99429a57752a8ce7339812c53",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 154,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barts_Health_NHS_Trust_logo.svg",
+   "license": "Public domain",
+   "attribution": "Barts Health NHS Trust",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Barts_Health_NHS_Trust_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

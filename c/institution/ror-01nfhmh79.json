@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01nfhmh79",
+ "ids": {
+  "ror": "01nfhmh79"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://eilhk.com/wp-content/uploads/2024/02/cropped-logo-removebg-preview-1-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.eilhk.com/",
+   "attributionUrl": "http://www.eilhk.com/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

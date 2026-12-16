@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q722128",
+ "ids": {
+  "orcid": "0000-0002-2421-4762",
+  "wikidata": "Q722128",
+  "openalex": "A5061874000"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/67/674d71b741198a222dd758ddc85bc1fdc0bb9b27ca31b86e127c629db66b1a74.webp",
+   "hosted": true,
+   "sha256": "674d71b741198a222dd758ddc85bc1fdc0bb9b27ca31b86e127c629db66b1a74",
+   "mime": "image/webp",
+   "width": 183,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John_preskill_in_2026.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Cmichel67",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:John_preskill_in_2026.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

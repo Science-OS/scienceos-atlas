@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q80978",
+ "ids": {
+  "wikidata": "Q80978",
+  "ror": "059rn9488"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fa/faed8ced6116534588d98560a0a5f64c6a47cda544cf402b7282b7f3606f26b1.webp",
+   "hosted": true,
+   "sha256": "faed8ced6116534588d98560a0a5f64c6a47cda544cf402b7282b7f3606f26b1",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HP_logo_2025.svg",
+   "license": "Public domain",
+   "attribution": "HP Inc.",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:HP_logo_2025.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.13924",
+ "ids": {
+  "arxiv": "2612.13924"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5d/5d30e25a2c73ae50142412ff3cee103465e42df8ee8542ea55beb3fb91cb974a.jpg",
+   "hosted": true,
+   "sha256": "5d30e25a2c73ae50142412ff3cee103465e42df8ee8542ea55beb3fb91cb974a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.13924",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Liav Eitan et al., arXiv:2612.13924",
+   "attributionUrl": "https://arxiv.org/abs/2612.13924",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

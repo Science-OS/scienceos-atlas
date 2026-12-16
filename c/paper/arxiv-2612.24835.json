@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24835",
+ "ids": {
+  "arxiv": "2612.24835"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/eb/eb3c1b53895e18b3e59a340cd8bcd12a6ac2cd7bb55f47b5df3d93bb94dadcf4.jpg",
+   "hosted": true,
+   "sha256": "eb3c1b53895e18b3e59a340cd8bcd12a6ac2cd7bb55f47b5df3d93bb94dadcf4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24835",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Pingxin Ku et al., arXiv:2612.24835",
+   "attributionUrl": "https://arxiv.org/abs/2612.24835",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.20844",
+ "ids": {
+  "arxiv": "2612.20844"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/46/46d4e71d3bf31515f139bb561430f4204e36353a8b6e2345e5dbc58c94f2fe45.jpg",
+   "hosted": true,
+   "sha256": "46d4e71d3bf31515f139bb561430f4204e36353a8b6e2345e5dbc58c94f2fe45",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.20844",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ping Guo et al., arXiv:2612.20844",
+   "attributionUrl": "https://arxiv.org/abs/2612.20844",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

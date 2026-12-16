@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15111",
+ "ids": {
+  "arxiv": "2612.15111"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2f/2f0601e6425ed3986f1481468e028c2a7964f6b5d0e26c04a201e6321a8f41cd.jpg",
+   "hosted": true,
+   "sha256": "2f0601e6425ed3986f1481468e028c2a7964f6b5d0e26c04a201e6321a8f41cd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15111",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Karam Daaboul et al., arXiv:2612.15111",
+   "attributionUrl": "https://arxiv.org/abs/2612.15111",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

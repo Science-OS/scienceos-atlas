@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2723670",
+ "ids": {
+  "wikidata": "Q2723670",
+  "ror": "00cb9w016"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cc/cc8de74e884c3133cc752dbc484a466d4cb681d0397c69a507c5e6749cc2bbf3.webp",
+   "hosted": true,
+   "sha256": "cc8de74e884c3133cc752dbc484a466d4cb681d0397c69a507c5e6749cc2bbf3",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 208,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibrahim_Basha_University_Logo_01.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Sahar Hassanein",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ibrahim_Basha_University_Logo_01.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

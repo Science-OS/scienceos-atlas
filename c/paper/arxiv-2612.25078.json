@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.25078",
+ "ids": {
+  "arxiv": "2612.25078"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/dc/dc4b570a0d303199394a4d04d3cbf17a343d5f1ab9b5e7b20b100e9e430f7854.jpg",
+   "hosted": true,
+   "sha256": "dc4b570a0d303199394a4d04d3cbf17a343d5f1ab9b5e7b20b100e9e430f7854",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.25078",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yasmin Moslem et al., arXiv:2612.25078",
+   "attributionUrl": "https://arxiv.org/abs/2612.25078",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

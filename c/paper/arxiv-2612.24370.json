@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24370",
+ "ids": {
+  "arxiv": "2612.24370"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/39/39756aac1e7e65103d2f88d89a979c71e501382f75653f8db32c9017256999c1.jpg",
+   "hosted": true,
+   "sha256": "39756aac1e7e65103d2f88d89a979c71e501382f75653f8db32c9017256999c1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24370",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jingyi Liu et al., arXiv:2612.24370",
+   "attributionUrl": "https://arxiv.org/abs/2612.24370",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

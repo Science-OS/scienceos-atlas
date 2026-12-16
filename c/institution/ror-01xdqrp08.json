@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01xdqrp08",
+ "ids": {
+  "wikidata": "Q206921",
+  "ror": "01xdqrp08"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ef/ef7a628f7ae413da953f9f5cd3175bfe15c5769b711149885d1763a91f005aa3.webp",
+   "hosted": true,
+   "sha256": "ef7a628f7ae413da953f9f5cd3175bfe15c5769b711149885d1763a91f005aa3",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 106,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pfizer_%282021%29.svg",
+   "license": "Public domain",
+   "attribution": "Pfizer, Team",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

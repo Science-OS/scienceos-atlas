@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q320863",
+ "ids": {
+  "wikidata": "Q320863",
+  "ror": "02md09461"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/08/08533fc8066080812db8607a71ac1fcba01dbe73573bebd9f7a22b08d5f06c18.webp",
+   "hosted": true,
+   "sha256": "08533fc8066080812db8607a71ac1fcba01dbe73573bebd9f7a22b08d5f06c18",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 50,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/World_Bank_Group_logo.svg",
+   "license": "Public domain",
+   "attribution": "World Bank Group",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:World_Bank_Group_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

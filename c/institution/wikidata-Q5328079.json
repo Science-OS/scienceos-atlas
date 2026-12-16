@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5328079",
+ "ids": {
+  "wikidata": "Q5328079",
+  "ror": "05x2f1m38"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.ecjtu.jx.cn%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.ecjtu.jx.cn/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

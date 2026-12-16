@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23458",
+ "ids": {
+  "arxiv": "2612.23458"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d8/d80c84c37336c3f4f543f07a06eecd5e1883a1b79734e39eee7d267f53e62e63.jpg",
+   "hosted": true,
+   "sha256": "d80c84c37336c3f4f543f07a06eecd5e1883a1b79734e39eee7d267f53e62e63",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23458",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Liangqi Yuan et al., arXiv:2612.23458",
+   "attributionUrl": "https://arxiv.org/abs/2612.23458",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

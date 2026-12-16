@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23763",
+ "ids": {
+  "arxiv": "2612.23763"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1a/1a5f6ce5216c2ae56859ccd1e6fa6fa797333c825a7447e151782d244430c57c.jpg",
+   "hosted": true,
+   "sha256": "1a5f6ce5216c2ae56859ccd1e6fa6fa797333c825a7447e151782d244430c57c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23763",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Takekazu Kitagishi et al., arXiv:2612.23763",
+   "attributionUrl": "https://arxiv.org/abs/2612.23763",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

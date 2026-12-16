@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q392739",
+ "ids": {
+  "wikidata": "Q392739",
+  "ror": "01dej0523"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d1/d18556a4b24d6366aabc4e17357c9f4641941f6424ecfa5c3d215bb2f4ebdaee.webp",
+   "hosted": true,
+   "sha256": "d18556a4b24d6366aabc4e17357c9f4641941f6424ecfa5c3d215bb2f4ebdaee",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 95,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/International_Renewable_Energy_Agency_Logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "International Renewable Energy Agency",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:International_Renewable_Energy_Agency_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

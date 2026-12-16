@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24914",
+ "ids": {
+  "arxiv": "2612.24914"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d4/d4caa9fd57414391f5d9a4e9b27a775a727307396d4b065c702d3315aa177ed4.jpg",
+   "hosted": true,
+   "sha256": "d4caa9fd57414391f5d9a4e9b27a775a727307396d4b065c702d3315aa177ed4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24914",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Rana Dbouk et al., arXiv:2612.24914",
+   "attributionUrl": "https://arxiv.org/abs/2612.24914",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

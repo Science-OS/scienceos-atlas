@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-020x0c621",
+ "ids": {
+  "wikidata": "Q19923099",
+  "ror": "020x0c621"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8a/8ae814613eb71804b164df576a5ff681e39ef84237b58abdb967b626e256436d.webp",
+   "hosted": true,
+   "sha256": "8ae814613eb71804b164df576a5ff681e39ef84237b58abdb967b626e256436d",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 45,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hewlett_Packard_Enterprise_logo_2025_expanded.svg",
+   "license": "Public domain",
+   "attribution": "Hewlett Packard Enterprise Company",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hewlett_Packard_Enterprise_logo_2025_expanded.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

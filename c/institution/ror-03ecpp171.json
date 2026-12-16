@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03ecpp171",
+ "ids": {
+  "wikidata": "Q945839",
+  "ror": "03ecpp171"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_192,h_192/https://ufl.udn.vn/wp-content/uploads/2026/11/sf-300x300.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://ufl.udn.vn/vie/",
+   "attributionUrl": "http://ufl.udn.vn/vie/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

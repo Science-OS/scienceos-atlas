@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-043j0f473",
+ "ids": {
+  "wikidata": "Q1206136",
+  "ror": "043j0f473"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f4/f49ae7fa24f3f8f80d656e212ded5aa10d443831e4225e287405377d362ed1da.webp",
+   "hosted": true,
+   "sha256": "f49ae7fa24f3f8f80d656e212ded5aa10d443831e4225e287405377d362ed1da",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 193,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/DZNE_Logo_CMYK.svg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "DZNE",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:DZNE_Logo_CMYK.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

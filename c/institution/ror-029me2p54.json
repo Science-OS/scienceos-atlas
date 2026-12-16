@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-029me2p54",
+ "ids": {
+  "ror": "029me2p54"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ium.pt/icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.ium.pt",
+   "attributionUrl": "https://www.ium.pt",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

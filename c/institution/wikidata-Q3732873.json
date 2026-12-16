@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3732873",
+ "ids": {
+  "wikidata": "Q3732873",
+  "ror": "04qenc566"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c6/c686331ae3c0c43094b77e082d6c9f120c88168ec7bb6dafc549c5e84da0461c.webp",
+   "hosted": true,
+   "sha256": "c686331ae3c0c43094b77e082d6c9f120c88168ec7bb6dafc549c5e84da0461c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ESPOL_-_Logo_001.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Sageo",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:ESPOL_-_Logo_001.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24195",
+ "ids": {
+  "arxiv": "2612.24195"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/03/03eece91f834d1761e43e8790823c3cf3ee5ce8e043655ff1adf63dcef3cd0bd.jpg",
+   "hosted": true,
+   "sha256": "03eece91f834d1761e43e8790823c3cf3ee5ce8e043655ff1adf63dcef3cd0bd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24195",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Dara Varam et al., arXiv:2612.24195",
+   "attributionUrl": "https://arxiv.org/abs/2612.24195",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

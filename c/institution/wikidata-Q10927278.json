@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q10927278",
+ "ids": {
+  "wikidata": "Q10927278",
+  "ror": "04qkq2m54"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4c/4cd8a1562d73910880f1595f4b90e3102e8ad713d07eecdea3e2e876a7b9070e.webp",
+   "hosted": true,
+   "sha256": "4cd8a1562d73910880f1595f4b90e3102e8ad713d07eecdea3e2e876a7b9070e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 251,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Yunlin_University_of_Science_and_Technology_logo.svg",
+   "license": "Public domain",
+   "attribution": "National Yunlin University of Science and Technology",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:National_Yunlin_University_of_Science_and_Technology_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

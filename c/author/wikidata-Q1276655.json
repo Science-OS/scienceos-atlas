@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q1276655",
+ "ids": {
+  "orcid": "0000-0003-0272-9500",
+  "wikidata": "Q1276655",
+  "openalex": "A5071854504"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d4/d455d0839cf71b5871fa3b03b1378c46a63f6a425900b253bd061bb1964a326d.webp",
+   "hosted": true,
+   "sha256": "d455d0839cf71b5871fa3b03b1378c46a63f6a425900b253bd061bb1964a326d",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 192,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WeinanE.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Weinan E",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:WeinanE.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24673",
+ "ids": {
+  "arxiv": "2612.24673"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0b/0be2201348585f4dd2ce448ba71eb10f9acaeeec7293ada405a67b567c2e6965.jpg",
+   "hosted": true,
+   "sha256": "0be2201348585f4dd2ce448ba71eb10f9acaeeec7293ada405a67b567c2e6965",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24673",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+   "attribution": "Nuno Crokidakis et al., arXiv:2612.24673",
+   "attributionUrl": "https://arxiv.org/abs/2612.24673",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23397",
+ "ids": {
+  "arxiv": "2612.23397"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/96/96a7d7812c1d94300b3c77c7e932a5ed2a9f1186982762e03a892428c4032bd0.jpg",
+   "hosted": true,
+   "sha256": "96a7d7812c1d94300b3c77c7e932a5ed2a9f1186982762e03a892428c4032bd0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23397",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "John Kath et al., arXiv:2612.23397",
+   "attributionUrl": "https://arxiv.org/abs/2612.23397",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

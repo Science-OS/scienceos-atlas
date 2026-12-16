@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01mz2wq83",
+ "ids": {
+  "ror": "01mz2wq83"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://insilico.com/images/tild3632-3636-4465-a664-613633633330__logo_badge-18.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://insilico.com",
+   "attributionUrl": "https://insilico.com",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

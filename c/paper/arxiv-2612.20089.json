@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.20089",
+ "ids": {
+  "arxiv": "2612.20089"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/19/1985aabd9b94fcb25a61e053d21ad045c8cbc9f305af06a720ef08cea7ee52cc.jpg",
+   "hosted": true,
+   "sha256": "1985aabd9b94fcb25a61e053d21ad045c8cbc9f305af06a720ef08cea7ee52cc",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.20089",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xu Lin et al., arXiv:2612.20089",
+   "attributionUrl": "https://arxiv.org/abs/2612.20089",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

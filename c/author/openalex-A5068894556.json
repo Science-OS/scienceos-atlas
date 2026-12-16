@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5068894556",
+ "ids": {
+  "orcid": "0000-0002-1152-143X",
+  "wikidata": "Q142166447",
+  "openalex": "A5068894556",
+  "github": "mithunkumarsr"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ca/ca59e4f7b8355853235ba9aa12dcbbb74bf38c61010e311e4d9fb0278aca8267.webp",
+   "hosted": true,
+   "sha256": "ca59e4f7b8355853235ba9aa12dcbbb74bf38c61010e311e4d9fb0278aca8267",
+   "mime": "image/webp",
+   "width": 202,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mithun_Kumar_S_R_2026.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Somanrajmk",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mithun_Kumar_S_R_2026.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  },
+  {
+   "role": "photo",
+   "url": "https://github.com/mithunkumarsr.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @mithunkumarsr",
+   "attributionUrl": "https://github.com/mithunkumarsr",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

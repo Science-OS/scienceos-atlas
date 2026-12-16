@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-005ta0471",
+ "ids": {
+  "wikidata": "Q1674876",
+  "ror": "005ta0471"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1e/1e155ad5148cfb94588ce632ea87c1310b07e4325bbeac1d106e2d660e1bdb42.webp",
+   "hosted": true,
+   "sha256": "1e155ad5148cfb94588ce632ea87c1310b07e4325bbeac1d106e2d660e1bdb42",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 130,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/INFN_logo_2017.svg",
+   "license": "Public domain",
+   "attribution": "INFN",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:INFN_logo_2017.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}

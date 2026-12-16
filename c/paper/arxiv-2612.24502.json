@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24502",
+ "ids": {
+  "arxiv": "2612.24502"
+ },
+ "updatedAt": "2026-12-16T16:11:34Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ea/ea743e13fce432f55356bae16f26d6f540ea1a4b65188383bc86a523b3ea832b.jpg",
+   "hosted": true,
+   "sha256": "ea743e13fce432f55356bae16f26d6f540ea1a4b65188383bc86a523b3ea832b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24502",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kaichen Zhang et al., arXiv:2612.24502",
+   "attributionUrl": "https://arxiv.org/abs/2612.24502",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T16:11:34Z"
+  }
+ ]
+}
