@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22657",
+ "ids": {
+  "arxiv": "2612.22657"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2c/2c6fc9b8af4df4d158f55d5a7bcefffbd3e6599fdd35b73222da45add6f3e6db.jpg",
+   "hosted": true,
+   "sha256": "2c6fc9b8af4df4d158f55d5a7bcefffbd3e6599fdd35b73222da45add6f3e6db",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22657",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Matias Urzua et al., arXiv:2612.22657",
+   "attributionUrl": "https://arxiv.org/abs/2612.22657",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22822",
+ "ids": {
+  "arxiv": "2612.22822"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/50/50cebc99ca039b5a7fe6b9d8970c8adc4348e206be31f52c9eb216b80c10418a.jpg",
+   "hosted": true,
+   "sha256": "50cebc99ca039b5a7fe6b9d8970c8adc4348e206be31f52c9eb216b80c10418a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22822",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Sai Sandeep Damera et al., arXiv:2612.22822",
+   "attributionUrl": "https://arxiv.org/abs/2612.22822",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

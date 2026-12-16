@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q84151",
+ "ids": {
+  "wikidata": "Q84151",
+  "ror": "02aaqv166"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/95/959c1247f626104721f72d0264042eda58caef37984559db93b7a34c4bcf0a86.webp",
+   "hosted": true,
+   "sha256": "959c1247f626104721f72d0264042eda58caef37984559db93b7a34c4bcf0a86",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 96,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KNU_logo.svg",
+   "license": "Public domain",
+   "attribution": "Київський національний університет імені Тараса Шевченка",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:KNU_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

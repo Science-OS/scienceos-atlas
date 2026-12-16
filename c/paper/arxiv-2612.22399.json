@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22399",
+ "ids": {
+  "arxiv": "2612.22399"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/97/972bcb0e5b0483e1f3446959f0671bdfff97dd885299e5c3dec5cfaa35a37aa2.jpg",
+   "hosted": true,
+   "sha256": "972bcb0e5b0483e1f3446959f0671bdfff97dd885299e5c3dec5cfaa35a37aa2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22399",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Baptiste Genest et al., arXiv:2612.22399",
+   "attributionUrl": "https://arxiv.org/abs/2612.22399",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

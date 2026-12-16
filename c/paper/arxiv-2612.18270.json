@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18270",
+ "ids": {
+  "arxiv": "2612.18270"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cc/ccec45e742d1ccf51fc53e501a3af6f4cc3d461233059feae687eaefb72656ff.jpg",
+   "hosted": true,
+   "sha256": "ccec45e742d1ccf51fc53e501a3af6f4cc3d461233059feae687eaefb72656ff",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18270",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Gianluca Giuliani et al., arXiv:2612.18270",
+   "attributionUrl": "https://arxiv.org/abs/2612.18270",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

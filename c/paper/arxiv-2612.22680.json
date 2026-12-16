@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22680",
+ "ids": {
+  "arxiv": "2612.22680"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/bb/bbe864fb44c6df8e5e0938126cece02ea30f7404c67bb7e9e223af7326a8cbb8.jpg",
+   "hosted": true,
+   "sha256": "bbe864fb44c6df8e5e0938126cece02ea30f7404c67bb7e9e223af7326a8cbb8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22680",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Malek Itani et al., arXiv:2612.22680",
+   "attributionUrl": "https://arxiv.org/abs/2612.22680",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

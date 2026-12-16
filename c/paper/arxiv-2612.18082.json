@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18082",
+ "ids": {
+  "arxiv": "2612.18082"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ec/ec2ecef8467b1a43db2afe9ddeb6805b419dfb171ebe4eacbce1a586248068aa.jpg",
+   "hosted": true,
+   "sha256": "ec2ecef8467b1a43db2afe9ddeb6805b419dfb171ebe4eacbce1a586248068aa",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18082",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "CAMEL-AI. org et al., arXiv:2612.18082",
+   "attributionUrl": "https://arxiv.org/abs/2612.18082",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

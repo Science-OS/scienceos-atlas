@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.20156",
+ "ids": {
+  "arxiv": "2612.20156"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4e/4eebf0367c3752d9e134f42e972e03a8c58ab2ea6c87e0ed84f673e30862b281.jpg",
+   "hosted": true,
+   "sha256": "4eebf0367c3752d9e134f42e972e03a8c58ab2ea6c87e0ed84f673e30862b281",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.20156",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chihiro Arata, arXiv:2612.20156",
+   "attributionUrl": "https://arxiv.org/abs/2612.20156",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

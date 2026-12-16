@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03qf6ek79",
+ "ids": {
+  "ror": "03qf6ek79"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.nccr-catalysis.ch/site/templates/favicon/apple-touch-icon-180x180.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.nccr-catalysis.ch",
+   "attributionUrl": "https://www.nccr-catalysis.ch",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

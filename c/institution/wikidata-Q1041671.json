@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1041671",
+ "ids": {
+  "wikidata": "Q1041671",
+  "ror": "03jep7677"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fd/fdda3d6e2d01eedec9bdd7485bc0b1e17c148b79364f7cffd820df38d6d5fdbd.webp",
+   "hosted": true,
+   "sha256": "fdda3d6e2d01eedec9bdd7485bc0b1e17c148b79364f7cffd820df38d6d5fdbd",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 45,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carleton_College_logo.svg",
+   "license": "Public domain",
+   "attribution": "Carleton College",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Carleton_College_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

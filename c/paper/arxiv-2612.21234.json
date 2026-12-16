@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.21234",
+ "ids": {
+  "arxiv": "2612.21234"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2a/2a17bc2babb4e55495d3aad1d887a6c1dcbfb33165c75bc19827053021d39b71.jpg",
+   "hosted": true,
+   "sha256": "2a17bc2babb4e55495d3aad1d887a6c1dcbfb33165c75bc19827053021d39b71",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.21234",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Shrey Pandit et al., arXiv:2612.21234",
+   "attributionUrl": "https://arxiv.org/abs/2612.21234",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

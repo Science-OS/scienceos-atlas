@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18324",
+ "ids": {
+  "arxiv": "2612.18324"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3f/3fc8c36ad0a7992299d2e1023d9107440ccd4f4deb60fd65b0461f13e981a77d.jpg",
+   "hosted": true,
+   "sha256": "3fc8c36ad0a7992299d2e1023d9107440ccd4f4deb60fd65b0461f13e981a77d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18324",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tianle Liang et al., arXiv:2612.18324",
+   "attributionUrl": "https://arxiv.org/abs/2612.18324",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

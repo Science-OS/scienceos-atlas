@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.19976",
+ "ids": {
+  "arxiv": "2612.19976"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5c/5c2056235f648354f4e890b0959295ffc363df38b1f7bea513ae7c108a329910.jpg",
+   "hosted": true,
+   "sha256": "5c2056235f648354f4e890b0959295ffc363df38b1f7bea513ae7c108a329910",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.19976",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Valen-Team, arXiv:2612.19976",
+   "attributionUrl": "https://arxiv.org/abs/2612.19976",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

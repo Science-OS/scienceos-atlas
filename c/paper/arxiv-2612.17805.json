@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17805",
+ "ids": {
+  "arxiv": "2612.17805"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/95/950890edcf06d06ecba90176d5f420e06d746671922f43c27fb38ce6e2fab641.jpg",
+   "hosted": true,
+   "sha256": "950890edcf06d06ecba90176d5f420e06d746671922f43c27fb38ce6e2fab641",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17805",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Luís Marques et al., arXiv:2612.17805",
+   "attributionUrl": "https://arxiv.org/abs/2612.17805",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

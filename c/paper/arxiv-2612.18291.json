@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18291",
+ "ids": {
+  "arxiv": "2612.18291"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/66/661b800b3d83d9e8640823b6a8f9e1fa8170c74d55cafa02585d9e713e7cab70.jpg",
+   "hosted": true,
+   "sha256": "661b800b3d83d9e8640823b6a8f9e1fa8170c74d55cafa02585d9e713e7cab70",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18291",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lejs Behric, arXiv:2612.18291",
+   "attributionUrl": "https://arxiv.org/abs/2612.18291",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

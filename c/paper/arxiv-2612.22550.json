@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22550",
+ "ids": {
+  "arxiv": "2612.22550"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0e/0e505cee83cbfe7c0dd065449c98bc1520609654b4bfd0474b3ad6f580967e2b.jpg",
+   "hosted": true,
+   "sha256": "0e505cee83cbfe7c0dd065449c98bc1520609654b4bfd0474b3ad6f580967e2b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22550",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Davide Risi et al., arXiv:2612.22550",
+   "attributionUrl": "https://arxiv.org/abs/2612.22550",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

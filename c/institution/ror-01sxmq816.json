@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01sxmq816",
+ "ids": {
+  "ror": "01sxmq816"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.jpmorgan.com/etc.clientlibs/cws/clientlibs/clientlib-base/resources/jpm/images/jpm-favicon-152.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.jpmorgan.com/country/GB/en/jpmorgan",
+   "attributionUrl": "https://www.jpmorgan.com/country/GB/en/jpmorgan",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

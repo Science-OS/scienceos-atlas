@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22836",
+ "ids": {
+  "arxiv": "2612.22836"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/81/81a35adcd7e12ac133ed6ef743b8904e4f18cb5bd69b7fe71f42dc83ee5e81eb.jpg",
+   "hosted": true,
+   "sha256": "81a35adcd7e12ac133ed6ef743b8904e4f18cb5bd69b7fe71f42dc83ee5e81eb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22836",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Arick Grootveld et al., arXiv:2612.22836",
+   "attributionUrl": "https://arxiv.org/abs/2612.22836",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

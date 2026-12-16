@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17324",
+ "ids": {
+  "arxiv": "2612.17324"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/10/10d758cb9a2937dd6024689795f1b173ada141fefe81f3a309a9d7a6a8229ca2.jpg",
+   "hosted": true,
+   "sha256": "10d758cb9a2937dd6024689795f1b173ada141fefe81f3a309a9d7a6a8229ca2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17324",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jieneng Chen et al., arXiv:2612.17324",
+   "attributionUrl": "https://arxiv.org/abs/2612.17324",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

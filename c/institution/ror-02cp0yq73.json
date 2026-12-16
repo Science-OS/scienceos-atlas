@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02cp0yq73",
+ "ids": {
+  "ror": "02cp0yq73"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.clevelandresearch.com/wp-content/uploads/2023/01/cropped-crc_favicon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.cleveland-research.com/",
+   "attributionUrl": "http://www.cleveland-research.com/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

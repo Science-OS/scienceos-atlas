@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.04027",
+ "ids": {
+  "arxiv": "2612.04027"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9b/9b9420dbb45fade7bbe7e80c36dd30fbfd24b26ffa7e055c418e65711c84a312.jpg",
+   "hosted": true,
+   "sha256": "9b9420dbb45fade7bbe7e80c36dd30fbfd24b26ffa7e055c418e65711c84a312",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.04027",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Sergio Burdisso et al., arXiv:2612.04027",
+   "attributionUrl": "https://arxiv.org/abs/2612.04027",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

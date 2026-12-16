@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17541",
+ "ids": {
+  "arxiv": "2612.17541"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ba/ba169460496edb79aa9ea1c0007af665016292e09d94977a21f03f2952d4ebcd.jpg",
+   "hosted": true,
+   "sha256": "ba169460496edb79aa9ea1c0007af665016292e09d94977a21f03f2952d4ebcd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17541",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hyeongmin Lee et al., arXiv:2612.17541",
+   "attributionUrl": "https://arxiv.org/abs/2612.17541",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

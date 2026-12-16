@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22942",
+ "ids": {
+  "arxiv": "2612.22942"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/72/725dd0b9a367bf37580fcefee651dee7dfc7506875b61d47806c69eb5bb1b860.jpg",
+   "hosted": true,
+   "sha256": "725dd0b9a367bf37580fcefee651dee7dfc7506875b61d47806c69eb5bb1b860",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22942",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jini Yang et al., arXiv:2612.22942",
+   "attributionUrl": "https://arxiv.org/abs/2612.22942",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

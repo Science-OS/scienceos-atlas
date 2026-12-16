@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22790",
+ "ids": {
+  "arxiv": "2612.22790"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/dd/dd043cfddb26f11bba5ae0af40dedf2f5a66c7443e4865c26a20bccf492d24e9.jpg",
+   "hosted": true,
+   "sha256": "dd043cfddb26f11bba5ae0af40dedf2f5a66c7443e4865c26a20bccf492d24e9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22790",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Alain Couvreur et al., arXiv:2612.22790",
+   "attributionUrl": "https://arxiv.org/abs/2612.22790",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

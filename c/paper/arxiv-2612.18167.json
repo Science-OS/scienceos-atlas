@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18167",
+ "ids": {
+  "arxiv": "2612.18167"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6d/6d5994501f87339da6d49227d7bf15cecb118b083dbb6f4bb3161f5ee7ad6826.jpg",
+   "hosted": true,
+   "sha256": "6d5994501f87339da6d49227d7bf15cecb118b083dbb6f4bb3161f5ee7ad6826",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18167",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xi Fang et al., arXiv:2612.18167",
+   "attributionUrl": "https://arxiv.org/abs/2612.18167",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

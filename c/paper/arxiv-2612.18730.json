@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18730",
+ "ids": {
+  "arxiv": "2612.18730"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6c/6c7eb8d01d169917f78bd9ef8d0bfca275d7cf0e29a6c33bb9f8a0153c74a532.jpg",
+   "hosted": true,
+   "sha256": "6c7eb8d01d169917f78bd9ef8d0bfca275d7cf0e29a6c33bb9f8a0153c74a532",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 819,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18730",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Peixun Long et al., arXiv:2612.18730",
+   "attributionUrl": "https://arxiv.org/abs/2612.18730",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18453",
+ "ids": {
+  "arxiv": "2612.18453"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/65/65a4743d878a32dcd746e2551804269e34544509ac086743f8b69b4fa5dd6417.jpg",
+   "hosted": true,
+   "sha256": "65a4743d878a32dcd746e2551804269e34544509ac086743f8b69b4fa5dd6417",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18453",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Manuel Herrador, arXiv:2612.18453",
+   "attributionUrl": "https://arxiv.org/abs/2612.18453",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

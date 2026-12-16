@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17634",
+ "ids": {
+  "arxiv": "2612.17634"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1a/1a615ad6ea43fb9335f91323feeaa1ac442591d13444b431fc601c96a9b18ea1.jpg",
+   "hosted": true,
+   "sha256": "1a615ad6ea43fb9335f91323feeaa1ac442591d13444b431fc601c96a9b18ea1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17634",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "KaiJun He et al., arXiv:2612.17634",
+   "attributionUrl": "https://arxiv.org/abs/2612.17634",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

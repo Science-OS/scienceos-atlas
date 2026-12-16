@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-8803-7056",
+ "ids": {
+  "orcid": "0000-0002-8803-7056",
+  "wikidata": "Q90031199",
+  "openalex": "A5100659086",
+  "github": "weijing-rs"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/weijing-rs.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @weijing-rs",
+   "attributionUrl": "https://github.com/weijing-rs",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

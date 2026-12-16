@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.20787",
+ "ids": {
+  "arxiv": "2612.20787"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ed/ed2eac0adb7940d00deb72ae325641f2eca01a6884c4bf781a42356985e58a67.jpg",
+   "hosted": true,
+   "sha256": "ed2eac0adb7940d00deb72ae325641f2eca01a6884c4bf781a42356985e58a67",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.20787",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Quy-Anh Dang et al., arXiv:2612.20787",
+   "attributionUrl": "https://arxiv.org/abs/2612.20787",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

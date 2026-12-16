@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17741",
+ "ids": {
+  "arxiv": "2612.17741"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b2/b258bb809ffb3a7da94c155d3d66294f777983b68ade8565f037880e3c05f1c3.jpg",
+   "hosted": true,
+   "sha256": "b258bb809ffb3a7da94c155d3d66294f777983b68ade8565f037880e3c05f1c3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17741",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "William Watson et al., arXiv:2612.17741",
+   "attributionUrl": "https://arxiv.org/abs/2612.17741",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

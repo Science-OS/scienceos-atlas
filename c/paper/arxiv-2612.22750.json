@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22750",
+ "ids": {
+  "arxiv": "2612.22750"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ae/aebc8afa33ba07b4cddff8bc8242f4c930691c522d16b31db5e080fc2887ab77.jpg",
+   "hosted": true,
+   "sha256": "aebc8afa33ba07b4cddff8bc8242f4c930691c522d16b31db5e080fc2887ab77",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22750",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+   "attribution": "Raffaella Burioni et al., arXiv:2612.22750",
+   "attributionUrl": "https://arxiv.org/abs/2612.22750",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

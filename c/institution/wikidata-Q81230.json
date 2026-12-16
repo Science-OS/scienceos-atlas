@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q81230",
+ "ids": {
+  "wikidata": "Q81230",
+  "ror": "059mq0909"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/46/463640405e22f1ab7a7f126fc48658e2d1cb0421cd5d6729b317b2204136e32b.webp",
+   "hosted": true,
+   "sha256": "463640405e22f1ab7a7f126fc48658e2d1cb0421cd5d6729b317b2204136e32b",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 41,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Siemens_AG_logo.svg",
+   "license": "Public domain",
+   "attribution": "Siemens AG.",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Siemens_AG_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22558",
+ "ids": {
+  "arxiv": "2612.22558"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5e/5e0ae755cece354feba3d99f47413f824186d9ff0df0fc94519c15f03bb7ddf9.jpg",
+   "hosted": true,
+   "sha256": "5e0ae755cece354feba3d99f47413f824186d9ff0df0fc94519c15f03bb7ddf9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22558",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Luca Finotti et al., arXiv:2612.22558",
+   "attributionUrl": "https://arxiv.org/abs/2612.22558",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}

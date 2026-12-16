@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22636",
+ "ids": {
+  "arxiv": "2612.22636"
+ },
+ "updatedAt": "2026-12-16T01:26:04Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a9/a93b582034ddb9d30ce67f242ed4b2ed266460fbc2468b51df1e1394854117a8.jpg",
+   "hosted": true,
+   "sha256": "a93b582034ddb9d30ce67f242ed4b2ed266460fbc2468b51df1e1394854117a8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22636",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Andreas Galanis et al., arXiv:2612.22636",
+   "attributionUrl": "https://arxiv.org/abs/2612.22636",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-16T01:26:04Z"
+  }
+ ]
+}
