@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q689800",
+ "ids": {
+  "wikidata": "Q689800",
+  "ror": "05c0ns027"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e8/e8eda98eac532d4fa2f55f2ebf114f504a3f7e67879631ece5828370ffbc2027.webp",
+   "hosted": true,
+   "sha256": "e8eda98eac532d4fa2f55f2ebf114f504a3f7e67879631ece5828370ffbc2027",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 247,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%2B%D0%9F%D0%9D%D0%98%D0%9F%D0%A3file.png",
+   "license": "Public domain",
+   "attribution": "Пермский национальный исследовательский политехнический университет",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%2B%D0%9F%D0%9D%D0%98%D0%9F%D0%A3file.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

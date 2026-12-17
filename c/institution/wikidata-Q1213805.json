@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1213805",
+ "ids": {
+  "wikidata": "Q1213805",
+  "ror": "00md77g41"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://operapadrepio.it/images/logo/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.operapadrepio.it/",
+   "attributionUrl": "https://www.operapadrepio.it/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

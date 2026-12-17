@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22634",
+ "ids": {
+  "arxiv": "2612.22634"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e9/e9db0784b29c3ceacbb3c0a25f46752e487e2a51ce4d5fa459155ec365034071.jpg",
+   "hosted": true,
+   "sha256": "e9db0784b29c3ceacbb3c0a25f46752e487e2a51ce4d5fa459155ec365034071",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22634",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zifei Shan et al., arXiv:2612.22634",
+   "attributionUrl": "https://arxiv.org/abs/2612.22634",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

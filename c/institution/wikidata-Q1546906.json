@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1546906",
+ "ids": {
+  "wikidata": "Q1546906",
+  "ror": "04yzxz566"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/03/03c4a772de8c2a0e9c9748e20315f85ebcf013037e32f2ac46e911f37b130e1d.webp",
+   "hosted": true,
+   "sha256": "03c4a772de8c2a0e9c9748e20315f85ebcf013037e32f2ac46e911f37b130e1d",
+   "mime": "image/webp",
+   "width": 202,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Universit%C3%A0_Ca%27_Foscari_Venezia.svg",
+   "license": "Public domain",
+   "attribution": "Università Ca' Foscari",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Universit%C3%A0_Ca%27_Foscari_Venezia.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

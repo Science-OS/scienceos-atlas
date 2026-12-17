@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q282186",
+ "ids": {
+  "wikidata": "Q282186",
+  "ror": "02mp31p96"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/55/55e0f658d9877ceda229daaa10bc26b03ef44c1a91a7e0b4ed0cf96c7c8179cb.webp",
+   "hosted": true,
+   "sha256": "55e0f658d9877ceda229daaa10bc26b03ef44c1a91a7e0b4ed0cf96c7c8179cb",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zeiss_logo.svg",
+   "license": "Public domain",
+   "attribution": "Carl Zeiss",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Zeiss_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

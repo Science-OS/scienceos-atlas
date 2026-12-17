@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-008n7pv89",
+ "ids": {
+  "wikidata": "Q1711558",
+  "ror": "008n7pv89"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://d3bpgcke55gfwt.cloudfront.net/assets/favicons/appletouchicon-c1871738f5a9b6b6af8a65efbd086d5cb4f9cd0396c3b2ebf0d09306c44ccb06.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.plymouth.ac.uk/",
+   "attributionUrl": "https://www.plymouth.ac.uk/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

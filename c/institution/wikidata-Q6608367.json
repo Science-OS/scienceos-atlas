@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q6608367",
+ "ids": {
+  "wikidata": "Q6608367",
+  "ror": "01kg8sb98"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/aa/aa83f0b781575a7270bebeb0a41a6f14e3f5cbee9d00edbaafbe62d34d896f23.webp",
+   "hosted": true,
+   "sha256": "aa83f0b781575a7270bebeb0a41a6f14e3f5cbee9d00edbaafbe62d34d896f23",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 39,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Indiana_University_logotype.svg",
+   "license": "Public domain",
+   "attribution": "Indiana University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Indiana_University_logotype.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

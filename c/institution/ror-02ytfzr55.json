@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02ytfzr55",
+ "ids": {
+  "wikidata": "Q3348743",
+  "ror": "02ytfzr55"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f0/f005f5ccce38335ad45f869d84b41bd0dc1a80dfc3956f86c86a175c8b3abb1b.webp",
+   "hosted": true,
+   "sha256": "f005f5ccce38335ad45f869d84b41bd0dc1a80dfc3956f86c86a175c8b3abb1b",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Institute_of_Engineering_Science_and_Technology%2C_Shibpur_Logo.png",
+   "license": "Public domain",
+   "attribution": "Kulbhushan Jhadav",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Indian_Institute_of_Engineering_Science_and_Technology,_Shibpur_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

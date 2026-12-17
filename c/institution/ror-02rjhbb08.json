@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02rjhbb08",
+ "ids": {
+  "wikidata": "Q280247",
+  "ror": "02rjhbb08"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/38/389ab28a6b7d48555e6d02ba5c9738507d3552b3034ff4fd29bc367979e33360.webp",
+   "hosted": true,
+   "sha256": "389ab28a6b7d48555e6d02ba5c9738507d3552b3034ff4fd29bc367979e33360",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 132,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_UFF_%28blue%29.svg",
+   "license": "Public domain",
+   "attribution": "Giro720 Original design by Israel Pedrosa.",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_UFF_(blue).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

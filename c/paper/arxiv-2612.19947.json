@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.19947",
+ "ids": {
+  "arxiv": "2612.19947"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/05/05c3818c7d6b9cbb8fac044c6c947388da7bab94ce9f4ff7b62f186c0a97a18f.jpg",
+   "hosted": true,
+   "sha256": "05c3818c7d6b9cbb8fac044c6c947388da7bab94ce9f4ff7b62f186c0a97a18f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.19947",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zerui Yang et al., arXiv:2612.19947",
+   "attributionUrl": "https://arxiv.org/abs/2612.19947",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

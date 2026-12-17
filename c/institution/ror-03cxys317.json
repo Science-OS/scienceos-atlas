@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03cxys317",
+ "ids": {
+  "wikidata": "Q1073666",
+  "ror": "03cxys317"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.yamaguchi-u.ac.jp/wp-content/uploads/2024/12/cropped-site_symbol-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.yamaguchi-u.ac.jp/",
+   "attributionUrl": "https://www.yamaguchi-u.ac.jp/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

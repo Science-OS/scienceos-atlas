@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q657415",
+ "ids": {
+  "wikidata": "Q657415",
+  "ror": "057j98494"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/07/078a586735fa4520273684ad859c85eed3070a11b92c3dab42c84c2cd2351a69.webp",
+   "hosted": true,
+   "sha256": "078a586735fa4520273684ad859c85eed3070a11b92c3dab42c84c2cd2351a69",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 195,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Cleveland_Museum_of_Art.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Cleveland_Museum_of_Art.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

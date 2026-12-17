@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03kyqs312",
+ "ids": {
+  "wikidata": "Q239303",
+  "ror": "03kyqs312"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6c/6c80c4e44d65e9d8bc588e0bd19568887b7c55483252e4623101f497c470d8a9.webp",
+   "hosted": true,
+   "sha256": "6c80c4e44d65e9d8bc588e0bd19568887b7c55483252e4623101f497c470d8a9",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Art_Institute_of_Chicago_Logo.png",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "The Art Institute of Chicago",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Art_Institute_of_Chicago_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

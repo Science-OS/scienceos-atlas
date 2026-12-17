@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22300",
+ "ids": {
+  "arxiv": "2612.22300"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/14/1401c197e6423e4cfe949a379818adb14254b342e7b8afd884f6dc811578cae4.jpg",
+   "hosted": true,
+   "sha256": "1401c197e6423e4cfe949a379818adb14254b342e7b8afd884f6dc811578cae4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22300",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tao Cheng et al., arXiv:2612.22300",
+   "attributionUrl": "https://arxiv.org/abs/2612.22300",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

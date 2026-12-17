@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1202897",
+ "ids": {
+  "wikidata": "Q1202897",
+  "ror": "04a1a1e81"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/72/7254a2cb27092685cd8b8a9a8d1558d4dcdeeb0b53156939372e5f15de0fb860.webp",
+   "hosted": true,
+   "sha256": "7254a2cb27092685cd8b8a9a8d1558d4dcdeeb0b53156939372e5f15de0fb860",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 175,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_City_University_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Dublin City University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Dublin_City_University_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

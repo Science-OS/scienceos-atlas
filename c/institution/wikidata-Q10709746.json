@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q10709746",
+ "ids": {
+  "wikidata": "Q10709746",
+  "ror": "05pckj715"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8d/8d257ab62bb6e493989ecc471c428518b58c333256c6ebe2cc3352de64d51959.webp",
+   "hosted": true,
+   "sha256": "8d257ab62bb6e493989ecc471c428518b58c333256c6ebe2cc3352de64d51959",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 52,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_North_Carolina_at_Pembroke_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of North Carolina at Pembroke",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_North_Carolina_at_Pembroke_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

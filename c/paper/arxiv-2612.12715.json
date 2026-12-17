@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12715",
+ "ids": {
+  "arxiv": "2612.12715"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3e/3ec92b2846329f4796203bff367b7b9cbe18a88747edfb72551c57c24c578b1d.jpg",
+   "hosted": true,
+   "sha256": "3ec92b2846329f4796203bff367b7b9cbe18a88747edfb72551c57c24c578b1d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12715",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Barry Menglong Yao et al., arXiv:2612.12715",
+   "attributionUrl": "https://arxiv.org/abs/2612.12715",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

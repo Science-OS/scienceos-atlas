@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q465922",
+ "ids": {
+  "wikidata": "Q465922",
+  "ror": "006x4sc24"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b0/b0e024ab4f6606faff9ca513c54bdc50ba1c4f4ceefb468ed968544e6643cebd.webp",
+   "hosted": true,
+   "sha256": "b0e024ab4f6606faff9ca513c54bdc50ba1c4f4ceefb468ed968544e6643cebd",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 157,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Gda%C5%84sk_University_of_Technology.svg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Asas077",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Gda%C5%84sk_University_of_Technology.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}

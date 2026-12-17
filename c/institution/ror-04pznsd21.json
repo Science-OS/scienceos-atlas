@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04pznsd21",
+ "ids": {
+  "wikidata": "Q469482",
+  "ror": "04pznsd21"
+ },
+ "updatedAt": "2026-12-17T11:50:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Faub.edu.lb&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://aub.edu.lb",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-17T11:50:06Z"
+  }
+ ]
+}
