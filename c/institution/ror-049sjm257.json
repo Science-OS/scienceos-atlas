@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-049sjm257",
+ "ids": {
+  "wikidata": "Q2749364",
+  "ror": "049sjm257"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/71/71a88a5aa06219aae33dedefff81154b1a34356b5321b017ec42aa2d340bf20e.webp",
+   "hosted": true,
+   "sha256": "71a88a5aa06219aae33dedefff81154b1a34356b5321b017ec42aa2d340bf20e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 31,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortinet_logo.svg",
+   "license": "Public domain",
+   "attribution": "™/®Fortinet",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Fortinet_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

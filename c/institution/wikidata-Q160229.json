@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q160229",
+ "ids": {
+  "wikidata": "Q160229",
+  "ror": "012f7tj07"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c488df7c3b9167ed34c4af259c622319686e025de446cafcf20726a1ec64a602.webp",
+   "hosted": true,
+   "sha256": "c488df7c3b9167ed34c4af259c622319686e025de446cafcf20726a1ec64a602",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 62,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Telef%C3%B3nica_2021_logo.svg",
+   "license": "Public domain",
+   "attribution": "Telefónica",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Telef%C3%B3nica_2021_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

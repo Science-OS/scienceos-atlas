@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03s23ay81",
+ "ids": {
+  "wikidata": "Q162257",
+  "ror": "03s23ay81"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8b/8b822dcfc32ece770bc68adbc07422447086eb4ab762c6a8134b973646e2a45c.webp",
+   "hosted": true,
+   "sha256": "8b822dcfc32ece770bc68adbc07422447086eb4ab762c6a8134b973646e2a45c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 51,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Komatsu_company_logos.svg",
+   "license": "Public domain",
+   "attribution": "鉄之介",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Komatsu_company_logos.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

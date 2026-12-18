@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01ynzx943",
+ "ids": {
+  "ror": "01ynzx943"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.databricks.com/en-website-assets/icons/icon-512x512.png?v=c9b9916c3b27dc51866c46b79a6e9b88",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://databricks.com",
+   "attributionUrl": "https://databricks.com",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

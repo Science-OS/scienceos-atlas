@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q572968",
+ "ids": {
+  "wikidata": "Q572968",
+  "ror": "01frn9647"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3e/3efef7fe8010f70aa11efc649132d2df244e8d818dc3a937d008c523724bb996.webp",
+   "hosted": true,
+   "sha256": "3efef7fe8010f70aa11efc649132d2df244e8d818dc3a937d008c523724bb996",
+   "mime": "image/webp",
+   "width": 248,
+   "height": 252,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Uppa.jpg",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "attribution": "uppa",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Uppa.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q16887186",
+ "ids": {
+  "orcid": "0000-0002-7547-7204",
+  "wikidata": "Q16887186",
+  "openalex": "A5005554337",
+  "github": "mateiz"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/37/37177ef88b92bbb07e4369d9afdc5340d118d510995ecd19952d21db582c037a.webp",
+   "hosted": true,
+   "sha256": "37177ef88b92bbb07e4369d9afdc5340d118d510995ecd19952d21db582c037a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Matei_Zaharia.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "DKP415",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Matei_Zaharia.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  },
+  {
+   "role": "photo",
+   "url": "https://github.com/mateiz.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @mateiz",
+   "attributionUrl": "https://github.com/mateiz",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

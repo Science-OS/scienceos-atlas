@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-003h4kj85",
+ "ids": {
+  "wikidata": "Q30294666",
+  "ror": "003h4kj85"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.rmutr.ac.th/wp-content/uploads/2026/03/cropped-rmutr_icon3-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.rmutr.ac.th",
+   "attributionUrl": "https://www.rmutr.ac.th",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

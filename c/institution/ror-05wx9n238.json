@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05wx9n238",
+ "ids": {
+  "wikidata": "Q21708200",
+  "ror": "05wx9n238"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/44/4401fa6e3feb790ab0b241cdd4ac646d7f33eaa5d114234c61ca8d3407361ea4.webp",
+   "hosted": true,
+   "sha256": "4401fa6e3feb790ab0b241cdd4ac646d7f33eaa5d114234c61ca8d3407361ea4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 69,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_logo_2025_%28wordmark%29.svg",
+   "license": "Public domain",
+   "attribution": "OpenAI",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

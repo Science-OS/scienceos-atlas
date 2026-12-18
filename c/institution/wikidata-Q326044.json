@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q326044",
+ "ids": {
+  "wikidata": "Q326044",
+  "ror": "04tnbqb63"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.crick.ac.uk%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.crick.ac.uk/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

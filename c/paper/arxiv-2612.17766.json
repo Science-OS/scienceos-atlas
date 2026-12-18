@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17766",
+ "ids": {
+  "arxiv": "2612.17766"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/01/01f6602323a128607289fbcfeee6f1d907d68573047251efa765ebe1aa3ba349.jpg",
+   "hosted": true,
+   "sha256": "01f6602323a128607289fbcfeee6f1d907d68573047251efa765ebe1aa3ba349",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17766",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zeeshan Khan et al., arXiv:2612.17766",
+   "attributionUrl": "https://arxiv.org/abs/2612.17766",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

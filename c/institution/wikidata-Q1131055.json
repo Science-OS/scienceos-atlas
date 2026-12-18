@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1131055",
+ "ids": {
+  "wikidata": "Q1131055",
+  "ror": "002v2kq79"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f2/f2a8124324fe053e9b39d0e4da244bd108710d29964cc3f78577850742035e19.webp",
+   "hosted": true,
+   "sha256": "f2a8124324fe053e9b39d0e4da244bd108710d29964cc3f78577850742035e19",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 95,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Utfpr.gif",
+   "license": "Public domain",
+   "attribution": "UTFPR",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Utfpr.gif",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

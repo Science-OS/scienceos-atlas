@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0003-3850-1073",
+ "ids": {
+  "orcid": "0000-0003-3850-1073",
+  "wikidata": "Q29452304",
+  "openalex": "A5029998748"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f2/f2d5746a5a0e543d70476aea5c6e9a376b0dc6980c81616a59dd7a337899d509.webp",
+   "hosted": true,
+   "sha256": "f2d5746a5a0e543d70476aea5c6e9a376b0dc6980c81616a59dd7a337899d509",
+   "mime": "image/webp",
+   "width": 171,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Professor_Naira_Hovakimyan.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chad Olson",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Professor_Naira_Hovakimyan.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

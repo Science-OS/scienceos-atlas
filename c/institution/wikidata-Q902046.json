@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q902046",
+ "ids": {
+  "wikidata": "Q902046",
+  "ror": "01n029866"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/04/04c4f11cde4f40cd184dda4aac62fc5b3a9698a151bd6e72c24c9375906e5a9e.webp",
+   "hosted": true,
+   "sha256": "04c4f11cde4f40cd184dda4aac62fc5b3a9698a151bd6e72c24c9375906e5a9e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ucb_Logo.svg",
+   "license": "Public domain",
+   "attribution": "UCB (Union Chimique Belge)",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ucb_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

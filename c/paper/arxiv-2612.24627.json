@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24627",
+ "ids": {
+  "arxiv": "2612.24627"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/78/78288956f5a9e2bb2dff296f290941f2e3f82e0b2f13bff498000485ee5ace55.jpg",
+   "hosted": true,
+   "sha256": "78288956f5a9e2bb2dff296f290941f2e3f82e0b2f13bff498000485ee5ace55",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24627",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Haoyang Su, arXiv:2612.24627",
+   "attributionUrl": "https://arxiv.org/abs/2612.24627",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

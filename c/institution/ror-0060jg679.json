@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-0060jg679",
+ "ids": {
+  "ror": "0060jg679"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://d1kdu080g8vme4.cloudfront.net/files/user/img/common/ogp/apple-touch-icon.png?version=1506600472",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.cyberagent.co.jp/en/",
+   "attributionUrl": "https://www.cyberagent.co.jp/en/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.21142",
+ "ids": {
+  "arxiv": "2612.21142"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/38/388b3fbad2f00bab0768377d0e5e0d10542983991f75d69bf0508810ba0465a4.jpg",
+   "hosted": true,
+   "sha256": "388b3fbad2f00bab0768377d0e5e0d10542983991f75d69bf0508810ba0465a4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.21142",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chenyu Wang et al., arXiv:2612.21142",
+   "attributionUrl": "https://arxiv.org/abs/2612.21142",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

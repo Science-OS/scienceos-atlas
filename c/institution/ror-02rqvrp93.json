@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02rqvrp93",
+ "ids": {
+  "wikidata": "Q46492",
+  "ror": "02rqvrp93"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/77/77f3b6c05f120aa205b1bf77f0c3d2c2cd72f33e102874e2c36e4906ee08687c.webp",
+   "hosted": true,
+   "sha256": "77f3b6c05f120aa205b1bf77f0c3d2c2cd72f33e102874e2c36e4906ee08687c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 134,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meijiu_logo2.png",
+   "license": "Public domain",
+   "attribution": "https://www.meiji.ac.jp/hogaku/6t5h7p00000awdo9.html",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Meijiu_logo2.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

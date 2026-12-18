@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-049bdss47",
+ "ids": {
+  "wikidata": "Q1690845",
+  "ror": "049bdss47"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9b/9bb292fe396917163e5776ee3f3010c1bfc45f699f441e6e402c414796adf102.webp",
+   "hosted": true,
+   "sha256": "9bb292fe396917163e5776ee3f3010c1bfc45f699f441e6e402c414796adf102",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 88,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joanneum_Research_201x_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Joanneum_Research_201x_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

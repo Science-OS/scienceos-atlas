@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1758474",
+ "ids": {
+  "wikidata": "Q1758474",
+  "ror": "02k7wn190"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.unipr.it/themes/custom/unipr_2025/assets/favicon/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.unipr.it",
+   "attributionUrl": "https://www.unipr.it",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

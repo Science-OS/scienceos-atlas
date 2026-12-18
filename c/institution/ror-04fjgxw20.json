@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04fjgxw20",
+ "ids": {
+  "ror": "04fjgxw20"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.institutopar.org/wp-content/uploads/2023/05/favicon-instituto-par-220x220.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.institutopar.org",
+   "attributionUrl": "https://www.institutopar.org",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q7902729",
+ "ids": {
+  "wikidata": "Q7902729",
+  "ror": "006er0w72"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.udusok.edu.ng&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.udusok.edu.ng",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

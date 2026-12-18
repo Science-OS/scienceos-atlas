@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02495e989",
+ "ids": {
+  "wikidata": "Q378134",
+  "ror": "02495e989"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b1/b167d241bf1843edf6f584aee01a9a86549adb330c2ee5bee573c66b194543e3.webp",
+   "hosted": true,
+   "sha256": "b167d241bf1843edf6f584aee01a9a86549adb330c2ee5bee573c66b194543e3",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 60,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UCLouvain_logo.svg",
+   "license": "Public domain",
+   "attribution": "Université catholique de Louvain",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UCLouvain_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

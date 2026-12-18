@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.17885",
+ "ids": {
+  "arxiv": "2612.17885"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/29/29ded8c5859cf89923a936f4fbe59ee4c99df7ad352533d3e3a60e10ce6057e4.jpg",
+   "hosted": true,
+   "sha256": "29ded8c5859cf89923a936f4fbe59ee4c99df7ad352533d3e3a60e10ce6057e4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.17885",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Amirhossein Dabiriaghdam et al., arXiv:2612.17885",
+   "attributionUrl": "https://arxiv.org/abs/2612.17885",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

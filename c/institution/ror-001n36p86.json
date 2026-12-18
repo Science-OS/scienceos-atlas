@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-001n36p86",
+ "ids": {
+  "wikidata": "Q665666",
+  "ror": "001n36p86"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.met.no/_/image/66f38792-6e49-4e4d-a2dd-76d00dc682f1:4f35ecddb34ffc5862fd3f880663716dd1503178/square-192/met-logo.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.met.no/",
+   "attributionUrl": "https://www.met.no/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

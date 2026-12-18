@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23279",
+ "ids": {
+  "arxiv": "2612.23279"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/83/836582916837356f5b3e07b2634df126fb27e8ffa4f3edade51f1264e7de006a.jpg",
+   "hosted": true,
+   "sha256": "836582916837356f5b3e07b2634df126fb27e8ffa4f3edade51f1264e7de006a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23279",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kirill Borodin et al., arXiv:2612.23279",
+   "attributionUrl": "https://arxiv.org/abs/2612.23279",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

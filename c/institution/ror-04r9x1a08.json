@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04r9x1a08",
+ "ids": {
+  "wikidata": "Q731938",
+  "ror": "04r9x1a08"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4f/4f929423449bb8260e95720e9d2c8e521b72213e85c9bdc836ae50f23bda46ed.webp",
+   "hosted": true,
+   "sha256": "4f929423449bb8260e95720e9d2c8e521b72213e85c9bdc836ae50f23bda46ed",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 37,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Astrazeneca_text_logo.svg",
+   "license": "Public domain",
+   "attribution": "AstraZeneca plc",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Astrazeneca_text_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

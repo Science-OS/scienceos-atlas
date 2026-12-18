@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.21921",
+ "ids": {
+  "arxiv": "2612.21921"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/94/9430a6bfbf091ab584e3c7153eb0d8d9bf5b8866235d0c417b07257a16e8ae41.jpg",
+   "hosted": true,
+   "sha256": "9430a6bfbf091ab584e3c7153eb0d8d9bf5b8866235d0c417b07257a16e8ae41",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.21921",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yifan Cheng et al., arXiv:2612.21921",
+   "attributionUrl": "https://arxiv.org/abs/2612.21921",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

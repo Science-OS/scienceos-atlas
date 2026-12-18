@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04fnmyb71",
+ "ids": {
+  "ror": "04fnmyb71"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://web.infn.it/www-pr/wp-content/uploads/2024/04/infnlogo512-300x300.jpg",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://web.infn.it/www-pr",
+   "attributionUrl": "https://web.infn.it/www-pr",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}

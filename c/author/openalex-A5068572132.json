@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5068572132",
+ "ids": {
+  "orcid": "0000-0002-2280-2819",
+  "wikidata": "Q58148638",
+  "openalex": "A5068572132"
+ },
+ "updatedAt": "2026-12-18T11:30:09Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2e/2ed989593fd77361f001f8fcf2240cd0b6f46c04f25c58cfa2f7816f552482a4.webp",
+   "hosted": true,
+   "sha256": "2ed989593fd77361f001f8fcf2240cd0b6f46c04f25c58cfa2f7816f552482a4",
+   "mime": "image/webp",
+   "width": 219,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonathan_Bamber%2C_2015.jpg",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "attribution": "UQx Denial101x Making Sense of Climate Science Denial",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Jonathan_Bamber,_2015.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-18T11:30:09Z"
+  }
+ ]
+}
