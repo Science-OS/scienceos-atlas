@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29218",
+ "ids": {
+  "arxiv": "2612.29218"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4e/4e5797437a9280942428dba61b2c62cd81535ddd3c009c047f9a2168c6f7815b.jpg",
+   "hosted": true,
+   "sha256": "4e5797437a9280942428dba61b2c62cd81535ddd3c009c047f9a2168c6f7815b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29218",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Johan Fredin Haslum et al., arXiv:2612.29218",
+   "attributionUrl": "https://arxiv.org/abs/2612.29218",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

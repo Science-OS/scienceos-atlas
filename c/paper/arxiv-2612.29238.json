@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29238",
+ "ids": {
+  "arxiv": "2612.29238"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/06/0697eb362badb924391461c3a3af6420cd6d5fa4ff5fa9f9f7f7a4a4267c199f.jpg",
+   "hosted": true,
+   "sha256": "0697eb362badb924391461c3a3af6420cd6d5fa4ff5fa9f9f7f7a4a4267c199f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29238",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Juanxi Tian et al., arXiv:2612.29238",
+   "attributionUrl": "https://arxiv.org/abs/2612.29238",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29118",
+ "ids": {
+  "arxiv": "2612.29118"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/31/31bf42297efc31756cbc82ade331b82ae5b8ff41af115bf3a71cd5db44b38674.jpg",
+   "hosted": true,
+   "sha256": "31bf42297efc31756cbc82ade331b82ae5b8ff41af115bf3a71cd5db44b38674",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29118",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yurii Laba et al., arXiv:2612.29118",
+   "attributionUrl": "https://arxiv.org/abs/2612.29118",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.25636",
+ "ids": {
+  "arxiv": "2612.25636"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7b/7ba77bc8768bc2057b9286795b3b36d71e337880ce0f284fa0d897c87f7e83ea.jpg",
+   "hosted": true,
+   "sha256": "7ba77bc8768bc2057b9286795b3b36d71e337880ce0f284fa0d897c87f7e83ea",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.25636",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Shruthan Radhakrishna et al., arXiv:2612.25636",
+   "attributionUrl": "https://arxiv.org/abs/2612.25636",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

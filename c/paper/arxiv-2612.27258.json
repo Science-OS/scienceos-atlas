@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.27258",
+ "ids": {
+  "arxiv": "2612.27258"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0d/0d90ad0e340e7833c5cd1409ad36725bfc460ee5f373870892233b99a4ff60ed.jpg",
+   "hosted": true,
+   "sha256": "0d90ad0e340e7833c5cd1409ad36725bfc460ee5f373870892233b99a4ff60ed",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.27258",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Akio Hayakawa et al., arXiv:2612.27258",
+   "attributionUrl": "https://arxiv.org/abs/2612.27258",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

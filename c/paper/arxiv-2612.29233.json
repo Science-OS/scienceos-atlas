@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29233",
+ "ids": {
+  "arxiv": "2612.29233"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c45650b5fff9772cbc1c5518a3009f9d6ae173bd0be0b8232358e2ea8d8c8200.jpg",
+   "hosted": true,
+   "sha256": "c45650b5fff9772cbc1c5518a3009f9d6ae173bd0be0b8232358e2ea8d8c8200",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29233",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+   "attribution": "Zhen Fu et al., arXiv:2612.29233",
+   "attributionUrl": "https://arxiv.org/abs/2612.29233",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

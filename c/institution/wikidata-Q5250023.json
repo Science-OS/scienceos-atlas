@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5250023",
+ "ids": {
+  "wikidata": "Q5250023",
+  "ror": "004wf8x96"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://ddugu.ac.in/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://ddugu.ac.in/",
+   "attributionUrl": "https://ddugu.ac.in/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

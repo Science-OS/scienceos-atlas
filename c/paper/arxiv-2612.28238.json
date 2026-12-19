@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.28238",
+ "ids": {
+  "arxiv": "2612.28238"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e5/e5dac9555c1f37d7d7dba4118684f5d6c13e5cbcbaa69e0f61a4b1346b4a5ea5.jpg",
+   "hosted": true,
+   "sha256": "e5dac9555c1f37d7d7dba4118684f5d6c13e5cbcbaa69e0f61a4b1346b4a5ea5",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.28238",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Runyang You et al., arXiv:2612.28238",
+   "attributionUrl": "https://arxiv.org/abs/2612.28238",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

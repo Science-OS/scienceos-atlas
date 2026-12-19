@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.26025",
+ "ids": {
+  "arxiv": "2612.26025"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e0/e0b10b6dba37a7f14cda8133f8b1a98d295cc14bc3c02dcc1189460c40e21a64.jpg",
+   "hosted": true,
+   "sha256": "e0b10b6dba37a7f14cda8133f8b1a98d295cc14bc3c02dcc1189460c40e21a64",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.26025",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Igor Pak et al., arXiv:2612.26025",
+   "attributionUrl": "https://arxiv.org/abs/2612.26025",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

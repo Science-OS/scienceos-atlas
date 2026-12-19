@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29408",
+ "ids": {
+  "arxiv": "2612.29408"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3f/3f9799dd1dab47759c70cc24f3b4187916eccc62c2214252250ede6c4e57eec5.jpg",
+   "hosted": true,
+   "sha256": "3f9799dd1dab47759c70cc24f3b4187916eccc62c2214252250ede6c4e57eec5",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29408",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hanoona Rasheed et al., arXiv:2612.29408",
+   "attributionUrl": "https://arxiv.org/abs/2612.29408",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

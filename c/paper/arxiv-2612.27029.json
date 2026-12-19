@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.27029",
+ "ids": {
+  "arxiv": "2612.27029"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a8/a801b7676607de945f9942d381242eae35999988b42dd46ba6e998527c93048e.jpg",
+   "hosted": true,
+   "sha256": "a801b7676607de945f9942d381242eae35999988b42dd46ba6e998527c93048e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.27029",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Samuel Yuan et al., arXiv:2612.27029",
+   "attributionUrl": "https://arxiv.org/abs/2612.27029",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

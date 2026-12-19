@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29145",
+ "ids": {
+  "arxiv": "2612.29145"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3f/3f53c7e7574ecd1e2700a2dbb1a2653664f37cda47606c219fb797a14cc94aef.jpg",
+   "hosted": true,
+   "sha256": "3f53c7e7574ecd1e2700a2dbb1a2653664f37cda47606c219fb797a14cc94aef",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29145",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Alexandra G. Roberts et al., arXiv:2612.29145",
+   "attributionUrl": "https://arxiv.org/abs/2612.29145",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

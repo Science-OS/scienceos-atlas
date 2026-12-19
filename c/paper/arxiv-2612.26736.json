@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.26736",
+ "ids": {
+  "arxiv": "2612.26736"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c6/c6713893d2b5a9b9d6de8d58beff70017256e203e88df8960984c36a90b4d4c2.jpg",
+   "hosted": true,
+   "sha256": "c6713893d2b5a9b9d6de8d58beff70017256e203e88df8960984c36a90b4d4c2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.26736",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Divyansh Gupta et al., arXiv:2612.26736",
+   "attributionUrl": "https://arxiv.org/abs/2612.26736",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

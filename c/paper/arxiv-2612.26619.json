@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.26619",
+ "ids": {
+  "arxiv": "2612.26619"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a9/a94b1dd4c019a3d03db160538e96f53bcc65308d73a780dd6d49fb02c048e1e1.jpg",
+   "hosted": true,
+   "sha256": "a94b1dd4c019a3d03db160538e96f53bcc65308d73a780dd6d49fb02c048e1e1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.26619",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Noé Blassel et al., arXiv:2612.26619",
+   "attributionUrl": "https://arxiv.org/abs/2612.26619",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23707",
+ "ids": {
+  "arxiv": "2612.23707"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b8/b88e6f553a340be1691c8df1ac54e582db29c77dfb357bc113de6c53ec909819.jpg",
+   "hosted": true,
+   "sha256": "b88e6f553a340be1691c8df1ac54e582db29c77dfb357bc113de6c53ec909819",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23707",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mickel Liu et al., arXiv:2612.23707",
+   "attributionUrl": "https://arxiv.org/abs/2612.23707",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

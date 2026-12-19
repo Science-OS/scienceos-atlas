@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04e6y1282",
+ "ids": {
+  "wikidata": "Q5654457",
+  "ror": "04e6y1282"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.hrbust.edu.cn%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.hrbust.edu.cn/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29253",
+ "ids": {
+  "arxiv": "2612.29253"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e8/e88a3e198dbffd138d2f08231decee01f73ff5dc2bbe55b6dc1dd7b532de717f.jpg",
+   "hosted": true,
+   "sha256": "e88a3e198dbffd138d2f08231decee01f73ff5dc2bbe55b6dc1dd7b532de717f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29253",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zihan Ma et al., arXiv:2612.29253",
+   "attributionUrl": "https://arxiv.org/abs/2612.29253",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

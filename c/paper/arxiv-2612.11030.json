@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.11030",
+ "ids": {
+  "arxiv": "2612.11030"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/69/6930a9281652e62f571eb036517250873298e00afd4661d37856452084e2cd5e.jpg",
+   "hosted": true,
+   "sha256": "6930a9281652e62f571eb036517250873298e00afd4661d37856452084e2cd5e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.11030",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Haoyu Wang et al., arXiv:2612.11030",
+   "attributionUrl": "https://arxiv.org/abs/2612.11030",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

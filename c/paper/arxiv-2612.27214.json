@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.27214",
+ "ids": {
+  "arxiv": "2612.27214"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/82/82aa8881d6dc29e9e2abdf377d119e2e1ffc46f6bfa2e23d81b791a0f247db3a.jpg",
+   "hosted": true,
+   "sha256": "82aa8881d6dc29e9e2abdf377d119e2e1ffc46f6bfa2e23d81b791a0f247db3a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.27214",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mantas Mazeika et al., arXiv:2612.27214",
+   "attributionUrl": "https://arxiv.org/abs/2612.27214",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29319",
+ "ids": {
+  "arxiv": "2612.29319"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9f/9f722f040ac6f766f411a66b5e466f3dae2e8df3c129b6938da001db98651f72.jpg",
+   "hosted": true,
+   "sha256": "9f722f040ac6f766f411a66b5e466f3dae2e8df3c129b6938da001db98651f72",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29319",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Syamantak Kumar et al., arXiv:2612.29319",
+   "attributionUrl": "https://arxiv.org/abs/2612.29319",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

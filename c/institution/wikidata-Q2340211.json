@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2340211",
+ "ids": {
+  "wikidata": "Q2340211",
+  "ror": "00pnhhv55"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.jmi.ac.in/assets/images/logo/favicon.svg",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.jmi.ac.in",
+   "attributionUrl": "https://www.jmi.ac.in",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

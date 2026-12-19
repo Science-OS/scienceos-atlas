@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.28106",
+ "ids": {
+  "arxiv": "2612.28106"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/63/6387e19ccc4c3f625a169e2bb639949c40a9831a2780b380c2299e28089f9c2b.jpg",
+   "hosted": true,
+   "sha256": "6387e19ccc4c3f625a169e2bb639949c40a9831a2780b380c2299e28089f9c2b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.28106",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Harsh Pare et al., arXiv:2612.28106",
+   "attributionUrl": "https://arxiv.org/abs/2612.28106",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

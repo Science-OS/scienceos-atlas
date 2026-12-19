@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05fdv7d34",
+ "ids": {
+  "ror": "05fdv7d34"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://2011-ichem.org/wp-content/uploads/2024/11/cropped-casino-4-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.2011-ichem.org/en/index.asp",
+   "attributionUrl": "http://www.2011-ichem.org/en/index.asp",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

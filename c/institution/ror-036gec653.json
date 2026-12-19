@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-036gec653",
+ "ids": {
+  "ror": "036gec653"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://cdn.prod.website-files.com/6a0e280d55e49624c70ff518/6a0e280d55e49624c70ff55e_futurewei-appclip.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.futurewei.com",
+   "attributionUrl": "https://www.futurewei.com",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

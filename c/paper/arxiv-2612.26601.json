@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.26601",
+ "ids": {
+  "arxiv": "2612.26601"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/bc/bce722321f91b313c708dfc611230e2b6a23e8052dfd4be22cf9150ca326d40e.jpg",
+   "hosted": true,
+   "sha256": "bce722321f91b313c708dfc611230e2b6a23e8052dfd4be22cf9150ca326d40e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.26601",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Benjamin Minixhofer et al., arXiv:2612.26601",
+   "attributionUrl": "https://arxiv.org/abs/2612.26601",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

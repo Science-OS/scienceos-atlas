@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.28866",
+ "ids": {
+  "arxiv": "2612.28866"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ad/ad4b9ff889ccb17660d78a05c353ed2feacc85a42318423562cdd3a462152be4.jpg",
+   "hosted": true,
+   "sha256": "ad4b9ff889ccb17660d78a05c353ed2feacc85a42318423562cdd3a462152be4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.28866",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Filippo de Feo, arXiv:2612.28866",
+   "attributionUrl": "https://arxiv.org/abs/2612.28866",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

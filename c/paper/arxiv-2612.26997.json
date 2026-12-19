@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.26997",
+ "ids": {
+  "arxiv": "2612.26997"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/82/822c2349955ce25c5f96da49a3d8f265856d5ebea0c9ce74c2d026872ba3e42f.jpg",
+   "hosted": true,
+   "sha256": "822c2349955ce25c5f96da49a3d8f265856d5ebea0c9ce74c2d026872ba3e42f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.26997",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Guan-Ju Peng, arXiv:2612.26997",
+   "attributionUrl": "https://arxiv.org/abs/2612.26997",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

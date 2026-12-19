@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29398",
+ "ids": {
+  "arxiv": "2612.29398"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2b/2b5bdb8b69bc9d9c7211b9bbe7ef79617fdbfe1d15cde49271bc201b59f8d3f8.jpg",
+   "hosted": true,
+   "sha256": "2b5bdb8b69bc9d9c7211b9bbe7ef79617fdbfe1d15cde49271bc201b59f8d3f8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29398",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Matthew Gombolay, arXiv:2612.29398",
+   "attributionUrl": "https://arxiv.org/abs/2612.29398",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

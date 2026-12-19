@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q138937105",
+ "ids": {
+  "wikidata": "Q138937105",
+  "ror": "0495ed109"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.vikrantuniversity.ac.in&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.vikrantuniversity.ac.in",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29375",
+ "ids": {
+  "arxiv": "2612.29375"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2f/2f60758dc6ff6a205a34851109db7949d38bb82d1fb764cf51e56734ce646dbe.jpg",
+   "hosted": true,
+   "sha256": "2f60758dc6ff6a205a34851109db7949d38bb82d1fb764cf51e56734ce646dbe",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29375",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Elie Aljalbout et al., arXiv:2612.29375",
+   "attributionUrl": "https://arxiv.org/abs/2612.29375",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

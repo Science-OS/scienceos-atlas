@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29130",
+ "ids": {
+  "arxiv": "2612.29130"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fc/fc65a1b032dbe5edd95fde89c6be1a6256f5001033debd7bafba23f259797e38.jpg",
+   "hosted": true,
+   "sha256": "fc65a1b032dbe5edd95fde89c6be1a6256f5001033debd7bafba23f259797e38",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29130",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Israel Ben David et al., arXiv:2612.29130",
+   "attributionUrl": "https://arxiv.org/abs/2612.29130",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

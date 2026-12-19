@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.28995",
+ "ids": {
+  "arxiv": "2612.28995"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/12/123f3d05fabe60cf2a57b97c557bf545e8e108b926df1b7e218664115f46ff52.jpg",
+   "hosted": true,
+   "sha256": "123f3d05fabe60cf2a57b97c557bf545e8e108b926df1b7e218664115f46ff52",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.28995",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Remus Teodorescu et al., arXiv:2612.28995",
+   "attributionUrl": "https://arxiv.org/abs/2612.28995",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

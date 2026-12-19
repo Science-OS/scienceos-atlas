@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29360",
+ "ids": {
+  "arxiv": "2612.29360"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f6/f66ea3fa7d564f1b8ba542079c2a6ce4fc37de1502e83c4bf1dfd6601b34b1f4.jpg",
+   "hosted": true,
+   "sha256": "f66ea3fa7d564f1b8ba542079c2a6ce4fc37de1502e83c4bf1dfd6601b34b1f4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29360",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Geewook Kim et al., arXiv:2612.29360",
+   "attributionUrl": "https://arxiv.org/abs/2612.29360",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q101157389",
+ "ids": {
+  "orcid": "0000-0002-9846-4369",
+  "wikidata": "Q101157389",
+  "openalex": "A5057535281",
+  "github": "philkr"
+ },
+ "updatedAt": "2026-12-19T10:55:23Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/philkr.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @philkr",
+   "attributionUrl": "https://github.com/philkr",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-19T10:55:23Z"
+  }
+ ]
+}
