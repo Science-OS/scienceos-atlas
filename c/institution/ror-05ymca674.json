@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05ymca674",
+ "ids": {
+  "wikidata": "Q6801414",
+  "ror": "05ymca674"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://mcgovern.mit.edu/wp-content/uploads/2019/10/cropped-android-chrome-512x512-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://mcgovern.mit.edu/",
+   "attributionUrl": "https://mcgovern.mit.edu/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

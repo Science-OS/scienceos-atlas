@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-7213-0686",
+ "ids": {
+  "orcid": "0000-0002-7213-0686",
+  "wikidata": "Q47311704",
+  "openalex": "A5043238908"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/67/678709f3eda6f18f43372d697249099113cf2400f3ed8f5eb8b83e15295c6a13.webp",
+   "hosted": true,
+   "sha256": "678709f3eda6f18f43372d697249099113cf2400f3ed8f5eb8b83e15295c6a13",
+   "mime": "image/webp",
+   "width": 169,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Professor_Gail_McConnell.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Gail McConnell",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Professor_Gail_McConnell.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

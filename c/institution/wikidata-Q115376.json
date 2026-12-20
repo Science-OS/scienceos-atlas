@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q115376",
+ "ids": {
+  "wikidata": "Q115376",
+  "ror": "011vxgd24"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8f/8f0df40187bc26e0e8a8a8590ff9b2634e5973e9f8cd9db347f39cd75606058c.webp",
+   "hosted": true,
+   "sha256": "8f0df40187bc26e0e8a8a8590ff9b2634e5973e9f8cd9db347f39cd75606058c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 38,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Virginia_University_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:West_Virginia_University_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

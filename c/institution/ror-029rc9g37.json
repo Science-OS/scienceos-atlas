@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-029rc9g37",
+ "ids": {
+  "ror": "029rc9g37"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.virtual-vehicle.at/wp-content/uploads/2024/02/VV_Favicon.svg",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.virtual-vehicle.at",
+   "attributionUrl": "https://www.virtual-vehicle.at",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

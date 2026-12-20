@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5597140",
+ "ids": {
+  "wikidata": "Q5597140",
+  "ror": "03wqgqd89"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6d/6d7fbc6ffec289426a5a7fea71229449c64c5c2b1ec336d4e26c5a0b776065a2.webp",
+   "hosted": true,
+   "sha256": "6d7fbc6ffec289426a5a7fea71229449c64c5c2b1ec336d4e26c5a0b776065a2",
+   "mime": "image/webp",
+   "width": 101,
+   "height": 97,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LogoOfGraphicEraUniversity.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Ujjwalpachori94",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:LogoOfGraphicEraUniversity.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

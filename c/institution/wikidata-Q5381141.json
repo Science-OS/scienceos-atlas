@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5381141",
+ "ids": {
+  "wikidata": "Q5381141",
+  "ror": "04rc0xn13"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/73/73c72470503beb60ee287e1be7c1d253caf5a5c082cb2cdcd7072d481aa15463.webp",
+   "hosted": true,
+   "sha256": "73c72470503beb60ee287e1be7c1d253caf5a5c082cb2cdcd7072d481aa15463",
+   "mime": "image/webp",
+   "width": 216,
+   "height": 126,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emsl_logo.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Berg04",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Emsl_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

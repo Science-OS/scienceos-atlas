@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5019371046",
+ "ids": {
+  "orcid": "0000-0001-8038-8671",
+  "wikidata": "Q102410930",
+  "openalex": "A5019371046"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3a/3a48ba04cfa248aa54d259ad7a6e6ff5d4d89174a522dfb04e6ed3b01ef43c1f.webp",
+   "hosted": true,
+   "sha256": "3a48ba04cfa248aa54d259ad7a6e6ff5d4d89174a522dfb04e6ed3b01ef43c1f",
+   "mime": "image/webp",
+   "width": 247,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aryeh_leonid_kontorovich.jpg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Aryeh (Leonid) Kontorovich",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Aryeh_leonid_kontorovich.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q694219",
+ "ids": {
+  "wikidata": "Q694219",
+  "ror": "03r6hpz93"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6b/6bd1350bddbf373bdd5c51e688e3b5eec2afc46dc290f62e028081930edd42c4.webp",
+   "hosted": true,
+   "sha256": "6bd1350bddbf373bdd5c51e688e3b5eec2afc46dc290f62e028081930edd42c4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 207,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/COA_Kyiv_National_University_of_Trade_and_Economics.svg",
+   "license": "Public domain",
+   "attribution": "Leonid76",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:COA_Kyiv_National_University_of_Trade_and_Economics.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

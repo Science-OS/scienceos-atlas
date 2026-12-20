@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0002-1267-2563",
+ "ids": {
+  "orcid": "0000-0002-1267-2563",
+  "wikidata": "Q90260717",
+  "openalex": "A5049412094",
+  "github": "nikhil-ravi"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/nikhil-ravi.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @nikhil-ravi",
+   "attributionUrl": "https://github.com/nikhil-ravi",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05tt5nr09",
+ "ids": {
+  "wikidata": "Q195359",
+  "ror": "05tt5nr09"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/82/825aa045bd34ab33cce6f6d25e31b7cd6807f2bd1faa6f3fd57e4f57051a5720.webp",
+   "hosted": true,
+   "sha256": "825aa045bd34ab33cce6f6d25e31b7cd6807f2bd1faa6f3fd57e4f57051a5720",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UkrainianCatholicUniversitylogo.png",
+   "license": "Public domain",
+   "attribution": "The original uploader was 718 Bot at English Wikipedia .",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UkrainianCatholicUniversitylogo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

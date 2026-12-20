@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-0542q3127",
+ "ids": {
+  "wikidata": "Q1817355",
+  "ror": "0542q3127"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c1/c1dc6c773d87448387e35fae27752918afc9c91a3976e3e8d71e20d383098daa.webp",
+   "hosted": true,
+   "sha256": "c1dc6c773d87448387e35fae27752918afc9c91a3976e3e8d71e20d383098daa",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 243,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nulp_logo_ukr.svg",
+   "license": "Public domain",
+   "attribution": "Victor Shtets",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Nulp_logo_ukr.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

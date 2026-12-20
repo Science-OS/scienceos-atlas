@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1512226",
+ "ids": {
+  "wikidata": "Q1512226",
+  "ror": "006w34k90"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/91/9155066bca68460958a852f280778f91ad259438a41eb3598cebf7a03a01c19a.webp",
+   "hosted": true,
+   "sha256": "9155066bca68460958a852f280778f91ad259438a41eb3598cebf7a03a01c19a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 43,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Howard_Hughes_Medical_Institute_logo.svg",
+   "license": "Public domain",
+   "attribution": "HHMI Communications team",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Howard_Hughes_Medical_Institute_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

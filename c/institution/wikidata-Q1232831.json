@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1232831",
+ "ids": {
+  "wikidata": "Q1232831",
+  "ror": "05syd6y78"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cd/cd6eb9df9930b5a5ca783ce214594bf9fa53b077ef6d3d5b20eb300ea1f6e707.webp",
+   "hosted": true,
+   "sha256": "cd6eb9df9930b5a5ca783ce214594bf9fa53b077ef6d3d5b20eb300ea1f6e707",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 192,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_oficial_da_UFPR_%28fundo_branco%29.svg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Universidade Federal do Paraná",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_oficial_da_UFPR_(fundo_branco).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

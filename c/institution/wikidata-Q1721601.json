@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1721601",
+ "ids": {
+  "wikidata": "Q1721601",
+  "ror": "00t60zh31"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/08/085a3e92ce54be57cd1532e3ca413e0e150c7b9069984d930c0b320d3f31f1ef.webp",
+   "hosted": true,
+   "sha256": "085a3e92ce54be57cd1532e3ca413e0e150c7b9069984d930c0b320d3f31f1ef",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 29,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KP_logo.svg",
+   "license": "Public domain",
+   "attribution": "Kaiser Permanente",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:KP_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

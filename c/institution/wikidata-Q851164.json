@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q851164",
+ "ids": {
+  "wikidata": "Q851164",
+  "ror": "01vxfm326"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.uni-corvinus.hu/contents/uploads/2022/04/favicon-rebrand.svg",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.uni-corvinus.hu",
+   "attributionUrl": "https://www.uni-corvinus.hu",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

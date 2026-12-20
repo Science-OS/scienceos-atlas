@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00n3w3b69",
+ "ids": {
+  "wikidata": "Q1859178",
+  "ror": "00n3w3b69"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.strath.ac.uk/media/1newwebsite/favicon/xapple-touch-icon.png,q20180627.pagespeed.ic.6DdtSMVOG0.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.strath.ac.uk",
+   "attributionUrl": "https://www.strath.ac.uk",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

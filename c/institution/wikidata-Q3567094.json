@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3567094",
+ "ids": {
+  "wikidata": "Q3567094",
+  "ror": "02r109517"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a5/a5f8174905129382bb43b7c3af26c4226d45e4b051bf9140d596a018ad63d2e8.webp",
+   "hosted": true,
+   "sha256": "a5f8174905129382bb43b7c3af26c4226d45e4b051bf9140d596a018ad63d2e8",
+   "mime": "image/webp",
+   "width": 192,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_Weill_Cornell_Medical_College.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Kenneth C. Zirkel",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Seal_of_Weill_Cornell_Medical_College.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

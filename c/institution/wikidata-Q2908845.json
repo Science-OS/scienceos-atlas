@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2908845",
+ "ids": {
+  "wikidata": "Q2908845",
+  "ror": "01px5cv07"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.runi.ac.il&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.runi.ac.il",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

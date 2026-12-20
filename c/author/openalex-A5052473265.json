@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5052473265",
+ "ids": {
+  "orcid": "0000-0003-1555-8261",
+  "wikidata": "Q50597627",
+  "openalex": "A5052473265"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0b/0b002b8a27b6fb474b4987dd73ec223d5baea3f01bffe18d101261375001aa7d.webp",
+   "hosted": true,
+   "sha256": "0b002b8a27b6fb474b4987dd73ec223d5baea3f01bffe18d101261375001aa7d",
+   "mime": "image/webp",
+   "width": 203,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne_E._Carpenter_%282019%29.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Bearwalk Cinema",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Anne_E._Carpenter_(2019).jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

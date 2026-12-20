@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5023907914",
+ "ids": {
+  "orcid": "0000-0002-1641-932X",
+  "wikidata": "Q81627759",
+  "openalex": "A5023907914",
+  "github": "hansdesterck"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/hansdesterck.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @hansdesterck",
+   "attributionUrl": "https://github.com/hansdesterck",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}

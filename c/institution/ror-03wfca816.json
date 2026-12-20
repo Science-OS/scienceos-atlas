@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03wfca816",
+ "ids": {
+  "wikidata": "Q1133013",
+  "ror": "03wfca816"
+ },
+ "updatedAt": "2026-12-20T10:58:58Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4c/4c3c61c0acb94235dd703ea8a8b696c283b599838662742169ce1b34e3c71a1c.webp",
+   "hosted": true,
+   "sha256": "4c3c61c0acb94235dd703ea8a8b696c283b599838662742169ce1b34e3c71a1c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 199,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NaUKMA_sym.png",
+   "license": "Public domain",
+   "attribution": "Національний університет «Києво-Могилянська академія» (НаУКМА), Natsional'nyi universytet \"Kyjevo-Mohylians'ka akademija\"",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:NaUKMA_sym.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-20T10:58:58Z"
+  }
+ ]
+}
