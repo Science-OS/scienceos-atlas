@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.12272",
+ "ids": {
+  "arxiv": "2612.12272"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7e/7ec210beb6d76f3f689ebc0b5ba5d97692ef2c6f22eea25c8435cdedc0f5b0a2.jpg",
+   "hosted": true,
+   "sha256": "7ec210beb6d76f3f689ebc0b5ba5d97692ef2c6f22eea25c8435cdedc0f5b0a2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.12272",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Bingyang Wang et al., arXiv:2612.12272",
+   "attributionUrl": "https://arxiv.org/abs/2612.12272",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

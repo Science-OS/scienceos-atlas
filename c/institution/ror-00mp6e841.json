@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00mp6e841",
+ "ids": {
+  "wikidata": "Q2166712",
+  "ror": "00mp6e841"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/89/893fed481ce5845cd19500e6e4bb3112e5b95a2f4944d6019ac98b9a54e2dc6c.webp",
+   "hosted": true,
+   "sha256": "893fed481ce5845cd19500e6e4bb3112e5b95a2f4944d6019ac98b9a54e2dc6c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 43,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose-Hulman_logo_2016.png",
+   "license": "Public domain",
+   "attribution": "Rose-Hulman Institute of Technology",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Rose-Hulman_logo_2016.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

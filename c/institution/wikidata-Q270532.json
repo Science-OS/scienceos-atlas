@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q270532",
+ "ids": {
+  "wikidata": "Q270532",
+  "ror": "016476m91"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.abdn.ac.uk/abdn-design-system/releases/3.2.10/dist/images/icons/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.abdn.ac.uk",
+   "attributionUrl": "https://www.abdn.ac.uk",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

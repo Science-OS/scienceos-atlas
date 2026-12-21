@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1093910",
+ "ids": {
+  "wikidata": "Q1093910",
+  "ror": "00wmhkr98"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/99/999dbe8fb0c862d65f4bbce062b8340e78d814f37d1e09859891ff28dfb93123.webp",
+   "hosted": true,
+   "sha256": "999dbe8fb0c862d65f4bbce062b8340e78d814f37d1e09859891ff28dfb93123",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 102,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CCNY_logo_flush_left.svg",
+   "license": "Public domain",
+   "attribution": "City College of New York",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:CCNY_logo_flush_left.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.28220",
+ "ids": {
+  "arxiv": "2612.28220"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8f/8f5c09d8c0c1b42256b7842bab80ed0539abdbfb4b60ac8a6e839368bc373871.jpg",
+   "hosted": true,
+   "sha256": "8f5c09d8c0c1b42256b7842bab80ed0539abdbfb4b60ac8a6e839368bc373871",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.28220",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ming Xu et al., arXiv:2612.28220",
+   "attributionUrl": "https://arxiv.org/abs/2612.28220",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

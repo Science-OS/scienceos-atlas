@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05n3x4p02",
+ "ids": {
+  "wikidata": "Q700731",
+  "ror": "05n3x4p02"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/81/817129a9237d5e0441d50ddc7454e8829c454dfb60fb0930269b8ad77edded01.webp",
+   "hosted": true,
+   "sha256": "817129a9237d5e0441d50ddc7454e8829c454dfb60fb0930269b8ad77edded01",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 71,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meduni-wien.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Meduni-wien.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

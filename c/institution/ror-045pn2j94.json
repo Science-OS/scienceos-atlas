@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-045pn2j94",
+ "ids": {
+  "wikidata": "Q795900",
+  "ror": "045pn2j94"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/aa/aac3437f685f5f0940114d0e5d1b0c44e7ab2423e166ab95e57f164a002bccf1.webp",
+   "hosted": true,
+   "sha256": "aac3437f685f5f0940114d0e5d1b0c44e7ab2423e166ab95e57f164a002bccf1",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 119,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BGI_Logo.png",
+   "license": "Public domain",
+   "attribution": "BGI",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:BGI_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

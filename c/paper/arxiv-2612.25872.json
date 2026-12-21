@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.25872",
+ "ids": {
+  "arxiv": "2612.25872"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/34/349705fab2de88cd5cde05656388565ad554eaea20c62161773a1866f40f6a23.jpg",
+   "hosted": true,
+   "sha256": "349705fab2de88cd5cde05656388565ad554eaea20c62161773a1866f40f6a23",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.25872",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kuiye Ding et al., arXiv:2612.25872",
+   "attributionUrl": "https://arxiv.org/abs/2612.25872",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

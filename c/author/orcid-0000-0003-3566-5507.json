@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0003-3566-5507",
+ "ids": {
+  "orcid": "0000-0003-3566-5507",
+  "wikidata": "Q58313433",
+  "openalex": "A5006866152",
+  "github": "mgrani",
+  "bluesky": "mgrani.bsky.social"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/mgrani.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @mgrani",
+   "attributionUrl": "https://github.com/mgrani",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  },
+  {
+   "role": "photo",
+   "url": "https://cdn.bsky.app/img/avatar/plain/did:plc:jl6jsjfhdi5k7afveovbb4pd/bafkreibpkovkg2dagqldcqev3uf4sy2suckufqz4rogbzqcditfhruq6bi",
+   "hosted": false,
+   "source": "bluesky",
+   "attribution": "Bluesky profile @mgrani.bsky.social",
+   "attributionUrl": "https://bsky.app/profile/mgrani.bsky.social",
+   "confidence": 0.85,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

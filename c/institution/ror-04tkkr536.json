@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04tkkr536",
+ "ids": {
+  "wikidata": "Q687017",
+  "ror": "04tkkr536"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/57/57485da45db87ae6ede0e4dd1d5c7b7707e5a734bae01fa3216156172897f8aa.webp",
+   "hosted": true,
+   "sha256": "57485da45db87ae6ede0e4dd1d5c7b7707e5a734bae01fa3216156172897f8aa",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 48,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uni_hagen_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Uni_hagen_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

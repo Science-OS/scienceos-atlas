@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.10994",
+ "ids": {
+  "arxiv": "2612.10994"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9b/9be88a89d69e211dcedefcd130be53337d709f26a193cee30b14e55b4036cdb7.jpg",
+   "hosted": true,
+   "sha256": "9be88a89d69e211dcedefcd130be53337d709f26a193cee30b14e55b4036cdb7",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.10994",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Derek Li et al., arXiv:2612.10994",
+   "attributionUrl": "https://arxiv.org/abs/2612.10994",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

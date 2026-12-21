@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05vn3ca78",
+ "ids": {
+  "wikidata": "Q707573",
+  "ror": "05vn3ca78"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.nchu.edu.tw%2Fen-index.php&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.nchu.edu.tw/en-index.php",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

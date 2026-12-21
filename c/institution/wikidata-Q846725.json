@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q846725",
+ "ids": {
+  "wikidata": "Q846725",
+  "ror": "03nf36p02"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d4/d4bb02483785e213cb2308c0f965cd171c5c1ad49515a465b4a0f0973d9feffe.webp",
+   "hosted": true,
+   "sha256": "d4bb02483785e213cb2308c0f965cd171c5c1ad49515a465b4a0f0973d9feffe",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 121,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGOMEDUBI.png",
+   "license": "Public domain",
+   "attribution": "Núcleo de Estudantes de Medicina da Universidade da Beira Interior",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:LOGOMEDUBI.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

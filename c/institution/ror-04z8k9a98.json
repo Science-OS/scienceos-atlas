@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04z8k9a98",
+ "ids": {
+  "wikidata": "Q368643",
+  "ror": "04z8k9a98"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9d/9dd8eb0d28a93440456a11c9df4306ed31d5f3c62a7ca52409de223140634f0b.webp",
+   "hosted": true,
+   "sha256": "9dd8eb0d28a93440456a11c9df4306ed31d5f3c62a7ca52409de223140634f0b",
+   "mime": "image/webp",
+   "width": 190,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_the_University_of_Coimbra.svg",
+   "license": "Public domain",
+   "attribution": "António Augusto Gonçalves",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Seal_of_the_University_of_Coimbra.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}

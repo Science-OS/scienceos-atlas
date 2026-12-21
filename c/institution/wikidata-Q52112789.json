@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q52112789",
+ "ids": {
+  "wikidata": "Q52112789",
+  "ror": "04c86pr92"
+ },
+ "updatedAt": "2026-12-21T13:22:39Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/85/85330a1b73fd4fbf38f02302997ec20c554368d5fee2cf34d897ec33679298f0.webp",
+   "hosted": true,
+   "sha256": "85330a1b73fd4fbf38f02302997ec20c554368d5fee2cf34d897ec33679298f0",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 201,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanwha_Vision_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Hanwha Vision",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hanwha_Vision_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-21T13:22:39Z"
+  }
+ ]
+}
