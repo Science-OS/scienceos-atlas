@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29660",
+ "ids": {
+  "arxiv": "2612.29660"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/26/26507e8b71bf8d326404c61a90c42dec116dd2131653ddfad518bb27a2dd4040.jpg",
+   "hosted": true,
+   "sha256": "26507e8b71bf8d326404c61a90c42dec116dd2131653ddfad518bb27a2dd4040",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29660",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+   "attribution": "Joel Keller et al., arXiv:2612.29660",
+   "attributionUrl": "https://arxiv.org/abs/2612.29660",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

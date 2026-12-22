@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.31059",
+ "ids": {
+  "arxiv": "2612.31059"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/80/80312bd54144880408acba561db27d5e0ddae659b3e152b02e69c314b35cf79d.jpg",
+   "hosted": true,
+   "sha256": "80312bd54144880408acba561db27d5e0ddae659b3e152b02e69c314b35cf79d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.31059",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Zikai Wang et al., arXiv:2612.31059",
+   "attributionUrl": "https://arxiv.org/abs/2612.31059",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

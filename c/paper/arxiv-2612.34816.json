@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34816",
+ "ids": {
+  "arxiv": "2612.34816"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a5/a55da7260d8cf0f9ed8df2c2ad70e07c8b118cfb07959904fb281e718c859ca2.jpg",
+   "hosted": true,
+   "sha256": "a55da7260d8cf0f9ed8df2c2ad70e07c8b118cfb07959904fb281e718c859ca2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34816",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Haobo Ma et al., arXiv:2612.34816",
+   "attributionUrl": "https://arxiv.org/abs/2612.34816",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

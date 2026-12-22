@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1388737",
+ "ids": {
+  "wikidata": "Q1388737",
+  "ror": "0387prb75"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/aa/aa9c1fd1dc0c7a577118c9205b6fa0c5f087d5b64696ee7b40ec00bc2e23dbc9.webp",
+   "hosted": true,
+   "sha256": "aa9c1fd1dc0c7a577118c9205b6fa0c5f087d5b64696ee7b40ec00bc2e23dbc9",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 58,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIZ_Karlsruhe_%E2%80%93_Leibniz_Institute_for_Information_Infrastructure.png",
+   "license": "Public domain",
+   "attribution": "FIZ Karlsruhe – Leibniz Institute for Information Infrastructure",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:FIZ_Karlsruhe_%E2%80%93_Leibniz_Institute_for_Information_Infrastructure.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.35342",
+ "ids": {
+  "arxiv": "2612.35342"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d4/d480a5fbc31c64c2532cb6e463853e258fae172a60d2cfac2e9df84d718de514.jpg",
+   "hosted": true,
+   "sha256": "d480a5fbc31c64c2532cb6e463853e258fae172a60d2cfac2e9df84d718de514",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.35342",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Eric Guiffo Kaigom, arXiv:2612.35342",
+   "attributionUrl": "https://arxiv.org/abs/2612.35342",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

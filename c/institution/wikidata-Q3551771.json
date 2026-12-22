@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3551771",
+ "ids": {
+  "wikidata": "Q3551771",
+  "ror": "03mnm0t94"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b4/b449585578cab4432a4214a8561ee26defb0192563a2327572a62330c937a281.webp",
+   "hosted": true,
+   "sha256": "b449585578cab4432a4214a8561ee26defb0192563a2327572a62330c937a281",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 69,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eauclairewordmark.png",
+   "license": "Public domain",
+   "attribution": "uwec graphic artists",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Eauclairewordmark.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

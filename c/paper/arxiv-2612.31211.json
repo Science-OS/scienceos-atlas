@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.31211",
+ "ids": {
+  "arxiv": "2612.31211"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/95/95e8c6c4f6b0616973f48bfcf5b6a58bf80397b739e0931e7c54e1032c625b64.jpg",
+   "hosted": true,
+   "sha256": "95e8c6c4f6b0616973f48bfcf5b6a58bf80397b739e0931e7c54e1032c625b64",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.31211",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Katherine Benjamin et al., arXiv:2612.31211",
+   "attributionUrl": "https://arxiv.org/abs/2612.31211",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

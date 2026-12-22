@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.32252",
+ "ids": {
+  "arxiv": "2612.32252"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ed/eda3519c837ad9ffc00567fb134c7b1428f3b1d51776248e21e87e90a3fb5cce.jpg",
+   "hosted": true,
+   "sha256": "eda3519c837ad9ffc00567fb134c7b1428f3b1d51776248e21e87e90a3fb5cce",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.32252",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lai Wei et al., arXiv:2612.32252",
+   "attributionUrl": "https://arxiv.org/abs/2612.32252",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

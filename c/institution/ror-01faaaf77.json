@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01faaaf77",
+ "ids": {
+  "wikidata": "Q622683",
+  "ror": "01faaaf77"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3c/3c1d638291fdd0c86ef279883bf2ad43c829c0b3ac6087a14b288cc1754a500f.webp",
+   "hosted": true,
+   "sha256": "3c1d638291fdd0c86ef279883bf2ad43c829c0b3ac6087a14b288cc1754a500f",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 221,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A4t_Graz_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Graz_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

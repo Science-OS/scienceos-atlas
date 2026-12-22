@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02czsnj07",
+ "ids": {
+  "wikidata": "Q1180978",
+  "ror": "02czsnj07"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9d/9d8a9deb59ccb1b57a50786576881e16c9600327216430f9113aa6fa30d0d17e.webp",
+   "hosted": true,
+   "sha256": "9d8a9deb59ccb1b57a50786576881e16c9600327216430f9113aa6fa30d0d17e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 43,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Deakin_Worldly_Strip_Logo.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Deakin University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Deakin_Worldly_Strip_Logo.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5091434158",
+ "ids": {
+  "orcid": "0000-0002-0550-5476",
+  "wikidata": "Q1680268",
+  "openalex": "A5091434158"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/bd/bd2e5d3a2229514b22c29f3104a8cbd29e58d3023ee253376c1fa420fc11e735.webp",
+   "hosted": true,
+   "sha256": "bd2e5d3a2229514b22c29f3104a8cbd29e58d3023ee253376c1fa420fc11e735",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 170,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Demmel.jpg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Dcoetzee",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:James_Demmel.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

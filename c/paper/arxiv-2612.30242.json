@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30242",
+ "ids": {
+  "arxiv": "2612.30242"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/73/7335a2582a99a7592387213b16876cac6657964c201f1afb66ed29e164d71b10.jpg",
+   "hosted": true,
+   "sha256": "7335a2582a99a7592387213b16876cac6657964c201f1afb66ed29e164d71b10",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30242",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Antonio Álvarez-López et al., arXiv:2612.30242",
+   "attributionUrl": "https://arxiv.org/abs/2612.30242",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

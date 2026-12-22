@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q73526732",
+ "ids": {
+  "wikidata": "Q73526732",
+  "ror": "02n9d1732"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.utwente.nl/.utdesign/img/favicons/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.utwente.nl/en/max-planck-center/",
+   "attributionUrl": "https://www.utwente.nl/en/max-planck-center/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

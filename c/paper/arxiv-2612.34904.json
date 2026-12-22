@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34904",
+ "ids": {
+  "arxiv": "2612.34904"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a2/a2f1a4f4570e4262d3d619d54d23cabb0a2c43423bef493a978147ece81d1da6.jpg",
+   "hosted": true,
+   "sha256": "a2f1a4f4570e4262d3d619d54d23cabb0a2c43423bef493a978147ece81d1da6",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34904",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yuping Zheng, arXiv:2612.34904",
+   "attributionUrl": "https://arxiv.org/abs/2612.34904",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5013728483",
+ "ids": {
+  "orcid": "0000-0002-0299-0680",
+  "wikidata": "Q102338579",
+  "openalex": "A5013728483"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f5/f5cd31d36d566b749c1f1bca9fe082e77168434f4ae578c3b8f82e1d87fcced0.webp",
+   "hosted": true,
+   "sha256": "f5cd31d36d566b749c1f1bca9fe082e77168434f4ae578c3b8f82e1d87fcced0",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/XXVI_Brazilian_School_of_Probability_in_honor_of_Professor_Antonio_Galves-60.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Thaismay",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:XXVI_Brazilian_School_of_Probability_in_honor_of_Professor_Antonio_Galves-60.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

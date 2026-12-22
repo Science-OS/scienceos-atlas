@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30372",
+ "ids": {
+  "arxiv": "2612.30372"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/01/01508246b12650ac5df44ceaa6a9b45407cf471be8c795fa1d36b251d09355f7.jpg",
+   "hosted": true,
+   "sha256": "01508246b12650ac5df44ceaa6a9b45407cf471be8c795fa1d36b251d09355f7",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30372",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Alexander Fleming et al., arXiv:2612.30372",
+   "attributionUrl": "https://arxiv.org/abs/2612.30372",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

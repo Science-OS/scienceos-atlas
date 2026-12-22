@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30820",
+ "ids": {
+  "arxiv": "2612.30820"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f1/f1c4d1007116548f0162cf8d55b13d8d461a8a017176a921de46b36f80504bd8.jpg",
+   "hosted": true,
+   "sha256": "f1c4d1007116548f0162cf8d55b13d8d461a8a017176a921de46b36f80504bd8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30820",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Michal Olak et al., arXiv:2612.30820",
+   "attributionUrl": "https://arxiv.org/abs/2612.30820",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

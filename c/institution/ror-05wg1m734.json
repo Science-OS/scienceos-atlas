@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05wg1m734",
+ "ids": {
+  "wikidata": "Q2594321",
+  "ror": "05wg1m734"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d4/d43fcde82627ce6b4d1271ddb1454519e8baa54d0344ff479296dd8fc1b7148b.webp",
+   "hosted": true,
+   "sha256": "d43fcde82627ce6b4d1271ddb1454519e8baa54d0344ff479296dd8fc1b7148b",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 32,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_of_Radboudumc_%282021%29.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_Radboudumc_(2021).svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

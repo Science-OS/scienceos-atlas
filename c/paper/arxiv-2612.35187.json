@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.35187",
+ "ids": {
+  "arxiv": "2612.35187"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ba/ba38c3f9a17c913d7509659a48383df0831ebdc38183eb3505585b913b370678.jpg",
+   "hosted": true,
+   "sha256": "ba38c3f9a17c913d7509659a48383df0831ebdc38183eb3505585b913b370678",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.35187",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "John T. Halloran, arXiv:2612.35187",
+   "attributionUrl": "https://arxiv.org/abs/2612.35187",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30946",
+ "ids": {
+  "arxiv": "2612.30946"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9e/9e75ecd1550e378a2bea7b7321b0046af111e99ea09e6fd5b28cf09f18242104.jpg",
+   "hosted": true,
+   "sha256": "9e75ecd1550e378a2bea7b7321b0046af111e99ea09e6fd5b28cf09f18242104",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30946",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Danial Namazifard et al., arXiv:2612.30946",
+   "attributionUrl": "https://arxiv.org/abs/2612.30946",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

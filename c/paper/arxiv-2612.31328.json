@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.31328",
+ "ids": {
+  "arxiv": "2612.31328"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f2/f28b65d36b4fef0d2c04ac44b2822bf99e7743c1762b965e0b569807e1eaf477.jpg",
+   "hosted": true,
+   "sha256": "f28b65d36b4fef0d2c04ac44b2822bf99e7743c1762b965e0b569807e1eaf477",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.31328",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ethan Mendes et al., arXiv:2612.31328",
+   "attributionUrl": "https://arxiv.org/abs/2612.31328",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

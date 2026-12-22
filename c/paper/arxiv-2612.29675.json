@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29675",
+ "ids": {
+  "arxiv": "2612.29675"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f5/f56ac9817011fcc1f08f9e831ea0956df72bd507fec0ff24d9e28e2d279b6f89.jpg",
+   "hosted": true,
+   "sha256": "f56ac9817011fcc1f08f9e831ea0956df72bd507fec0ff24d9e28e2d279b6f89",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29675",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Riccardo Brumali et al., arXiv:2612.29675",
+   "attributionUrl": "https://arxiv.org/abs/2612.29675",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

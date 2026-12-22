@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34173",
+ "ids": {
+  "arxiv": "2612.34173"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/96/9681c5272436666f3b49f3edbf87996ca5d5c1893f73f1af32d6b9761e56d5d4.jpg",
+   "hosted": true,
+   "sha256": "9681c5272436666f3b49f3edbf87996ca5d5c1893f73f1af32d6b9761e56d5d4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34173",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Gert Aarts et al., arXiv:2612.34173",
+   "attributionUrl": "https://arxiv.org/abs/2612.34173",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

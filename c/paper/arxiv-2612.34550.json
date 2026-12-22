@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34550",
+ "ids": {
+  "arxiv": "2612.34550"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/82/82760172a57528dfa4e8298cdccdea7a1e611de5308fa9f1a6a20290714a41da.jpg",
+   "hosted": true,
+   "sha256": "82760172a57528dfa4e8298cdccdea7a1e611de5308fa9f1a6a20290714a41da",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34550",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "The Ichnia Project Team, arXiv:2612.34550",
+   "attributionUrl": "https://arxiv.org/abs/2612.34550",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.33995",
+ "ids": {
+  "arxiv": "2612.33995"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/08/08a61f1a63b118fb5a0d5e0f3b9addeac0fbadbd8c3bcf376a12da25ddbe22d0.jpg",
+   "hosted": true,
+   "sha256": "08a61f1a63b118fb5a0d5e0f3b9addeac0fbadbd8c3bcf376a12da25ddbe22d0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.33995",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Caleb DeLeeuw et al., arXiv:2612.33995",
+   "attributionUrl": "https://arxiv.org/abs/2612.33995",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

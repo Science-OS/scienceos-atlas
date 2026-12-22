@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29905",
+ "ids": {
+  "arxiv": "2612.29905"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9c/9ce145704fd26265de962891260083ac7346078b996cef9ac4da2ff6161f899b.jpg",
+   "hosted": true,
+   "sha256": "9ce145704fd26265de962891260083ac7346078b996cef9ac4da2ff6161f899b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29905",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yuchen Fang et al., arXiv:2612.29905",
+   "attributionUrl": "https://arxiv.org/abs/2612.29905",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

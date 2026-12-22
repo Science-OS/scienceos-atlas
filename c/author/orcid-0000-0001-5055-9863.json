@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-5055-9863",
+ "ids": {
+  "orcid": "0000-0001-5055-9863",
+  "wikidata": "Q125800112",
+  "openalex": "A5069682018",
+  "github": "arnauqb"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/arnauqb.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @arnauqb",
+   "attributionUrl": "https://github.com/arnauqb",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

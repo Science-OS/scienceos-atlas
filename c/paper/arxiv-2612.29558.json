@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29558",
+ "ids": {
+  "arxiv": "2612.29558"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/03/03fe0e8ead64103f94cf8ea5c84774a6ba7dcd9a29f2087e1179f19ca7febd29.jpg",
+   "hosted": true,
+   "sha256": "03fe0e8ead64103f94cf8ea5c84774a6ba7dcd9a29f2087e1179f19ca7febd29",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29558",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Remy Sabathier et al., arXiv:2612.29558",
+   "attributionUrl": "https://arxiv.org/abs/2612.29558",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

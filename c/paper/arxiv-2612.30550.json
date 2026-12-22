@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30550",
+ "ids": {
+  "arxiv": "2612.30550"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/23/23ef24f03aa9426e7b7a0096f2740eaee9dadac6a8d76c8e46c778eb9a9bc29b.jpg",
+   "hosted": true,
+   "sha256": "23ef24f03aa9426e7b7a0096f2740eaee9dadac6a8d76c8e46c778eb9a9bc29b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 889,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30550",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "A. González et al., arXiv:2612.30550",
+   "attributionUrl": "https://arxiv.org/abs/2612.30550",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

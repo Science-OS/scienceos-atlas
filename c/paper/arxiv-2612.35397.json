@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.35397",
+ "ids": {
+  "arxiv": "2612.35397"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a7/a746af2b865fff8315cd4a676d48a6064701b67d10ea7c164dd6a84918569c93.jpg",
+   "hosted": true,
+   "sha256": "a746af2b865fff8315cd4a676d48a6064701b67d10ea7c164dd6a84918569c93",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.35397",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ixandra Achitouv et al., arXiv:2612.35397",
+   "attributionUrl": "https://arxiv.org/abs/2612.35397",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

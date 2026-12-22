@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.32063",
+ "ids": {
+  "arxiv": "2612.32063"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/01/016a7122022b39bd33a573216ec3f1380665d8e1a25a067d0e439605dc87c1d0.jpg",
+   "hosted": true,
+   "sha256": "016a7122022b39bd33a573216ec3f1380665d8e1a25a067d0e439605dc87c1d0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.32063",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Sunqi Fan et al., arXiv:2612.32063",
+   "attributionUrl": "https://arxiv.org/abs/2612.32063",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

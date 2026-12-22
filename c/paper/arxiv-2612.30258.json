@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30258",
+ "ids": {
+  "arxiv": "2612.30258"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/70/7058f318095b08822db526188cd27e236ebb89142bef0e5adf115d142d6b5cf8.jpg",
+   "hosted": true,
+   "sha256": "7058f318095b08822db526188cd27e236ebb89142bef0e5adf115d142d6b5cf8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30258",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yuanlin Duan et al., arXiv:2612.30258",
+   "attributionUrl": "https://arxiv.org/abs/2612.30258",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

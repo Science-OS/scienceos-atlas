@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.35488",
+ "ids": {
+  "arxiv": "2612.35488"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e7/e72fd75b36884dffe5b5a364b0c3a1cffc0cccf9fbf04ebc1a4274b84637df7a.jpg",
+   "hosted": true,
+   "sha256": "e72fd75b36884dffe5b5a364b0c3a1cffc0cccf9fbf04ebc1a4274b84637df7a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.35488",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+   "attribution": "Ming Chen et al., arXiv:2612.35488",
+   "attributionUrl": "https://arxiv.org/abs/2612.35488",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

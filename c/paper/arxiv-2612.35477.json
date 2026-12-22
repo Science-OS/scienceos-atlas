@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.35477",
+ "ids": {
+  "arxiv": "2612.35477"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/68/689d8bc8e2a06cd66f018e467414b74e095f9d4de3db2ce4f253a462b053eb38.jpg",
+   "hosted": true,
+   "sha256": "689d8bc8e2a06cd66f018e467414b74e095f9d4de3db2ce4f253a462b053eb38",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.35477",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Edward Bartrum et al., arXiv:2612.35477",
+   "attributionUrl": "https://arxiv.org/abs/2612.35477",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.31206",
+ "ids": {
+  "arxiv": "2612.31206"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/29/29a060580ca7b44e8c0e6e54c77b6ca37cf4fd7712e3185a545c372ee63686b5.jpg",
+   "hosted": true,
+   "sha256": "29a060580ca7b44e8c0e6e54c77b6ca37cf4fd7712e3185a545c372ee63686b5",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.31206",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wesley H. Kwan et al., arXiv:2612.31206",
+   "attributionUrl": "https://arxiv.org/abs/2612.31206",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

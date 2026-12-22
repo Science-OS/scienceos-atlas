@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01je3h843",
+ "ids": {
+  "wikidata": "Q1665142",
+  "ror": "01je3h843"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/15/151bf103d6c84c12b54bc83b08f3af206d6529a5aea3987400305c7977dcc08a.webp",
+   "hosted": true,
+   "sha256": "151bf103d6c84c12b54bc83b08f3af206d6529a5aea3987400305c7977dcc08a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 47,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Institute_for_New_Economic_Thinking_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Institute_for_New_Economic_Thinking_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

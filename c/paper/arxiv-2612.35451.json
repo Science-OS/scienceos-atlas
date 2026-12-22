@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.35451",
+ "ids": {
+  "arxiv": "2612.35451"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/82/82c572705a4435e9f7662f90bd69f1a67e698d9b953fd64fdefc468149a0f9ee.jpg",
+   "hosted": true,
+   "sha256": "82c572705a4435e9f7662f90bd69f1a67e698d9b953fd64fdefc468149a0f9ee",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.35451",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Eric Qu et al., arXiv:2612.35451",
+   "attributionUrl": "https://arxiv.org/abs/2612.35451",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34882",
+ "ids": {
+  "arxiv": "2612.34882"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7f/7ff7b1e749a0d33a6382d7607fa7d57f341f52ef330e284f275877e60e12c15a.jpg",
+   "hosted": true,
+   "sha256": "7ff7b1e749a0d33a6382d7607fa7d57f341f52ef330e284f275877e60e12c15a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34882",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Cheng Peng et al., arXiv:2612.34882",
+   "attributionUrl": "https://arxiv.org/abs/2612.34882",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

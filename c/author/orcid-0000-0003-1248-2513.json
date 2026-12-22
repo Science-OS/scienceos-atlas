@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0003-1248-2513",
+ "ids": {
+  "orcid": "0000-0003-1248-2513",
+  "wikidata": "Q102303463",
+  "openalex": "A5027830035"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3d/3d3d25b1b99866401b73fa55a45d0896940d420fd9f3309b71c216bd549f2fe1.webp",
+   "hosted": true,
+   "sha256": "3d3d25b1b99866401b73fa55a45d0896940d420fd9f3309b71c216bd549f2fe1",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 176,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Unser_EPFL.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "EPFL-MEDIACOM",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Michael_Unser_EPFL.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

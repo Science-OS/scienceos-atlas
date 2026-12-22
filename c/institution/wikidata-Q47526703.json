@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q47526703",
+ "ids": {
+  "wikidata": "Q47526703",
+  "ror": "04vptn707"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.sqi.com.cn%2FSQI_Web%2FEnglish%2Fdefault.aspx&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.sqi.com.cn/SQI_Web/English/default.aspx",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

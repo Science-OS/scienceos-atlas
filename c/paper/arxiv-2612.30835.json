@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30835",
+ "ids": {
+  "arxiv": "2612.30835"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/80/808700fa842cc854fb36c05ce6b4b292774d508e1512e291349eb687f72f07a1.jpg",
+   "hosted": true,
+   "sha256": "808700fa842cc854fb36c05ce6b4b292774d508e1512e291349eb687f72f07a1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30835",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Eduardo Calvo et al., arXiv:2612.30835",
+   "attributionUrl": "https://arxiv.org/abs/2612.30835",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

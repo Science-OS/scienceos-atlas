@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-036b2ww28",
+ "ids": {
+  "wikidata": "Q958650",
+  "ror": "036b2ww28"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/06/0620afb2ac6702c219d34bbf98b29d779c404df648e84939eedb8d909e3861c5.webp",
+   "hosted": true,
+   "sha256": "0620afb2ac6702c219d34bbf98b29d779c404df648e84939eedb8d909e3861c5",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universidad_de_M%C3%A1laga.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Universidad de Málaga",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universidad_de_M%C3%A1laga.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30728",
+ "ids": {
+  "arxiv": "2612.30728"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5b/5b26ceea4a86420782fb04836f91f191a3b9a4942ee0f02604f504326e6dc5ea.jpg",
+   "hosted": true,
+   "sha256": "5b26ceea4a86420782fb04836f91f191a3b9a4942ee0f02604f504326e6dc5ea",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30728",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Irene Aldridge, arXiv:2612.30728",
+   "attributionUrl": "https://arxiv.org/abs/2612.30728",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

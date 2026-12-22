@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.31168",
+ "ids": {
+  "arxiv": "2612.31168"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0a/0af3a1d52775589a574454557acd63bd4d02feb73b9486c0e25ddb1f6e80d56b.jpg",
+   "hosted": true,
+   "sha256": "0af3a1d52775589a574454557acd63bd4d02feb73b9486c0e25ddb1f6e80d56b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.31168",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Matt Backus et al., arXiv:2612.31168",
+   "attributionUrl": "https://arxiv.org/abs/2612.31168",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

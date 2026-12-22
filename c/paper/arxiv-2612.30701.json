@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30701",
+ "ids": {
+  "arxiv": "2612.30701"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a7/a7a6bb400b102ca1da171fd39fdd2bf78e2c61549e72a24953d69990b432e301.jpg",
+   "hosted": true,
+   "sha256": "a7a6bb400b102ca1da171fd39fdd2bf78e2c61549e72a24953d69990b432e301",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30701",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Riya Danait et al., arXiv:2612.30701",
+   "attributionUrl": "https://arxiv.org/abs/2612.30701",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

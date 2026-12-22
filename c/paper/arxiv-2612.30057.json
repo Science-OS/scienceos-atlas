@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30057",
+ "ids": {
+  "arxiv": "2612.30057"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/32/32e4229b8b8f73053d3df7016a0db2286864b567a5dc999c07684af20ee04ba3.jpg",
+   "hosted": true,
+   "sha256": "32e4229b8b8f73053d3df7016a0db2286864b567a5dc999c07684af20ee04ba3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30057",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tomonori Kouya, arXiv:2612.30057",
+   "attributionUrl": "https://arxiv.org/abs/2612.30057",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

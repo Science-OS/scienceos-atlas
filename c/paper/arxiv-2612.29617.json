@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29617",
+ "ids": {
+  "arxiv": "2612.29617"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ec/ec5e28203a3c7b4955e604938bf7af03f0abf566cf1645c4d9e8e073e5c0ead0.jpg",
+   "hosted": true,
+   "sha256": "ec5e28203a3c7b4955e604938bf7af03f0abf566cf1645c4d9e8e073e5c0ead0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29617",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yvonne Peters et al., arXiv:2612.29617",
+   "attributionUrl": "https://arxiv.org/abs/2612.29617",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

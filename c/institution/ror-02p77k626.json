@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02p77k626",
+ "ids": {
+  "wikidata": "Q1031803",
+  "ror": "02p77k626"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3b/3b6e2b2830b5b9bc7711a0729fcfa680618994c2e2fc0709be41dd85be1995fe.webp",
+   "hosted": true,
+   "sha256": "3b6e2b2830b5b9bc7711a0729fcfa680618994c2e2fc0709be41dd85be1995fe",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 61,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tor_Vergata_University_logo.svg",
+   "license": "Public domain",
+   "attribution": "Original: University of Rome Tor Vergata Vector: Pantarch",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Tor_Vergata_University_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

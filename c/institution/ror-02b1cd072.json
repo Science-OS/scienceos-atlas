@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02b1cd072",
+ "ids": {
+  "ror": "02b1cd072"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://jina.ai/icons/apple-icon-180x180.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://jina.ai",
+   "attributionUrl": "https://jina.ai",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

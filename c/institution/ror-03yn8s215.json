@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03yn8s215",
+ "ids": {
+  "wikidata": "Q278044",
+  "ror": "03yn8s215"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d8/d84fdcb3978d5b7d5728c2cb6bf0dc40b9cdcff69f2c172e15711a4cd54e9a3c.webp",
+   "hosted": true,
+   "sha256": "d84fdcb3978d5b7d5728c2cb6bf0dc40b9cdcff69f2c172e15711a4cd54e9a3c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 133,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Wirtschaftsuniversit%C3%A4t_Wien.svg",
+   "license": "Public domain",
+   "attribution": "Wirtschaftsuniversität Wien",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Wirtschaftsuniversit%C3%A4t_Wien.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

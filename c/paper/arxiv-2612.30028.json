@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30028",
+ "ids": {
+  "arxiv": "2612.30028"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c5/c5398f3fb7bf560c08dad4013f60aabd2e4a7d07f908d613b4cd743bb8f155da.jpg",
+   "hosted": true,
+   "sha256": "c5398f3fb7bf560c08dad4013f60aabd2e4a7d07f908d613b4cd743bb8f155da",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 889,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30028",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Daniel M. Muepu et al., arXiv:2612.30028",
+   "attributionUrl": "https://arxiv.org/abs/2612.30028",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

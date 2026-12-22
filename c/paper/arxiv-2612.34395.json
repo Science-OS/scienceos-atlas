@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34395",
+ "ids": {
+  "arxiv": "2612.34395"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/01/01478669b72ffd0aa3f21e8b8c1045e58bc0136342ecc3aa1778b1b9d61bb4a1.jpg",
+   "hosted": true,
+   "sha256": "01478669b72ffd0aa3f21e8b8c1045e58bc0136342ecc3aa1778b1b9d61bb4a1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34395",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wojciech Misiak et al., arXiv:2612.34395",
+   "attributionUrl": "https://arxiv.org/abs/2612.34395",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

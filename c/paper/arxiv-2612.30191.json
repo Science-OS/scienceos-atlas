@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30191",
+ "ids": {
+  "arxiv": "2612.30191"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8f/8f0d2f783256e1caaf45661f6e84e5cbe761b2a53adc3d56dab871d5bc8e0e44.jpg",
+   "hosted": true,
+   "sha256": "8f0d2f783256e1caaf45661f6e84e5cbe761b2a53adc3d56dab871d5bc8e0e44",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30191",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Martin Ciesielski-Listwan et al., arXiv:2612.30191",
+   "attributionUrl": "https://arxiv.org/abs/2612.30191",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

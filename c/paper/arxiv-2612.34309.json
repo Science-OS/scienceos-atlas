@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34309",
+ "ids": {
+  "arxiv": "2612.34309"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e4/e4df421b857a8016f8cf68216338a008b1bfc7eb771abe223f6d6121b4b771fe.jpg",
+   "hosted": true,
+   "sha256": "e4df421b857a8016f8cf68216338a008b1bfc7eb771abe223f6d6121b4b771fe",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34309",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Waris Gill et al., arXiv:2612.34309",
+   "attributionUrl": "https://arxiv.org/abs/2612.34309",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}

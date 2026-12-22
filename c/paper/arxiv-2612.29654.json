@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29654",
+ "ids": {
+  "arxiv": "2612.29654"
+ },
+ "updatedAt": "2026-12-22T12:52:40Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/10/10e35b27929fd4cc8f722ccde8764645979de3413e0cbe05284f5e0ee363cef1.jpg",
+   "hosted": true,
+   "sha256": "10e35b27929fd4cc8f722ccde8764645979de3413e0cbe05284f5e0ee363cef1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29654",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "T. J. Barton, arXiv:2612.29654",
+   "attributionUrl": "https://arxiv.org/abs/2612.29654",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-22T12:52:40Z"
+  }
+ ]
+}
