@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.36750",
+ "ids": {
+  "arxiv": "2612.36750"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ef/efdd9d42c5788abb6e98ea41b32f0d83b1c5fbab0d3324d02b4a29c07ec26ec2.jpg",
+   "hosted": true,
+   "sha256": "efdd9d42c5788abb6e98ea41b32f0d83b1c5fbab0d3324d02b4a29c07ec26ec2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.36750",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Masaaki Harada, arXiv:2612.36750",
+   "attributionUrl": "https://arxiv.org/abs/2612.36750",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

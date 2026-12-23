@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.36984",
+ "ids": {
+  "arxiv": "2612.36984"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e4/e4af7c9c4b78efcd3905a1004387be04f411aac56f6aaf224ed17113a76ae366.jpg",
+   "hosted": true,
+   "sha256": "e4af7c9c4b78efcd3905a1004387be04f411aac56f6aaf224ed17113a76ae366",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.36984",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Peter Fulle, arXiv:2612.36984",
+   "attributionUrl": "https://arxiv.org/abs/2612.36984",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

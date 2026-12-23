@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04t730v47",
+ "ids": {
+  "wikidata": "Q3232206",
+  "ror": "04t730v47"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e7/e7eb04e850d831f447fc26dd8b582ee24ab164d5c2806b7f8ccca48bdd518767.webp",
+   "hosted": true,
+   "sha256": "e7eb04e850d831f447fc26dd8b582ee24ab164d5c2806b7f8ccca48bdd518767",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 66,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Utn_argentina_logo.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Utn_argentina_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

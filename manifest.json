@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T12:52:40Z",
+ "generatedAt": "2026-12-23T12:33:00Z",
  "counts": {
-  "author": 136,
-  "institution": 1815,
-  "paper": 1632,
-  "hostedFiles": 2619,
-  "linkOnly": 967
+  "author": 137,
+  "institution": 1822,
+  "paper": 1666,
+  "hostedFiles": 2656,
+  "linkOnly": 972
  },
- "hostedBytes": 134643346
+ "hostedBytes": 137293884
 }

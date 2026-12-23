@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.36087",
+ "ids": {
+  "arxiv": "2612.36087"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/24/240ac670c33ce535d6d04c56afbb9e347138f980f290ea5d850e5d1e415edc5d.jpg",
+   "hosted": true,
+   "sha256": "240ac670c33ce535d6d04c56afbb9e347138f980f290ea5d850e5d1e415edc5d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.36087",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Weiwei Xie et al., arXiv:2612.36087",
+   "attributionUrl": "https://arxiv.org/abs/2612.36087",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

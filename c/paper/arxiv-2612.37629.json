@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37629",
+ "ids": {
+  "arxiv": "2612.37629"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d2/d2857f8ef92d72e25ad4bff345eb73f2301a82da280c03eed484a36188ea6484.jpg",
+   "hosted": true,
+   "sha256": "d2857f8ef92d72e25ad4bff345eb73f2301a82da280c03eed484a36188ea6484",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37629",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Türkü Özlüm Çelik, arXiv:2612.37629",
+   "attributionUrl": "https://arxiv.org/abs/2612.37629",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

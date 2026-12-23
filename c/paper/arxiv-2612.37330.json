@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37330",
+ "ids": {
+  "arxiv": "2612.37330"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fd/fd0965787816a643793264a0bd2131751b505ba0ad5c4498e438f4b6069f2640.jpg",
+   "hosted": true,
+   "sha256": "fd0965787816a643793264a0bd2131751b505ba0ad5c4498e438f4b6069f2640",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37330",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Andrew Lesniewski, arXiv:2612.37330",
+   "attributionUrl": "https://arxiv.org/abs/2612.37330",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

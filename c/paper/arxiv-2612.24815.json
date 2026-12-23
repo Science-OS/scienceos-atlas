@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.24815",
+ "ids": {
+  "arxiv": "2612.24815"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/18/183cc1811a42c72d638793b0e3054d392aa75b5e9fa10d5c8c52c5c669d10c9c.jpg",
+   "hosted": true,
+   "sha256": "183cc1811a42c72d638793b0e3054d392aa75b5e9fa10d5c8c52c5c669d10c9c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.24815",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Emmanouil Angelis et al., arXiv:2612.24815",
+   "attributionUrl": "https://arxiv.org/abs/2612.24815",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q334204",
+ "ids": {
+  "wikidata": "Q334204",
+  "ror": "00aphdz18"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d7/d7bab54a29031949413dc134a0f240d4705bb8aadc7e057fc8d609e17f0f4fd4.webp",
+   "hosted": true,
+   "sha256": "d7bab54a29031949413dc134a0f240d4705bb8aadc7e057fc8d609e17f0f4fd4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 37,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Morgan_Stanley_Logo_2024.png",
+   "license": "Public domain",
+   "attribution": "Morgan Stanley",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Logo_2024.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

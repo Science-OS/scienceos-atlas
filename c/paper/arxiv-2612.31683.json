@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.31683",
+ "ids": {
+  "arxiv": "2612.31683"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/17/178351d0cd95146e8384f628a843370048a4a39a0702a87ab05d78d6e77a6c51.jpg",
+   "hosted": true,
+   "sha256": "178351d0cd95146e8384f628a843370048a4a39a0702a87ab05d78d6e77a6c51",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.31683",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Fatih Kutlu, arXiv:2612.31683",
+   "attributionUrl": "https://arxiv.org/abs/2612.31683",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

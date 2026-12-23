@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.22925",
+ "ids": {
+  "arxiv": "2612.22925"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4e/4e8b8528da49bbc87d2a4d4c27807c4f88adff71acd71a3287adeb8afe4f24f1.jpg",
+   "hosted": true,
+   "sha256": "4e8b8528da49bbc87d2a4d4c27807c4f88adff71acd71a3287adeb8afe4f24f1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.22925",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Qi Wu et al., arXiv:2612.22925",
+   "attributionUrl": "https://arxiv.org/abs/2612.22925",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

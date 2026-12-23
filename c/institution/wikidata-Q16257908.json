@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q16257908",
+ "ids": {
+  "wikidata": "Q16257908",
+  "ror": "00pcrz470"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.cdutcm.edu.cn%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.cdutcm.edu.cn/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

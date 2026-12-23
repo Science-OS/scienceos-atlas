@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29448",
+ "ids": {
+  "arxiv": "2612.29448"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1c/1c3ea686d038d756506cf8b61d0bd24f462ca1bc1f940c4fed45c1a5d9e1297f.jpg",
+   "hosted": true,
+   "sha256": "1c3ea686d038d756506cf8b61d0bd24f462ca1bc1f940c4fed45c1a5d9e1297f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29448",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Connor Dunlop et al., arXiv:2612.29448",
+   "attributionUrl": "https://arxiv.org/abs/2612.29448",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

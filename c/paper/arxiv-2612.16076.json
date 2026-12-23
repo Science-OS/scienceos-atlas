@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.16076",
+ "ids": {
+  "arxiv": "2612.16076"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c436c7762f10f750529aba676805219025d7b9db11859b700919bc9e845080c0.jpg",
+   "hosted": true,
+   "sha256": "c436c7762f10f750529aba676805219025d7b9db11859b700919bc9e845080c0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.16076",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yeyao Tao et al., arXiv:2612.16076",
+   "attributionUrl": "https://arxiv.org/abs/2612.16076",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

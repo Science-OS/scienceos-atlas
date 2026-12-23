@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37711",
+ "ids": {
+  "arxiv": "2612.37711"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3a/3a882d66676def8f930a28454dad0d210ea9923607a41fd070e6b4e1071a047e.jpg",
+   "hosted": true,
+   "sha256": "3a882d66676def8f930a28454dad0d210ea9923607a41fd070e6b4e1071a047e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37711",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Radu Curticapean et al., arXiv:2612.37711",
+   "attributionUrl": "https://arxiv.org/abs/2612.37711",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

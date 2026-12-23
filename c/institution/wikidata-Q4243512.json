@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q4243512",
+ "ids": {
+  "wikidata": "Q4243512",
+  "ror": "04wa91k02"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ksma.ru/wp-content/themes/ksma/assets/icons/favicon/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.ksma.ru/",
+   "attributionUrl": "https://www.ksma.ru/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5058684689",
+ "ids": {
+  "orcid": "0000-0002-5166-0717",
+  "wikidata": "Q29566734",
+  "openalex": "A5058684689"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/26/26c429760c55d9dd1c6ecd5afe6ef8c3f39ed62ba9400cd0e062e08be78a5d1a.webp",
+   "hosted": true,
+   "sha256": "26c429760c55d9dd1c6ecd5afe6ef8c3f39ed62ba9400cd0e062e08be78a5d1a",
+   "mime": "image/webp",
+   "width": 171,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mason_A._Porter_at_LAcon_V_%28Worldcon_2026%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Rosiestep",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Mason_A._Porter_at_LAcon_V_(Worldcon_2026).jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

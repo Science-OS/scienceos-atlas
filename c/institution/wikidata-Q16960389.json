@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q16960389",
+ "ids": {
+  "wikidata": "Q16960389",
+  "ror": "038dhnb42"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://lero.ie/wp-content/uploads/2025/10/cropped-favicon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://lero.ie",
+   "attributionUrl": "https://lero.ie",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

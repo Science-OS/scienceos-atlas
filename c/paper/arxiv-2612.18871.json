@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.18871",
+ "ids": {
+  "arxiv": "2612.18871"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8b/8b39c39517471097d6b7dd1062badb21f556661fbb4a1bc569d6843a940d39b3.jpg",
+   "hosted": true,
+   "sha256": "8b39c39517471097d6b7dd1062badb21f556661fbb4a1bc569d6843a940d39b3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.18871",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Steven Dashevsky et al., arXiv:2612.18871",
+   "attributionUrl": "https://arxiv.org/abs/2612.18871",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

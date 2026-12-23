@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37602",
+ "ids": {
+  "arxiv": "2612.37602"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6b/6b71da452a8bec937f4acd4cf44c209c5890a91ff30443fe6fe7007d3b0d5d3d.jpg",
+   "hosted": true,
+   "sha256": "6b71da452a8bec937f4acd4cf44c209c5890a91ff30443fe6fe7007d3b0d5d3d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37602",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wangyu Feng et al., arXiv:2612.37602",
+   "attributionUrl": "https://arxiv.org/abs/2612.37602",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

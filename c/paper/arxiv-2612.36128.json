@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.36128",
+ "ids": {
+  "arxiv": "2612.36128"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/53/53816817b413c660bb8acb3053d447851f82f6c9a54a1ea9a27dc91cbcfc321c.jpg",
+   "hosted": true,
+   "sha256": "53816817b413c660bb8acb3053d447851f82f6c9a54a1ea9a27dc91cbcfc321c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.36128",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Raaghav Raaj et al., arXiv:2612.36128",
+   "attributionUrl": "https://arxiv.org/abs/2612.36128",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.29217",
+ "ids": {
+  "arxiv": "2612.29217"
+ },
+ "updatedAt": "2026-12-23T12:33:00Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/42/420ec71a1e9ee942e7fd5b962c69ede544dbed5cce86f4855e46d1e6b0383245.jpg",
+   "hosted": true,
+   "sha256": "420ec71a1e9ee942e7fd5b962c69ede544dbed5cce86f4855e46d1e6b0383245",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.29217",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mostafa Miandari Hossein et al., arXiv:2612.29217",
+   "attributionUrl": "https://arxiv.org/abs/2612.29217",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-23T12:33:00Z"
+  }
+ ]
+}
