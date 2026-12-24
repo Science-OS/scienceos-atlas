@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.38124",
+ "ids": {
+  "arxiv": "2612.38124"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1a/1a7a537b655eaa83bae4b61994bd6fd7fadcbe49173d1a0e53ba8663ec871106.jpg",
+   "hosted": true,
+   "sha256": "1a7a537b655eaa83bae4b61994bd6fd7fadcbe49173d1a0e53ba8663ec871106",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.38124",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Indu Kant Deo et al., arXiv:2612.38124",
+   "attributionUrl": "https://arxiv.org/abs/2612.38124",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

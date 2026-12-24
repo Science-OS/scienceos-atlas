@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39707",
+ "ids": {
+  "arxiv": "2612.39707"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/83/83f746b0a00c858616d563275dac103a63e224d13c40d2f2ef1e63a24e8d037f.jpg",
+   "hosted": true,
+   "sha256": "83f746b0a00c858616d563275dac103a63e224d13c40d2f2ef1e63a24e8d037f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39707",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Muhammad Fazlur Rahman et al., arXiv:2612.39707",
+   "attributionUrl": "https://arxiv.org/abs/2612.39707",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

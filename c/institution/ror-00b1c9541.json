@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00b1c9541",
+ "ids": {
+  "wikidata": "Q690912",
+  "ror": "00b1c9541"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4c/4c59641623ba4909343dbcaf247776c1a257673cd90d18942d76efe28f135998.webp",
+   "hosted": true,
+   "sha256": "4c59641623ba4909343dbcaf247776c1a257673cd90d18942d76efe28f135998",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uni_Hohenheim-Logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Uni_Hohenheim-Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

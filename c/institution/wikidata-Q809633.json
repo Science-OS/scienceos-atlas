@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q809633",
+ "ids": {
+  "wikidata": "Q809633",
+  "ror": "023qavy03"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/53/53a133cce71392cb1d3956ebdd144c9ffd82326c8a67320d9996c284e68b13f0.webp",
+   "hosted": true,
+   "sha256": "53a133cce71392cb1d3956ebdd144c9ffd82326c8a67320d9996c284e68b13f0",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 128,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baruch_College_stacked.svg",
+   "license": "Public domain",
+   "attribution": "Baruch College",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Baruch_College_stacked.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

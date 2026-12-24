@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-013a0r905",
+ "ids": {
+  "wikidata": "Q28961320",
+  "ror": "013a0r905"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.royce.ac.uk/wp-content/uploads/2025/05/royce-favicon-300x300.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.royce.ac.uk/",
+   "attributionUrl": "https://www.royce.ac.uk/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

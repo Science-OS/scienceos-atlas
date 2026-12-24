@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.36801",
+ "ids": {
+  "arxiv": "2612.36801"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cf/cfc15f321863f2ffd413d8a453b569992b1010b99dd3b4eee07256be8d320efd.jpg",
+   "hosted": true,
+   "sha256": "cfc15f321863f2ffd413d8a453b569992b1010b99dd3b4eee07256be8d320efd",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.36801",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Francesca Stefano et al., arXiv:2612.36801",
+   "attributionUrl": "https://arxiv.org/abs/2612.36801",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

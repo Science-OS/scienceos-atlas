@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39386",
+ "ids": {
+  "arxiv": "2612.39386"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a2/a2503bede305ebee03047bf5d5b071e3f7383a265fa4d4b10201eab3e7ea2f1d.jpg",
+   "hosted": true,
+   "sha256": "a2503bede305ebee03047bf5d5b071e3f7383a265fa4d4b10201eab3e7ea2f1d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39386",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Christopher Sven Olsson et al., arXiv:2612.39386",
+   "attributionUrl": "https://arxiv.org/abs/2612.39386",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

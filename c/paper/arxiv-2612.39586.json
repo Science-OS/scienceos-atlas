@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39586",
+ "ids": {
+  "arxiv": "2612.39586"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/25/2531c5a50fbc5218f47651cd63c5c43e4a5ca38a778bdc92ed4b4322606e8da5.jpg",
+   "hosted": true,
+   "sha256": "2531c5a50fbc5218f47651cd63c5c43e4a5ca38a778bdc92ed4b4322606e8da5",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39586",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Amit Kumar Singh Yadav et al., arXiv:2612.39586",
+   "attributionUrl": "https://arxiv.org/abs/2612.39586",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

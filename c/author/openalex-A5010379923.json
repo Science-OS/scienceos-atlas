@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5010379923",
+ "ids": {
+  "orcid": "0000-0002-7823-3862",
+  "wikidata": "Q8005525",
+  "openalex": "A5010379923"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/35/352ffbf443624b8a1ed513aa8792dd12052ef62b8fb7972ed5b8ac9f3e01d3be.webp",
+   "hosted": true,
+   "sha256": "352ffbf443624b8a1ed513aa8792dd12052ef62b8fb7972ed5b8ac9f3e01d3be",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 202,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/File-WilliamBialekByPamDavis.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Anatheron",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:File-WilliamBialekByPamDavis.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

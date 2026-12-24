@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.32044",
+ "ids": {
+  "arxiv": "2612.32044"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7f/7f0f479c80213c75eeebb30a3a972a783be38991fad0968d27cc4551ebd94d41.jpg",
+   "hosted": true,
+   "sha256": "7f0f479c80213c75eeebb30a3a972a783be38991fad0968d27cc4551ebd94d41",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.32044",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chengxiang Huang et al., arXiv:2612.32044",
+   "attributionUrl": "https://arxiv.org/abs/2612.32044",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

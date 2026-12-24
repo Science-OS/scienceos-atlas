@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.30987",
+ "ids": {
+  "arxiv": "2612.30987"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/52/5217f8e28c7471111013fa7f76f774e8a61e3ff41f059f8645fa562025759f12.jpg",
+   "hosted": true,
+   "sha256": "5217f8e28c7471111013fa7f76f774e8a61e3ff41f059f8645fa562025759f12",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.30987",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mengqi He et al., arXiv:2612.30987",
+   "attributionUrl": "https://arxiv.org/abs/2612.30987",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

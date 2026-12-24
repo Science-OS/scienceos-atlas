@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39658",
+ "ids": {
+  "arxiv": "2612.39658"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ac/acb34f580bb0761dde3c3c63753707985182b936fd2a5e118c53528d965ee6ef.jpg",
+   "hosted": true,
+   "sha256": "acb34f580bb0761dde3c3c63753707985182b936fd2a5e118c53528d965ee6ef",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39658",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Sanjeev Manivannan et al., arXiv:2612.39658",
+   "attributionUrl": "https://arxiv.org/abs/2612.39658",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

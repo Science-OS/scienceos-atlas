@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q124882",
+ "ids": {
+  "wikidata": "Q124882",
+  "ror": "02309jg23"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a5/a5d4936c6bf526423538beb4c80f1a3b9da15f1135c34373bb4cf213936ae92e.webp",
+   "hosted": true,
+   "sha256": "a5d4936c6bf526423538beb4c80f1a3b9da15f1135c34373bb4cf213936ae92e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 28,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_IT_University_of_Copenhagen.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Martin Nedergaard Møller",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_IT_University_of_Copenhagen.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

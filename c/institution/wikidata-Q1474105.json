@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1474105",
+ "ids": {
+  "wikidata": "Q1474105",
+  "ror": "0446vnd56"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/09/0903f5915384e6e2cb06b4cd6987bd26cdef65a1ff0072686f1797bd9c899a8a.webp",
+   "hosted": true,
+   "sha256": "0903f5915384e6e2cb06b4cd6987bd26cdef65a1ff0072686f1797bd9c899a8a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 94,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WKU_wordmark_logo.svg",
+   "license": "Public domain",
+   "attribution": "Western Kentucky University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:WKU_wordmark_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.38154",
+ "ids": {
+  "arxiv": "2612.38154"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7c/7cf9216db2e3941425d3be15fc99c240e7df97a0dbfb4168d24d167cd2dc248a.jpg",
+   "hosted": true,
+   "sha256": "7cf9216db2e3941425d3be15fc99c240e7df97a0dbfb4168d24d167cd2dc248a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.38154",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Sitan Chen et al., arXiv:2612.38154",
+   "attributionUrl": "https://arxiv.org/abs/2612.38154",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.38366",
+ "ids": {
+  "arxiv": "2612.38366"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/46/46bccafbb8d3cd7b96a7b8906a077c5f2cf292fd6669d5b213ee297ae8c6a80e.jpg",
+   "hosted": true,
+   "sha256": "46bccafbb8d3cd7b96a7b8906a077c5f2cf292fd6669d5b213ee297ae8c6a80e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.38366",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Raja Sunkara et al., arXiv:2612.38366",
+   "attributionUrl": "https://arxiv.org/abs/2612.38366",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q875138",
+ "ids": {
+  "wikidata": "Q875138",
+  "ror": "01xzwj424"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/90/909a728cf89075ed95613d37020ebdb56c25a11d78092f1797429edcd7ba1526.webp",
+   "hosted": true,
+   "sha256": "909a728cf89075ed95613d37020ebdb56c25a11d78092f1797429edcd7ba1526",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 142,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HTW_Berlin_logo.svg",
+   "license": "Public domain",
+   "attribution": "http://www.htw-berlin.de/",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:HTW_Berlin_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

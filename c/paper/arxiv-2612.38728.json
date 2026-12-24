@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.38728",
+ "ids": {
+  "arxiv": "2612.38728"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/96/96f6193bdc71c7489c15a4f006fc1c7a1f1678243ea521306630696a60ee2b18.jpg",
+   "hosted": true,
+   "sha256": "96f6193bdc71c7489c15a4f006fc1c7a1f1678243ea521306630696a60ee2b18",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.38728",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Konstantinos Chatzilygeroudis, arXiv:2612.38728",
+   "attributionUrl": "https://arxiv.org/abs/2612.38728",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0003-3129-0154",
+ "ids": {
+  "orcid": "0000-0003-3129-0154",
+  "wikidata": "Q58345737",
+  "openalex": "A5055178158",
+  "github": "tianjialiu"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/tianjialiu.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @tianjialiu",
+   "attributionUrl": "https://github.com/tianjialiu",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

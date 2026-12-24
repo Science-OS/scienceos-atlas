@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39532",
+ "ids": {
+  "arxiv": "2612.39532"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/21/216cb795cd41887f878b8211f2357f9ab2ab89f2f97153503104b657cb0f9a24.jpg",
+   "hosted": true,
+   "sha256": "216cb795cd41887f878b8211f2357f9ab2ab89f2f97153503104b657cb0f9a24",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39532",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zhidan Li et al., arXiv:2612.39532",
+   "attributionUrl": "https://arxiv.org/abs/2612.39532",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

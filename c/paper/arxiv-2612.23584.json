@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.23584",
+ "ids": {
+  "arxiv": "2612.23584"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2e/2e4f4f4b1559a0a78e9821d92fa80469e7b804114324281e9deee2aa7df2cb79.jpg",
+   "hosted": true,
+   "sha256": "2e4f4f4b1559a0a78e9821d92fa80469e7b804114324281e9deee2aa7df2cb79",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.23584",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Brandon Hsu, arXiv:2612.23584",
+   "attributionUrl": "https://arxiv.org/abs/2612.23584",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

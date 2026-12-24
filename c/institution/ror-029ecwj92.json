@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-029ecwj92",
+ "ids": {
+  "wikidata": "Q1063665",
+  "ror": "029ecwj92"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8c/8c14bb3cc21828f90d811726caf733b5ce134af6ff1a41184a0c705f6a23469a.webp",
+   "hosted": true,
+   "sha256": "8c14bb3cc21828f90d811726caf733b5ce134af6ff1a41184a0c705f6a23469a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_-_Vysok%C3%A1_%C5%A1kola_ekonomick%C3%A1_v_Praze_%28V%C5%A0E%29.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vysoka skola ekonomicka v praze",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_-_Vysok%C3%A1_%C5%A1kola_ekonomick%C3%A1_v_Praze_(V%C5%A0E).png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

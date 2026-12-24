@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.38652",
+ "ids": {
+  "arxiv": "2612.38652"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7b/7b752bdb676d6b647a91daa23c7fcb10576e92fe6f372926f337cbc1a4eaa579.jpg",
+   "hosted": true,
+   "sha256": "7b752bdb676d6b647a91daa23c7fcb10576e92fe6f372926f337cbc1a4eaa579",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.38652",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Madhu Gupta et al., arXiv:2612.38652",
+   "attributionUrl": "https://arxiv.org/abs/2612.38652",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

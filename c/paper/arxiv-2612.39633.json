@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39633",
+ "ids": {
+  "arxiv": "2612.39633"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8b/8bc554177c553e3e0413fbd4a5e4a1b0c53937696723128face8fcf805197443.jpg",
+   "hosted": true,
+   "sha256": "8bc554177c553e3e0413fbd4a5e4a1b0c53937696723128face8fcf805197443",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39633",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yupu Yao et al., arXiv:2612.39633",
+   "attributionUrl": "https://arxiv.org/abs/2612.39633",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

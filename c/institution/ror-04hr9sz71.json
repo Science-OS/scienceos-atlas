@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04hr9sz71",
+ "ids": {
+  "ror": "04hr9sz71"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fsemiconductor.samsung.com&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://semiconductor.samsung.com",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

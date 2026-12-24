@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.15424",
+ "ids": {
+  "arxiv": "2612.15424"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/93/93be905a0d67dcb0fb628df4887739b3452fd376ac307f4a936d891f2feae1c9.jpg",
+   "hosted": true,
+   "sha256": "93be905a0d67dcb0fb628df4887739b3452fd376ac307f4a936d891f2feae1c9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.15424",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yuanhao Ban et al., arXiv:2612.15424",
+   "attributionUrl": "https://arxiv.org/abs/2612.15424",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

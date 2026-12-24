@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39740",
+ "ids": {
+  "arxiv": "2612.39740"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4d/4de53418902aea23a151bb819010e49fa904671ea10634e36335dea01d4d86f7.jpg",
+   "hosted": true,
+   "sha256": "4de53418902aea23a151bb819010e49fa904671ea10634e36335dea01d4d86f7",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39740",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Huachen Gao et al., arXiv:2612.39740",
+   "attributionUrl": "https://arxiv.org/abs/2612.39740",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

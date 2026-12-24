@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-023kksk09",
+ "ids": {
+  "wikidata": "Q31839610",
+  "ror": "023kksk09"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.weizenbaum-institut.de/typo3conf/ext/nn_wzb_base/Resources/Public/assets/favicons/favicon-256x256.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.weizenbaum-institut.de",
+   "attributionUrl": "https://www.weizenbaum-institut.de",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

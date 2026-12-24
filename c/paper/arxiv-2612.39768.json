@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39768",
+ "ids": {
+  "arxiv": "2612.39768"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3f/3f2c6b1f32de57a5227ea135767bbc3e13cd1325f568c1bd94d0fcd25e5e3ebc.jpg",
+   "hosted": true,
+   "sha256": "3f2c6b1f32de57a5227ea135767bbc3e13cd1325f568c1bd94d0fcd25e5e3ebc",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39768",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yen-Jen Wang et al., arXiv:2612.39768",
+   "attributionUrl": "https://arxiv.org/abs/2612.39768",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

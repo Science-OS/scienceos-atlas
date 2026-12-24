@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q270272",
+ "ids": {
+  "wikidata": "Q270272",
+  "ror": "0420db125"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.rockefeller.edu/img/favicon/android-icon-192x192.png?v=8",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.rockefeller.edu",
+   "attributionUrl": "https://www.rockefeller.edu",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

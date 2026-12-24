@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39416",
+ "ids": {
+  "arxiv": "2612.39416"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/65/65318cb9de0ab6e0409d11f1b7fe4d60f52dabb3eab1f2d63b656fe5fe2293a3.jpg",
+   "hosted": true,
+   "sha256": "65318cb9de0ab6e0409d11f1b7fe4d60f52dabb3eab1f2d63b656fe5fe2293a3",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39416",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lehao Fu et al., arXiv:2612.39416",
+   "attributionUrl": "https://arxiv.org/abs/2612.39416",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

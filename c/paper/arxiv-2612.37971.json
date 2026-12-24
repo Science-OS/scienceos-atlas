@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37971",
+ "ids": {
+  "arxiv": "2612.37971"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/77/7799fcfbc5239e7249b400b52baf94f89bf1f9c5bb89b2bd53d8d27eeec51ad9.jpg",
+   "hosted": true,
+   "sha256": "7799fcfbc5239e7249b400b52baf94f89bf1f9c5bb89b2bd53d8d27eeec51ad9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37971",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Anuar Aimoldin et al., arXiv:2612.37971",
+   "attributionUrl": "https://arxiv.org/abs/2612.37971",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}

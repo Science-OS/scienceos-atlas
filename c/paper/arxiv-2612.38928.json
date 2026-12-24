@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.38928",
+ "ids": {
+  "arxiv": "2612.38928"
+ },
+ "updatedAt": "2026-12-24T12:41:15Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c4a8041ec98bcf4ad94ff6f1cac50e54a831cabc7132c390d597daa13debcd84.jpg",
+   "hosted": true,
+   "sha256": "c4a8041ec98bcf4ad94ff6f1cac50e54a831cabc7132c390d597daa13debcd84",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.38928",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Carlos Rodriguez-Pardo et al., arXiv:2612.38928",
+   "attributionUrl": "https://arxiv.org/abs/2612.38928",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-24T12:41:15Z"
+  }
+ ]
+}
