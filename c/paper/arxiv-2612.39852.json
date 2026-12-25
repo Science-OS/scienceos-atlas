@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39852",
+ "ids": {
+  "arxiv": "2612.39852"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e5/e5fb1e7eac3259c05cba4702a3d80eed9e458a0e9f5d9028e044dae710d60455.jpg",
+   "hosted": true,
+   "sha256": "e5fb1e7eac3259c05cba4702a3d80eed9e458a0e9f5d9028e044dae710d60455",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39852",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Lorenzo Baldi et al., arXiv:2612.39852",
+   "attributionUrl": "https://arxiv.org/abs/2612.39852",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

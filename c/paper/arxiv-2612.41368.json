@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.41368",
+ "ids": {
+  "arxiv": "2612.41368"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/70/704830d29b82f291ef142668b2309ef76ebe868dff5c57547e2cc85e3d9fe878.jpg",
+   "hosted": true,
+   "sha256": "704830d29b82f291ef142668b2309ef76ebe868dff5c57547e2cc85e3d9fe878",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.41368",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yingxin Li et al., arXiv:2612.41368",
+   "attributionUrl": "https://arxiv.org/abs/2612.41368",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

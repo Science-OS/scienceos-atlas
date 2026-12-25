@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39608",
+ "ids": {
+  "arxiv": "2612.39608"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cd/cd7a0f313384c15764ef7a40db1e72096d0a78c690796f995cd8ee33514729f5.jpg",
+   "hosted": true,
+   "sha256": "cd7a0f313384c15764ef7a40db1e72096d0a78c690796f995cd8ee33514729f5",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39608",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Zekun Wang et al., arXiv:2612.39608",
+   "attributionUrl": "https://arxiv.org/abs/2612.39608",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

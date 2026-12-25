@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39353",
+ "ids": {
+  "arxiv": "2612.39353"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f8/f890364481e6f72a3d5ecd366b111e1c6bfe0eca91c8f5a25ffc28f47308ad4f.jpg",
+   "hosted": true,
+   "sha256": "f890364481e6f72a3d5ecd366b111e1c6bfe0eca91c8f5a25ffc28f47308ad4f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39353",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Guanxu Chen et al., arXiv:2612.39353",
+   "attributionUrl": "https://arxiv.org/abs/2612.39353",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

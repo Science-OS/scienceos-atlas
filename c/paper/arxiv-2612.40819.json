@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40819",
+ "ids": {
+  "arxiv": "2612.40819"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9d/9d0c8d21f0516e002ee01d2e93903ca040043a5ac7eea39da601e40b12f91872.jpg",
+   "hosted": true,
+   "sha256": "9d0c8d21f0516e002ee01d2e93903ca040043a5ac7eea39da601e40b12f91872",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40819",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hossein Javidnia, arXiv:2612.40819",
+   "attributionUrl": "https://arxiv.org/abs/2612.40819",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

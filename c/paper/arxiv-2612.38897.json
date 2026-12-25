@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.38897",
+ "ids": {
+  "arxiv": "2612.38897"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d5/d5917b76df3207e6a2f6b176ac9dcdfdcd75e24ce5ad73188b641764d277f900.jpg",
+   "hosted": true,
+   "sha256": "d5917b76df3207e6a2f6b176ac9dcdfdcd75e24ce5ad73188b641764d277f900",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.38897",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yin Xie et al., arXiv:2612.38897",
+   "attributionUrl": "https://arxiv.org/abs/2612.38897",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

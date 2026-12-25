@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.33738",
+ "ids": {
+  "arxiv": "2612.33738"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/24/24e2852644e767c707fb86e703e6cd510f49b2fa5c18f44e0987c55f39198fe2.jpg",
+   "hosted": true,
+   "sha256": "24e2852644e767c707fb86e703e6cd510f49b2fa5c18f44e0987c55f39198fe2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.33738",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "SingVL Team et al., arXiv:2612.33738",
+   "attributionUrl": "https://arxiv.org/abs/2612.33738",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

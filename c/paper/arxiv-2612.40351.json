@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40351",
+ "ids": {
+  "arxiv": "2612.40351"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/da/da16d4a48934124c21301b905c4eba974075e0a127513230ea6d1117b67233a4.jpg",
+   "hosted": true,
+   "sha256": "da16d4a48934124c21301b905c4eba974075e0a127513230ea6d1117b67233a4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40351",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "The Nguyen, arXiv:2612.40351",
+   "attributionUrl": "https://arxiv.org/abs/2612.40351",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

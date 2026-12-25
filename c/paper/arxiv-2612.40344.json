@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40344",
+ "ids": {
+  "arxiv": "2612.40344"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/38/38161f72688e68d73f866dccc99eb9488f2377dbe34ceb7cf5b8f62664b83ee1.jpg",
+   "hosted": true,
+   "sha256": "38161f72688e68d73f866dccc99eb9488f2377dbe34ceb7cf5b8f62664b83ee1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40344",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yueshan Lin et al., arXiv:2612.40344",
+   "attributionUrl": "https://arxiv.org/abs/2612.40344",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

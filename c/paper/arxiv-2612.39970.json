@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39970",
+ "ids": {
+  "arxiv": "2612.39970"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fb/fb7e7a44ecfac753a48878649f007e2f651f2c8cea2ca13a06e2f26f8796e512.jpg",
+   "hosted": true,
+   "sha256": "fb7e7a44ecfac753a48878649f007e2f651f2c8cea2ca13a06e2f26f8796e512",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39970",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "James B Wang et al., arXiv:2612.39970",
+   "attributionUrl": "https://arxiv.org/abs/2612.39970",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

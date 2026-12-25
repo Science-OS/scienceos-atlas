@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.41198",
+ "ids": {
+  "arxiv": "2612.41198"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ee/eeae77e9ee4830b1127ba6666896266f1a0f16c8312c92f77d1f0cee52a257b8.jpg",
+   "hosted": true,
+   "sha256": "eeae77e9ee4830b1127ba6666896266f1a0f16c8312c92f77d1f0cee52a257b8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.41198",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Udvas Das et al., arXiv:2612.41198",
+   "attributionUrl": "https://arxiv.org/abs/2612.41198",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

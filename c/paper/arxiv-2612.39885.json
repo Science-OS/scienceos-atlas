@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39885",
+ "ids": {
+  "arxiv": "2612.39885"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/53/5333ae6e52de71a3b4c0aaeec6ac777a3ac44f7da03776603546b4cac8c5641d.jpg",
+   "hosted": true,
+   "sha256": "5333ae6e52de71a3b4c0aaeec6ac777a3ac44f7da03776603546b4cac8c5641d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39885",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yiwen Kou et al., arXiv:2612.39885",
+   "attributionUrl": "https://arxiv.org/abs/2612.39885",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

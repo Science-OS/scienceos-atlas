@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39594",
+ "ids": {
+  "arxiv": "2612.39594"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6a/6ad3f9cc4cb66f8b721f1e389007bbaed70bbd86d1d2b29945cb17d0cd5ee33c.jpg",
+   "hosted": true,
+   "sha256": "6ad3f9cc4cb66f8b721f1e389007bbaed70bbd86d1d2b29945cb17d0cd5ee33c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39594",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kazuki Fujii et al., arXiv:2612.39594",
+   "attributionUrl": "https://arxiv.org/abs/2612.39594",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

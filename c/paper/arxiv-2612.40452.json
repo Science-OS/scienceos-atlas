@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40452",
+ "ids": {
+  "arxiv": "2612.40452"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b5/b5b060ae69b0f42e6a37d00764de7092a6ab0224849a7e0fb7e64aa73a32b5b9.jpg",
+   "hosted": true,
+   "sha256": "b5b060ae69b0f42e6a37d00764de7092a6ab0224849a7e0fb7e64aa73a32b5b9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40452",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Jasur Matrasulov et al., arXiv:2612.40452",
+   "attributionUrl": "https://arxiv.org/abs/2612.40452",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

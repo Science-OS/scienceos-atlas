@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40388",
+ "ids": {
+  "arxiv": "2612.40388"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/91/9160e2aad6251e3e8000442aea3c6b552de3c3e0712321c6ebabb881610d3ca6.jpg",
+   "hosted": true,
+   "sha256": "9160e2aad6251e3e8000442aea3c6b552de3c3e0712321c6ebabb881610d3ca6",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40388",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xiangyu Wen et al., arXiv:2612.40388",
+   "attributionUrl": "https://arxiv.org/abs/2612.40388",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

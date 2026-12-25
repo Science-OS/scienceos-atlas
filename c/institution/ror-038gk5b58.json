@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-038gk5b58",
+ "ids": {
+  "wikidata": "Q124333951",
+  "ror": "038gk5b58"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e7/e74287d6ba03af1a3ea0d9c34b8a13ba177dc932e06fa96776a045aa5e498733.webp",
+   "hosted": true,
+   "sha256": "e74287d6ba03af1a3ea0d9c34b8a13ba177dc932e06fa96776a045aa5e498733",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 62,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Perplexity_AI_logo.svg",
+   "license": "Public domain",
+   "attribution": "Original: Perplexity AI Vector: Alisperic",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Perplexity_AI_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

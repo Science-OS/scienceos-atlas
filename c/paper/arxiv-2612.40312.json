@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40312",
+ "ids": {
+  "arxiv": "2612.40312"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d2/d2ad74949fcb880b3e4fc43b74a0db9cdb9f75b2f5d7f863a35a94dd57a2a860.jpg",
+   "hosted": true,
+   "sha256": "d2ad74949fcb880b3e4fc43b74a0db9cdb9f75b2f5d7f863a35a94dd57a2a860",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40312",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Aditya Teja Bhimavarapu, arXiv:2612.40312",
+   "attributionUrl": "https://arxiv.org/abs/2612.40312",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

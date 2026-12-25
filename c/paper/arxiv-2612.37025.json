@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37025",
+ "ids": {
+  "arxiv": "2612.37025"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e4/e4b8f4d8ba64e4548be67a6feae5bde13bd0654fa89db16e82c21c8154467528.jpg",
+   "hosted": true,
+   "sha256": "e4b8f4d8ba64e4548be67a6feae5bde13bd0654fa89db16e82c21c8154467528",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37025",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hao Deng et al., arXiv:2612.37025",
+   "attributionUrl": "https://arxiv.org/abs/2612.37025",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

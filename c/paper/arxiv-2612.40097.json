@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40097",
+ "ids": {
+  "arxiv": "2612.40097"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/79/7986d27388039d5f23ce67852f4b5a3a0d5e7f942ebed2f33bd5330264de290a.jpg",
+   "hosted": true,
+   "sha256": "7986d27388039d5f23ce67852f4b5a3a0d5e7f942ebed2f33bd5330264de290a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40097",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yiheng Sun et al., arXiv:2612.40097",
+   "attributionUrl": "https://arxiv.org/abs/2612.40097",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}

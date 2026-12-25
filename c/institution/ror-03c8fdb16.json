@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03c8fdb16",
+ "ids": {
+  "wikidata": "Q5507373",
+  "ror": "03c8fdb16"
+ },
+ "updatedAt": "2026-12-25T12:28:02Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.fjut.edu.cn&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.fjut.edu.cn",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-25T12:28:02Z"
+  }
+ ]
+}
