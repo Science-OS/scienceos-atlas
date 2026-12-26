@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02n2fzt79",
+ "ids": {
+  "wikidata": "Q49118",
+  "ror": "02n2fzt79"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/47/472134559ebbbf80e425a530e4d8cfd920180180594d19a986cd1e49d11b06e9.webp",
+   "hosted": true,
+   "sha256": "472134559ebbbf80e425a530e4d8cfd920180180594d19a986cd1e49d11b06e9",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 97,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_College_Logotype.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Boston_College_Logotype.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

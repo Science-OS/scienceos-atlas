@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04pxa8844",
+ "ids": {
+  "ror": "04pxa8844"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.emuni.uz/favicon.ico?favicon.0b3bf435.ico",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.emuni.uz",
+   "attributionUrl": "https://www.emuni.uz",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

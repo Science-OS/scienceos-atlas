@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q1909846",
+ "ids": {
+  "orcid": "0000-0003-2561-8854",
+  "wikidata": "Q1909846",
+  "openalex": "A5059041681"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/51/51c027866a5a5f4aa4e59eac2d730d2c7f252117093d50a95afa437fee3d3750.webp",
+   "hosted": true,
+   "sha256": "51c027866a5a5f4aa4e59eac2d730d2c7f252117093d50a95afa437fee3d3750",
+   "mime": "image/webp",
+   "width": 226,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prof.Dr._Matthias_Ehrhardt.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Sebastian Jarych",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Prof.Dr._Matthias_Ehrhardt.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

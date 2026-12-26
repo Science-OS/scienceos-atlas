@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-015z29x25",
+ "ids": {
+  "wikidata": "Q182016",
+  "ror": "015z29x25"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b3/b3d5825bb9eebe636ba2ec693707155de79467982666ba3089e7b1b6fd96aaf4.webp",
+   "hosted": true,
+   "sha256": "b3d5825bb9eebe636ba2ec693707155de79467982666ba3089e7b1b6fd96aaf4",
+   "mime": "image/webp",
+   "width": 218,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_Environment_Programme_Logo.svg",
+   "license": "Public domain",
+   "attribution": "UNEP FI",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_Environment_Programme_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

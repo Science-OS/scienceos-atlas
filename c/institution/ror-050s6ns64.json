@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-050s6ns64",
+ "ids": {
+  "wikidata": "Q5507368",
+  "ror": "050s6ns64"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.fjmu.edu.cn&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.fjmu.edu.cn",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

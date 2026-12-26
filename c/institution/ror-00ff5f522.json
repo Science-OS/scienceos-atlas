@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00ff5f522",
+ "ids": {
+  "wikidata": "Q3532921",
+  "ror": "00ff5f522"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b1/b12cd737d01fc39e02d1131ca7b941f39fd8fc4846b89837c144f960721314a6.webp",
+   "hosted": true,
+   "sha256": "b12cd737d01fc39e02d1131ca7b941f39fd8fc4846b89837c144f960721314a6",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 116,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TSE_Logo_2019.png",
+   "license": "Public domain",
+   "attribution": "ToulouseSchoolofEconomics",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:TSE_Logo_2019.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

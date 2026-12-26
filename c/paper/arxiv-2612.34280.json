@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.34280",
+ "ids": {
+  "arxiv": "2612.34280"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e2/e2556a04a443cfe89d47c1dfd5ef082013f7a3ad301c5aad225df1e684b0f65e.jpg",
+   "hosted": true,
+   "sha256": "e2556a04a443cfe89d47c1dfd5ef082013f7a3ad301c5aad225df1e684b0f65e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.34280",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Emilio Ferrara, arXiv:2612.34280",
+   "attributionUrl": "https://arxiv.org/abs/2612.34280",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

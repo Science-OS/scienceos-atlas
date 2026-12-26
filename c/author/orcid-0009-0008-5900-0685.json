@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0009-0008-5900-0685",
+ "ids": {
+  "orcid": "0009-0008-5900-0685",
+  "wikidata": "Q138611602",
+  "openalex": "A5046620394",
+  "github": "lujia-bai"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/lujia-bai.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @lujia-bai",
+   "attributionUrl": "https://github.com/lujia-bai",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

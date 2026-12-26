@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.31909",
+ "ids": {
+  "arxiv": "2612.31909"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d9/d9cf6baed6da6920168f48a996801f8651037f8b5cd381f1a30c73d3ebdec77b.jpg",
+   "hosted": true,
+   "sha256": "d9cf6baed6da6920168f48a996801f8651037f8b5cd381f1a30c73d3ebdec77b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.31909",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xiaoyan Fan et al., arXiv:2612.31909",
+   "attributionUrl": "https://arxiv.org/abs/2612.31909",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}

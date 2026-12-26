@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1275372",
+ "ids": {
+  "wikidata": "Q1275372",
+  "ror": "01fz7mn40"
+ },
+ "updatedAt": "2026-12-26T11:50:03Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/07/07b8ad7874542d7182055f4735ebabd4646e836c46107a37df7949528c28b60a.webp",
+   "hosted": true,
+   "sha256": "07b8ad7874542d7182055f4735ebabd4646e836c46107a37df7949528c28b60a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 245,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LogoEnsaeJuin2015.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Ensae.fr",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:LogoEnsaeJuin2015.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-26T11:50:03Z"
+  }
+ ]
+}
