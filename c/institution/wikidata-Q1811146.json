@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1811146",
+ "ids": {
+  "wikidata": "Q1811146",
+  "ror": "03e10x626"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/9f/9f701833b27871c20abad514d768bd2678ac56bbe05a2d20cc5b645eddf0fb63.webp",
+   "hosted": true,
+   "sha256": "9f701833b27871c20abad514d768bd2678ac56bbe05a2d20cc5b645eddf0fb63",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 248,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_UIB_Antiguo.svg",
+   "license": "Public domain",
+   "attribution": "Andreuvv",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_UIB_Antiguo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

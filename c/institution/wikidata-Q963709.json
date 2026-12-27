@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q963709",
+ "ids": {
+  "wikidata": "Q963709",
+  "ror": "01p7qe739"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a3/a38fb5613ed830f5d985d5ce9c995f332bc224bfcde6f81e86a8e7fd7f3d8c13.webp",
+   "hosted": true,
+   "sha256": "a38fb5613ed830f5d985d5ce9c995f332bc224bfcde6f81e86a8e7fd7f3d8c13",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokaidai.svg",
+   "license": "Public domain",
+   "attribution": "TOKAI University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Tokaidai.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q414245",
+ "ids": {
+  "wikidata": "Q414245",
+  "ror": "00bas1c41"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/23/233f728fe1b7378f961c81ba686d5782e40e5502abc0eecaeb395d43c54fc257.webp",
+   "hosted": true,
+   "sha256": "233f728fe1b7378f961c81ba686d5782e40e5502abc0eecaeb395d43c54fc257",
+   "mime": "image/webp",
+   "width": 132,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AGH_University_of_Science_and_Technology_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Berg- und Hüttenakademie Krakau",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:AGH_University_of_Science_and_Technology_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

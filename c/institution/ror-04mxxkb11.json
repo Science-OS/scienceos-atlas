@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04mxxkb11",
+ "ids": {
+  "wikidata": "Q2000065",
+  "ror": "04mxxkb11"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c0/c04931f940e50eec7859be51a1f146ffa189ba1ba37c067e1acf698eacbd7ffe.webp",
+   "hosted": true,
+   "sha256": "c04931f940e50eec7859be51a1f146ffa189ba1ba37c067e1acf698eacbd7ffe",
+   "mime": "image/webp",
+   "width": 193,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logouniversidadcadiz.svg",
+   "license": "Public domain",
+   "attribution": "NACLE2",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logouniversidadcadiz.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

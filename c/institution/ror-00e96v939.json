@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00e96v939",
+ "ids": {
+  "wikidata": "Q1531014",
+  "ror": "00e96v939"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/89/89d376eabeaf6fb55d31e36018d4a31696dac4da340645db27bd4321fbb935d1.webp",
+   "hosted": true,
+   "sha256": "89d376eabeaf6fb55d31e36018d4a31696dac4da340645db27bd4321fbb935d1",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 109,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Digital_logo_Universit%C3%A9_d%27%C3%89vry.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Université d'Évry Val-d'Essonne",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Digital_logo_Universit%C3%A9_d%27%C3%89vry.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

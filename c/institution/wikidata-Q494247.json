@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q494247",
+ "ids": {
+  "wikidata": "Q494247",
+  "ror": "03nhjew95"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.univ-rouen.fr/wp-content/themes/theme_ci/favicons/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.univ-rouen.fr",
+   "attributionUrl": "https://www.univ-rouen.fr",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

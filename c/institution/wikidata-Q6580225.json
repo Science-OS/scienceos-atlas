@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q6580225",
+ "ids": {
+  "wikidata": "Q6580225",
+  "ror": "05eq41471"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ed/ede13fd11e772c81f29361b37eaef7407c404a6022dc96801509faa825a40d4b.webp",
+   "hosted": true,
+   "sha256": "ede13fd11e772c81f29361b37eaef7407c404a6022dc96801509faa825a40d4b",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 53,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Veterans_Health_Administration_logo.svg",
+   "license": "Public domain",
+   "attribution": "U.S. Federal Government",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:US_Veterans_Health_Administration_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

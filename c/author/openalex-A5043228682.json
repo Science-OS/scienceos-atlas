@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5043228682",
+ "ids": {
+  "orcid": "0000-0002-8823-0614",
+  "wikidata": "Q5386755",
+  "openalex": "A5043228682"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/97/974e61ab93c6f2113a730758101ed44582dd842e72e8c90c7ebe763ee4049926.webp",
+   "hosted": true,
+   "sha256": "974e61ab93c6f2113a730758101ed44582dd842e72e8c90c7ebe763ee4049926",
+   "mime": "image/webp",
+   "width": 253,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric-horvitz-microsoft-portrait.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Vetala Hawkins-Filmateria Digital for Microsoft - All rights belong to Microsoft",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Eric-horvitz-microsoft-portrait.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}

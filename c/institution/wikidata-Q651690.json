@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q651690",
+ "ids": {
+  "wikidata": "Q651690",
+  "ror": "01dr6c206"
+ },
+ "updatedAt": "2026-12-27T11:56:51Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/de/dedc14c78b9a0943efcd55191ffeb4285311f638bcf811e989462d4ae4f0eb22.webp",
+   "hosted": true,
+   "sha256": "dedc14c78b9a0943efcd55191ffeb4285311f638bcf811e989462d4ae4f0eb22",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 201,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Polnische_Akademie_der_Wissenschaften_.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Polnische_Akademie_der_Wissenschaften_.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-27T11:56:51Z"
+  }
+ ]
+}
