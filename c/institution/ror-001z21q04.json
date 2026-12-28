@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-001z21q04",
+ "ids": {
+  "wikidata": "Q3491149",
+  "ror": "001z21q04"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/36/366949d301172d6747861b3f08e8075535e17248e79f9fe2749e21c999103f8b.webp",
+   "hosted": true,
+   "sha256": "366949d301172d6747861b3f08e8075535e17248e79f9fe2749e21c999103f8b",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 137,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LogoUSPC_noir.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Camille Sorbonne",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:LogoUSPC_noir.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

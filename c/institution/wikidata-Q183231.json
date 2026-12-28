@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q183231",
+ "ids": {
+  "wikidata": "Q183231",
+  "ror": "04p3y0q03"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.bankofengland.co.uk/favicon-512x512.png?ver=95e2a",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.bankofengland.co.uk/",
+   "attributionUrl": "https://www.bankofengland.co.uk/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

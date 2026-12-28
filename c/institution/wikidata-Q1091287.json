@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1091287",
+ "ids": {
+  "wikidata": "Q1091287",
+  "ror": "03qvqb743"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a6/a66cb3592f708ebeeca674cf19d8654a0d23da61a4c3a92ec4fd2b0ab6320a16.webp",
+   "hosted": true,
+   "sha256": "a66cb3592f708ebeeca674cf19d8654a0d23da61a4c3a92ec4fd2b0ab6320a16",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 76,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chuo_University.svg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "中央大学",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Chuo_University.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

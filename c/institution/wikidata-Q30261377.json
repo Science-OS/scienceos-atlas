@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q30261377",
+ "ids": {
+  "wikidata": "Q30261377",
+  "ror": "04rvw8791"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://iecl.univ-lorraine.fr/wp-content/uploads/2025/03/cropped-favicon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://iecl.univ-lorraine.fr/",
+   "attributionUrl": "http://iecl.univ-lorraine.fr/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

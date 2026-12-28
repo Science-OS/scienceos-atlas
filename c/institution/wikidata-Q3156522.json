@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3156522",
+ "ids": {
+  "wikidata": "Q3156522",
+  "ror": "04jqeag92"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/06/061a35c85337a3fa2b5bb7705924e569415a85531409da19d906728a47331de1.webp",
+   "hosted": true,
+   "sha256": "061a35c85337a3fa2b5bb7705924e569415a85531409da19d906728a47331de1",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 80,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IESEGLogo2012.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "Webmasterieseg",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:IESEGLogo2012.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

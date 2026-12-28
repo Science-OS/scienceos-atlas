@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03gnr7b55",
+ "ids": {
+  "wikidata": "Q259388",
+  "ror": "03gnr7b55"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cc/ccc3334fbda9fba9c1c607d82f8656f8265387d66a7395051856958a07bc095c.webp",
+   "hosted": true,
+   "sha256": "ccc3334fbda9fba9c1c607d82f8656f8265387d66a7395051856958a07bc095c",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 86,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logotype_Nantes-U_noir-72dpi.png",
+   "license": "Public domain",
+   "attribution": "Nantes Université",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logotype_Nantes-U_noir-72dpi.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

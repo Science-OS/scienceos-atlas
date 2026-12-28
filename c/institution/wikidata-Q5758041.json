@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5758041",
+ "ids": {
+  "wikidata": "Q5758041",
+  "ror": "00qmy9z88"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fhct.ac.ae%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://hct.ac.ae/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5013569995",
+ "ids": {
+  "orcid": "0000-0002-0356-1714",
+  "wikidata": "Q36436351",
+  "openalex": "A5013569995"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/25/25c02d7d20f1198d2bd58de619232ec6073acc743a55611cdada18f97f41af1a.webp",
+   "hosted": true,
+   "sha256": "25c02d7d20f1198d2bd58de619232ec6073acc743a55611cdada18f97f41af1a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lia_Bronsard_Oberwolfach_2022.jpg",
+   "license": "CC BY-SA 2.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "attribution": "Petra Lein",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Lia_Bronsard_Oberwolfach_2022.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

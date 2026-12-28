@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.39241",
+ "ids": {
+  "arxiv": "2612.39241"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/64/64609894443da721e9507bab3768f8cba586af6a0d8ad5428f4302a4fe26384b.jpg",
+   "hosted": true,
+   "sha256": "64609894443da721e9507bab3768f8cba586af6a0d8ad5428f4302a4fe26384b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 889,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.39241",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Debangshu Banerjee et al., arXiv:2612.39241",
+   "attributionUrl": "https://arxiv.org/abs/2612.39241",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

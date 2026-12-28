@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37545",
+ "ids": {
+  "arxiv": "2612.37545"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f9/f9de0b21a19d835860e453ae4244d67c9808a725a84bd8a257675358eb5f2dd1.jpg",
+   "hosted": true,
+   "sha256": "f9de0b21a19d835860e453ae4244d67c9808a725a84bd8a257675358eb5f2dd1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37545",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Andrea Miele et al., arXiv:2612.37545",
+   "attributionUrl": "https://arxiv.org/abs/2612.37545",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

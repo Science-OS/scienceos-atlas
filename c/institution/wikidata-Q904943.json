@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q904943",
+ "ids": {
+  "wikidata": "Q904943",
+  "ror": "05hwfvk38"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0c/0c4d13121ca8bc6de59041d4864cca1601555b45e732c078391bed9131c53f31.webp",
+   "hosted": true,
+   "sha256": "0c4d13121ca8bc6de59041d4864cca1601555b45e732c078391bed9131c53f31",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 28,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Touro_College_text_logo.png",
+   "license": "Public domain",
+   "attribution": "Touro College",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Touro_College_text_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

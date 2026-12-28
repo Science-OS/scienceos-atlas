@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40074",
+ "ids": {
+  "arxiv": "2612.40074"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d8/d8d988d181d1a026378c44ac65ce4cde7e44657d7c73a66fac3603618cf0cf0e.jpg",
+   "hosted": true,
+   "sha256": "d8d988d181d1a026378c44ac65ce4cde7e44657d7c73a66fac3603618cf0cf0e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40074",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Keuntae Kim et al., arXiv:2612.40074",
+   "attributionUrl": "https://arxiv.org/abs/2612.40074",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

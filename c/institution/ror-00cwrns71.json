@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00cwrns71",
+ "ids": {
+  "wikidata": "Q229058",
+  "ror": "00cwrns71"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/68/68e547ad38ee9b72594a98646f9c6f1821ef5ab4c23b0c9b2bb789bb1e7ceb78.webp",
+   "hosted": true,
+   "sha256": "68e547ad38ee9b72594a98646f9c6f1821ef5ab4c23b0c9b2bb789bb1e7ceb78",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 247,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Space_Research_Organisation_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Indian Space Research Organisation",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Indian_Space_Research_Organisation_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

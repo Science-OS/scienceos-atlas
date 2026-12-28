@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04mghma93",
+ "ids": {
+  "wikidata": "Q1610024",
+  "ror": "04mghma93"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.hw.ac.uk/_Z8mtzw_394985eb-99b4-4ea6-9724-ede8da9df145/static/icon/favicon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.hw.ac.uk/",
+   "attributionUrl": "https://www.hw.ac.uk/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

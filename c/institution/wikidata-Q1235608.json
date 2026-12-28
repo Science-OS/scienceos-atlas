@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1235608",
+ "ids": {
+  "wikidata": "Q1235608",
+  "ror": "02n7qrg46"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a6/a64b7756043803aba572c28e0ef45f4f034a94c624770244223815dfac837b2a.webp",
+   "hosted": true,
+   "sha256": "a64b7756043803aba572c28e0ef45f4f034a94c624770244223815dfac837b2a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 104,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A9_Paris_Diderot_logo.svg",
+   "license": "Public domain",
+   "attribution": "Paris Diderot University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Universit%C3%A9_Paris_Diderot_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

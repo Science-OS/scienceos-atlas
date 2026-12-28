@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05n0tzs53",
+ "ids": {
+  "wikidata": "Q7640792",
+  "ror": "05n0tzs53"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://research.sunnybrook.ca/wp-content/uploads/sites/3/2025/01/cropped-sunnybrook-logo-1-450x450.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://sunnybrook.ca/research/",
+   "attributionUrl": "https://sunnybrook.ca/research/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}

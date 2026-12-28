@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-003vg9w96",
+ "ids": {
+  "wikidata": "Q70571774",
+  "ror": "003vg9w96"
+ },
+ "updatedAt": "2026-12-28T14:40:49Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.inrae.fr/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.inrae.fr/",
+   "attributionUrl": "https://www.inrae.fr/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-28T14:40:49Z"
+  }
+ ]
+}
