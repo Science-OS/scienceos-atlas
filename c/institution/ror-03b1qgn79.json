@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03b1qgn79",
+ "ids": {
+  "wikidata": "Q77960073",
+  "ror": "03b1qgn79"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/4a/4aae7caaf99682f2c0497be61d77297b61282324b74d26688a4a6c03b3184d95.webp",
+   "hosted": true,
+   "sha256": "4aae7caaf99682f2c0497be61d77297b61282324b74d26688a4a6c03b3184d95",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 66,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SAL_Logo.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Silicon Austria Labs GmbH",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:SAL_Logo.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

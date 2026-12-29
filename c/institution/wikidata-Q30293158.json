@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q30293158",
+ "ids": {
+  "wikidata": "Q30293158",
+  "ror": "05tfp2303"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.esneft.nhs.uk%2Fyour-visit%2Four-wards%2Fclacton-hospital%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.esneft.nhs.uk/your-visit/our-wards/clacton-hospital/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

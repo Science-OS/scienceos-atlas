@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44236",
+ "ids": {
+  "arxiv": "2612.44236"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/69/694799a698cfc85395e4d0293b9706b8ec9eded344d35de9f7bdd9a6e18cd0ad.jpg",
+   "hosted": true,
+   "sha256": "694799a698cfc85395e4d0293b9706b8ec9eded344d35de9f7bdd9a6e18cd0ad",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44236",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Nam N. Luong et al., arXiv:2612.44236",
+   "attributionUrl": "https://arxiv.org/abs/2612.44236",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

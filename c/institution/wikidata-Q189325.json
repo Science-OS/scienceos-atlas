@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q189325",
+ "ids": {
+  "wikidata": "Q189325",
+  "ror": "027k65916"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/eb/eb09444ff0724e2533522978e7d29e73c0a20226b364e566dd24cd442ec5f9c5.webp",
+   "hosted": true,
+   "sha256": "eb09444ff0724e2533522978e7d29e73c0a20226b364e566dd24cd442ec5f9c5",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 116,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jet_Propulsion_Laboratory_logo.svg",
+   "license": "Public domain",
+   "attribution": "The original uploader was King of Hearts at English Wikipedia .",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Jet_Propulsion_Laboratory_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44367",
+ "ids": {
+  "arxiv": "2612.44367"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ff/ff5ad00c32124f6e94f15c40966beb02d3f1e2996ff68325a28009663920b6c6.jpg",
+   "hosted": true,
+   "sha256": "ff5ad00c32124f6e94f15c40966beb02d3f1e2996ff68325a28009663920b6c6",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 889,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44367",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Muhammed Kawser Ahmed et al., arXiv:2612.44367",
+   "attributionUrl": "https://arxiv.org/abs/2612.44367",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

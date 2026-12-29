@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.42665",
+ "ids": {
+  "arxiv": "2612.42665"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7f/7fe18dc4a5c743d502a3e56b17c2b43ecebcf0a748f61a284583974db09ca505.jpg",
+   "hosted": true,
+   "sha256": "7fe18dc4a5c743d502a3e56b17c2b43ecebcf0a748f61a284583974db09ca505",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.42665",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hoang-Nhat Nguyen et al., arXiv:2612.42665",
+   "attributionUrl": "https://arxiv.org/abs/2612.42665",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

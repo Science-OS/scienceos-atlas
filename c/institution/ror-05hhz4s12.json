@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-05hhz4s12",
+ "ids": {
+  "wikidata": "Q16892082",
+  "ror": "05hhz4s12"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d7/d7e416ba0880f68c6cff63426a9c9e43e0449d7ca0a856e5a49bd8316b96b003.webp",
+   "hosted": true,
+   "sha256": "d7e416ba0880f68c6cff63426a9c9e43e0449d7ca0a856e5a49bd8316b96b003",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_DHCN.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Winall9x",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_DHCN.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

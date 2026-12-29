@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.42338",
+ "ids": {
+  "arxiv": "2612.42338"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ec/ec3f31207c2ca37d7b3ecb636fe99d66df60da18fca7ba71ed80d4fc75c240cb.jpg",
+   "hosted": true,
+   "sha256": "ec3f31207c2ca37d7b3ecb636fe99d66df60da18fca7ba71ed80d4fc75c240cb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.42338",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wenrui Bao et al., arXiv:2612.42338",
+   "attributionUrl": "https://arxiv.org/abs/2612.42338",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

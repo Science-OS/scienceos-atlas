@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04p1xtv71",
+ "ids": {
+  "wikidata": "Q705392",
+  "ror": "04p1xtv71"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b0/b0447104093a351ae45f4d186d642ca6c7cd8a0caa343cc6c02570940165d8df.webp",
+   "hosted": true,
+   "sha256": "b0447104093a351ae45f4d186d642ca6c7cd8a0caa343cc6c02570940165d8df",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 64,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seagate_logo.svg",
+   "license": "Public domain",
+   "attribution": "Компания Seagate Technology LLC (правообладатель)",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Seagate_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q13334",
+ "ids": {
+  "wikidata": "Q13334",
+  "ror": "014zrew76"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/24/24a90b0051ed81231296c4476be48c0676c4c2c15f3fbfa864055eea1c087d17.webp",
+   "hosted": true,
+   "sha256": "24a90b0051ed81231296c4476be48c0676c4c2c15f3fbfa864055eea1c087d17",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 185,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_de_l%27Universit%C3%A9_d%27Orl%C3%A9ans.png",
+   "license": "Public domain",
+   "attribution": "Université d'Orléans",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_de_l%27Universit%C3%A9_d%27Orl%C3%A9ans.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

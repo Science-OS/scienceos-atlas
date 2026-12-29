@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40471",
+ "ids": {
+  "arxiv": "2612.40471"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/42/42436d19bae352fd67adf4b0cdf77253e4d1ff0e5a7d5468c6753ccad24ae700.jpg",
+   "hosted": true,
+   "sha256": "42436d19bae352fd67adf4b0cdf77253e4d1ff0e5a7d5468c6753ccad24ae700",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40471",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Shaocong Dong et al., arXiv:2612.40471",
+   "attributionUrl": "https://arxiv.org/abs/2612.40471",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

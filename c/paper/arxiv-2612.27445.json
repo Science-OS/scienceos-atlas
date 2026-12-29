@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.27445",
+ "ids": {
+  "arxiv": "2612.27445"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a2/a2166371635425e2b11f97671013dd17b1735033f1fe35d6bf88937794d571f0.jpg",
+   "hosted": true,
+   "sha256": "a2166371635425e2b11f97671013dd17b1735033f1fe35d6bf88937794d571f0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.27445",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Dwip Dalal et al., arXiv:2612.27445",
+   "attributionUrl": "https://arxiv.org/abs/2612.27445",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

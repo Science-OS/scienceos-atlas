@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q308963",
+ "ids": {
+  "wikidata": "Q308963",
+  "ror": "02f40zc51"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/30/301a148b0195bb7e1fb5d684f456c0fd2bc57c61ea7bd910287984b1894cad02.webp",
+   "hosted": true,
+   "sha256": "301a148b0195bb7e1fb5d684f456c0fd2bc57c61ea7bd910287984b1894cad02",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 70,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_Universidad_de_Salamanca.svg",
+   "license": "Public domain",
+   "attribution": "Andreuvv",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logotipo_Universidad_de_Salamanca.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

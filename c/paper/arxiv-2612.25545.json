@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.25545",
+ "ids": {
+  "arxiv": "2612.25545"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7e/7e5f1fe9adf009c0f0e49d4f2685efc212399aa80618dab42070f1f959e6fb19.jpg",
+   "hosted": true,
+   "sha256": "7e5f1fe9adf009c0f0e49d4f2685efc212399aa80618dab42070f1f959e6fb19",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.25545",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Peter D. Sharpe et al., arXiv:2612.25545",
+   "attributionUrl": "https://arxiv.org/abs/2612.25545",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

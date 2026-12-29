@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-8916-5570",
+ "ids": {
+  "orcid": "0000-0001-8916-5570",
+  "wikidata": "Q30105678",
+  "openalex": "A5057963770",
+  "github": "goldingn"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/goldingn.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @goldingn",
+   "attributionUrl": "https://github.com/goldingn",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

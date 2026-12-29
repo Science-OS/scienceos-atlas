@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44477",
+ "ids": {
+  "arxiv": "2612.44477"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/be/be0756e7755456efd6ed27c9447dfc072791694aed5e702cbc2100452267c091.jpg",
+   "hosted": true,
+   "sha256": "be0756e7755456efd6ed27c9447dfc072791694aed5e702cbc2100452267c091",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44477",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Rohun Agrawal et al., arXiv:2612.44477",
+   "attributionUrl": "https://arxiv.org/abs/2612.44477",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

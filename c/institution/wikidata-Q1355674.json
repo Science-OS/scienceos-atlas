@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1355674",
+ "ids": {
+  "wikidata": "Q1355674",
+  "ror": "04jd9ff79"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7a/7a44e814a86722fa028ade327328049484ffaa14d49f478b707509a460ef5d69.webp",
+   "hosted": true,
+   "sha256": "7a44e814a86722fa028ade327328049484ffaa14d49f478b707509a460ef5d69",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_ARI_2016.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Konrad Antonicek, Acoustics Research Institute Vienna, Austrian Academy of Sciences",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_ARI_2016.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

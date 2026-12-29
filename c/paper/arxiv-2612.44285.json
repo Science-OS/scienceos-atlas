@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44285",
+ "ids": {
+  "arxiv": "2612.44285"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/eb/ebb7c145837af434585d65ec358a56700ec3fe8bfbc5b4bb8d8a71d60fbd9e6a.jpg",
+   "hosted": true,
+   "sha256": "ebb7c145837af434585d65ec358a56700ec3fe8bfbc5b4bb8d8a71d60fbd9e6a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44285",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Qiwei Di et al., arXiv:2612.44285",
+   "attributionUrl": "https://arxiv.org/abs/2612.44285",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

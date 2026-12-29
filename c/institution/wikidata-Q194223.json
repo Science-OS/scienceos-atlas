@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q194223",
+ "ids": {
+  "wikidata": "Q194223",
+  "ror": "0081fs513"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/43/4388c4840caaf13b9be99963e7287717032a0e3aca6b9ed9d75f3f2a6dd8ef04.webp",
+   "hosted": true,
+   "sha256": "4388c4840caaf13b9be99963e7287717032a0e3aca6b9ed9d75f3f2a6dd8ef04",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 83,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uba_univ_bsas_logo.png",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Uba_univ_bsas_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

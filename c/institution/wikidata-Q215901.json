@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q215901",
+ "ids": {
+  "wikidata": "Q215901",
+  "ror": "04b0q3m21"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e4/e49fe18bf44e8888daf6e54a40f71008d9a123c569d621b71237b86ce079e9bc.webp",
+   "hosted": true,
+   "sha256": "e49fe18bf44e8888daf6e54a40f71008d9a123c569d621b71237b86ce079e9bc",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 102,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JVC_Logo.svg",
+   "license": "Public domain",
+   "attribution": "HernandoJoseAJ",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:JVC_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

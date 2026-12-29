@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45097",
+ "ids": {
+  "arxiv": "2612.45097"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/00/006e43bb6a14d9c61ab7aafecd3a0fb37b6418920f4512cf1f47867fcf37d6d1.jpg",
+   "hosted": true,
+   "sha256": "006e43bb6a14d9c61ab7aafecd3a0fb37b6418920f4512cf1f47867fcf37d6d1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45097",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Vova Zakharov, arXiv:2612.45097",
+   "attributionUrl": "https://arxiv.org/abs/2612.45097",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

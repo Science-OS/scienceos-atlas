@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45170",
+ "ids": {
+  "arxiv": "2612.45170"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/92/9248937e2f5ccb1d46486d6f37f6a321ced82406d69f1a798a0d4fd5e44d7898.jpg",
+   "hosted": true,
+   "sha256": "9248937e2f5ccb1d46486d6f37f6a321ced82406d69f1a798a0d4fd5e44d7898",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45170",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ewsey Obzherin et al., arXiv:2612.45170",
+   "attributionUrl": "https://arxiv.org/abs/2612.45170",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

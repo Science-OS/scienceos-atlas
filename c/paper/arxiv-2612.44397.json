@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44397",
+ "ids": {
+  "arxiv": "2612.44397"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/10/10aa8198bfbf1c3d25c1305d7a7a28969315a3ffd00e6ae947fc6843ec36f1de.jpg",
+   "hosted": true,
+   "sha256": "10aa8198bfbf1c3d25c1305d7a7a28969315a3ffd00e6ae947fc6843ec36f1de",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44397",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yecheng Wu et al., arXiv:2612.44397",
+   "attributionUrl": "https://arxiv.org/abs/2612.44397",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

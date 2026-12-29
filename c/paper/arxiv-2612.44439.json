@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44439",
+ "ids": {
+  "arxiv": "2612.44439"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/2a/2a53871edea02e7042126134bea6e3e32e6b444564b6c6a8ec0624f9018f55fb.jpg",
+   "hosted": true,
+   "sha256": "2a53871edea02e7042126134bea6e3e32e6b444564b6c6a8ec0624f9018f55fb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44439",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Alexandros Benetatos et al., arXiv:2612.44439",
+   "attributionUrl": "https://arxiv.org/abs/2612.44439",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

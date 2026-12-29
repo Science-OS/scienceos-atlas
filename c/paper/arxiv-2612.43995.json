@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.43995",
+ "ids": {
+  "arxiv": "2612.43995"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/e4/e43448e8e2a4089801da66bb7443d96d1d0c91d2e0c4515db745eb590f59252e.jpg",
+   "hosted": true,
+   "sha256": "e43448e8e2a4089801da66bb7443d96d1d0c91d2e0c4515db745eb590f59252e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.43995",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Shuvodeep De, arXiv:2612.43995",
+   "attributionUrl": "https://arxiv.org/abs/2612.43995",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

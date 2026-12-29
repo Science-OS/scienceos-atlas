@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45336",
+ "ids": {
+  "arxiv": "2612.45336"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/fa/fa465c2481abb6f9da0e6b1fc3cb5eb9fc6c2ee4fa348bbfb1e222bb2bae6453.jpg",
+   "hosted": true,
+   "sha256": "fa465c2481abb6f9da0e6b1fc3cb5eb9fc6c2ee4fa348bbfb1e222bb2bae6453",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45336",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Dante Kalise et al., arXiv:2612.45336",
+   "attributionUrl": "https://arxiv.org/abs/2612.45336",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

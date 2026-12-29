@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q660856",
+ "ids": {
+  "wikidata": "Q660856",
+  "ror": "057gnqw22"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.iutoic-dhaka.edu/favicon/android-icon-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.iutoic-dhaka.edu/",
+   "attributionUrl": "http://www.iutoic-dhaka.edu/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

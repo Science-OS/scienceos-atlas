@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.41976",
+ "ids": {
+  "arxiv": "2612.41976"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/45/4598a1a7462c9082bc2aec7e48825da5f834178decea0ec82a1f97884ff75d73.jpg",
+   "hosted": true,
+   "sha256": "4598a1a7462c9082bc2aec7e48825da5f834178decea0ec82a1f97884ff75d73",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.41976",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Rongjie Huang et al., arXiv:2612.41976",
+   "attributionUrl": "https://arxiv.org/abs/2612.41976",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

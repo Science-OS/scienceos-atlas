@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44020",
+ "ids": {
+  "arxiv": "2612.44020"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7d/7db5f90afd53e17b8fbb08b896cd888b61515f816a3b614ca2a1f6127f523e16.jpg",
+   "hosted": true,
+   "sha256": "7db5f90afd53e17b8fbb08b896cd888b61515f816a3b614ca2a1f6127f523e16",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44020",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Emmanuel A. Olowe et al., arXiv:2612.44020",
+   "attributionUrl": "https://arxiv.org/abs/2612.44020",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

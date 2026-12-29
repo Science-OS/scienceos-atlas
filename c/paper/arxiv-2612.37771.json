@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.37771",
+ "ids": {
+  "arxiv": "2612.37771"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ed/ed58f56021954ada4f3990ac2695b2d51ee9d1e37dfb50917d9294da6cf27304.jpg",
+   "hosted": true,
+   "sha256": "ed58f56021954ada4f3990ac2695b2d51ee9d1e37dfb50917d9294da6cf27304",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.37771",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Shashwat Goel et al., arXiv:2612.37771",
+   "attributionUrl": "https://arxiv.org/abs/2612.37771",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01fdfdf14",
+ "ids": {
+  "ror": "01fdfdf14"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.econometricsociety.org/xapple-touch-icon.png.pagespeed.ic.vX0qa5-SS_.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.econometricsociety.org/",
+   "attributionUrl": "https://www.econometricsociety.org/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

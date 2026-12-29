@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44940",
+ "ids": {
+  "arxiv": "2612.44940"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d3/d35554df71d1c4907f9439bfebf8f02e90b3aee58c296c62492e40208f547719.jpg",
+   "hosted": true,
+   "sha256": "d35554df71d1c4907f9439bfebf8f02e90b3aee58c296c62492e40208f547719",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44940",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Maohua Li et al., arXiv:2612.44940",
+   "attributionUrl": "https://arxiv.org/abs/2612.44940",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

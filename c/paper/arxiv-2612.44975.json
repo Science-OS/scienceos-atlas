@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44975",
+ "ids": {
+  "arxiv": "2612.44975"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/22/22a93fe7d712a857eeb81ee8b5a5007e83b61c45152ec2965d3719e21b50d9e8.jpg",
+   "hosted": true,
+   "sha256": "22a93fe7d712a857eeb81ee8b5a5007e83b61c45152ec2965d3719e21b50d9e8",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44975",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yu-Shiou Willy Lin et al., arXiv:2612.44975",
+   "attributionUrl": "https://arxiv.org/abs/2612.44975",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q5649339",
+ "ids": {
+  "wikidata": "Q5649339",
+  "ror": "05w54hk79"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/dc/dc0452a179b76d17eeb4f631f46ca253ba4a89d5a2f25e87551aca6b6426adb2.webp",
+   "hosted": true,
+   "sha256": "dc0452a179b76d17eeb4f631f46ca253ba4a89d5a2f25e87551aca6b6426adb2",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vietnam_National_University_Logo.svg",
+   "license": "Public domain",
+   "attribution": "Vietnam National University, Hanoi.",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Vietnam_National_University_Logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

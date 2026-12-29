@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04z49n283",
+ "ids": {
+  "wikidata": "Q1393265",
+  "ror": "04z49n283"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.fairfield.edu/_assets/favicons/apple-touch-icon.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://fairfield.edu",
+   "attributionUrl": "https://fairfield.edu",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45090",
+ "ids": {
+  "arxiv": "2612.45090"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/84/84bfe9d482b5513a5b1df2ba466a465300cd3dbbe1187e66a15ca78437c88c91.jpg",
+   "hosted": true,
+   "sha256": "84bfe9d482b5513a5b1df2ba466a465300cd3dbbe1187e66a15ca78437c88c91",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45090",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Xu Lin, arXiv:2612.45090",
+   "attributionUrl": "https://arxiv.org/abs/2612.45090",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

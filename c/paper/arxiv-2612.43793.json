@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.43793",
+ "ids": {
+  "arxiv": "2612.43793"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/94/94a3338e2fa013db56a820784366d175d5d7a36946a22596e1e8cffd86b487bf.jpg",
+   "hosted": true,
+   "sha256": "94a3338e2fa013db56a820784366d175d5d7a36946a22596e1e8cffd86b487bf",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.43793",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kun He et al., arXiv:2612.43793",
+   "attributionUrl": "https://arxiv.org/abs/2612.43793",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

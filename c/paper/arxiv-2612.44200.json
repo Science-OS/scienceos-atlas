@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44200",
+ "ids": {
+  "arxiv": "2612.44200"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/43/43b1a9275bb96823b5479c23be4787a585cd5536bc24d1f4861989ca192ae9c2.jpg",
+   "hosted": true,
+   "sha256": "43b1a9275bb96823b5479c23be4787a585cd5536bc24d1f4861989ca192ae9c2",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44200",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Steve Hanneke et al., arXiv:2612.44200",
+   "attributionUrl": "https://arxiv.org/abs/2612.44200",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

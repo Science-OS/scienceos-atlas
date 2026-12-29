@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.43859",
+ "ids": {
+  "arxiv": "2612.43859"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/96/963d9f82b9bb9d3c71e9a31b78b2c730f0e333723b5ade4a74404bbda954cd40.jpg",
+   "hosted": true,
+   "sha256": "963d9f82b9bb9d3c71e9a31b78b2c730f0e333723b5ade4a74404bbda954cd40",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.43859",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Thomas Vecchiato et al., arXiv:2612.43859",
+   "attributionUrl": "https://arxiv.org/abs/2612.43859",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

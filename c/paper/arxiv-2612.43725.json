@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.43725",
+ "ids": {
+  "arxiv": "2612.43725"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a6/a6825a162ae831a3d40ac8071345d8a224e301dea5411a99cd5f41dbc9f2387d.jpg",
+   "hosted": true,
+   "sha256": "a6825a162ae831a3d40ac8071345d8a224e301dea5411a99cd5f41dbc9f2387d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.43725",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Masoud Ataei et al., arXiv:2612.43725",
+   "attributionUrl": "https://arxiv.org/abs/2612.43725",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}

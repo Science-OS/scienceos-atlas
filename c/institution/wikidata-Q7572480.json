@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q7572480",
+ "ids": {
+  "wikidata": "Q7572480",
+  "ror": "046a9q865"
+ },
+ "updatedAt": "2026-12-29T13:47:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/79/79881f111944d8fad5d78d2ff1d8716197c9cf65ca52ffb4edaf52d1a7a598ca.webp",
+   "hosted": true,
+   "sha256": "79881f111944d8fad5d78d2ff1d8716197c9cf65ca52ffb4edaf52d1a7a598ca",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 126,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Space_Science_Institute_logo.svg",
+   "license": "Public domain",
+   "attribution": "Space Science Institute",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Space_Science_Institute_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-29T13:47:56Z"
+  }
+ ]
+}
