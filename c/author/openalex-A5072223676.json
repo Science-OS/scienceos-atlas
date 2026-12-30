@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5072223676",
+ "ids": {
+  "orcid": "0000-0003-2114-6677",
+  "wikidata": "Q42728962",
+  "openalex": "A5072223676"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/1f/1f8ff307277fde5ff50d771bb2168314836af55327044d1e2361f6fd8b279afa.webp",
+   "hosted": true,
+   "sha256": "1f8ff307277fde5ff50d771bb2168314836af55327044d1e2361f6fd8b279afa",
+   "mime": "image/webp",
+   "width": 202,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kavita_Ramanan.jpg",
+   "license": "CC BY-SA 2.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "attribution": "Schmid, Renate",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kavita_Ramanan.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.40754",
+ "ids": {
+  "arxiv": "2612.40754"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/86/86c4fde351fa6fee51a7b57a74026ded637da4004e62535328b640baa06c5233.jpg",
+   "hosted": true,
+   "sha256": "86c4fde351fa6fee51a7b57a74026ded637da4004e62535328b640baa06c5233",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.40754",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Sneha Deshmukh, arXiv:2612.40754",
+   "attributionUrl": "https://arxiv.org/abs/2612.40754",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

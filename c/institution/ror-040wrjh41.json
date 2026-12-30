@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-040wrjh41",
+ "ids": {
+  "ror": "040wrjh41"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fbuc.edu.om%2Fen%2Fdefault.aspx&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://buc.edu.om/en/default.aspx",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

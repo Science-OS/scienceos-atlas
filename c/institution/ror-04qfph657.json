@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04qfph657",
+ "ids": {
+  "wikidata": "Q495331",
+  "ror": "04qfph657"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d3/d321876245487edafa678cae0e7758cbde5b64349c4e3b9cb1ec1b469b6635d1.webp",
+   "hosted": true,
+   "sha256": "d321876245487edafa678cae0e7758cbde5b64349c4e3b9cb1ec1b469b6635d1",
+   "mime": "image/webp",
+   "width": 183,
+   "height": 60,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kitech.gif",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Renovatio1005",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Kitech.gif",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

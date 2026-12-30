@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.46444",
+ "ids": {
+  "arxiv": "2612.46444"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c5/c504bd93e29f5dd0f8ed75335a876877d9b84f13ca4596125619037c5805425a.jpg",
+   "hosted": true,
+   "sha256": "c504bd93e29f5dd0f8ed75335a876877d9b84f13ca4596125619037c5805425a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.46444",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Aryama V Murthy et al., arXiv:2612.46444",
+   "attributionUrl": "https://arxiv.org/abs/2612.46444",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

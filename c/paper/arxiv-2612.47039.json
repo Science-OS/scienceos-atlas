@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47039",
+ "ids": {
+  "arxiv": "2612.47039"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8d/8db48c3bf99ba9b3b562fd907c9e7c93d941b09d1358549ec797c35fc49ddbe0.jpg",
+   "hosted": true,
+   "sha256": "8db48c3bf99ba9b3b562fd907c9e7c93d941b09d1358549ec797c35fc49ddbe0",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47039",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Anubhav Pandey, arXiv:2612.47039",
+   "attributionUrl": "https://arxiv.org/abs/2612.47039",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

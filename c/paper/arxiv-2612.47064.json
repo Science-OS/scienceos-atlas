@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47064",
+ "ids": {
+  "arxiv": "2612.47064"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8d/8d255561c057ad0cb8a58bf97de3bbf8b3a15d4d860de8a86b51a0b0c7748c31.jpg",
+   "hosted": true,
+   "sha256": "8d255561c057ad0cb8a58bf97de3bbf8b3a15d4d860de8a86b51a0b0c7748c31",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47064",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Kai Ruan et al., arXiv:2612.47064",
+   "attributionUrl": "https://arxiv.org/abs/2612.47064",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

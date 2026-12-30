@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45805",
+ "ids": {
+  "arxiv": "2612.45805"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7f/7fde2d592c37c23f60138a83c2158ce4bdbd6ff3910f0a310a76eb01d6580323.jpg",
+   "hosted": true,
+   "sha256": "7fde2d592c37c23f60138a83c2158ce4bdbd6ff3910f0a310a76eb01d6580323",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45805",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Omid Shams Solari, arXiv:2612.45805",
+   "attributionUrl": "https://arxiv.org/abs/2612.45805",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

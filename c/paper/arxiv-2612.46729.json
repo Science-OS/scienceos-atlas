@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.46729",
+ "ids": {
+  "arxiv": "2612.46729"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/da/da7b4a81ea608463eae51a8247b8c1a431fcd58f23ccbe4a55ed7e7ede78b30a.jpg",
+   "hosted": true,
+   "sha256": "da7b4a81ea608463eae51a8247b8c1a431fcd58f23ccbe4a55ed7e7ede78b30a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.46729",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Heather A. Harrington et al., arXiv:2612.46729",
+   "attributionUrl": "https://arxiv.org/abs/2612.46729",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

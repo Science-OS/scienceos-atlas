@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.46428",
+ "ids": {
+  "arxiv": "2612.46428"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f8/f8231cf2ae15568750b3960f4654fe7b52ba288d92a7e519e21615a732fc690e.jpg",
+   "hosted": true,
+   "sha256": "f8231cf2ae15568750b3960f4654fe7b52ba288d92a7e519e21615a732fc690e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.46428",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Erik Jansson et al., arXiv:2612.46428",
+   "attributionUrl": "https://arxiv.org/abs/2612.46428",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

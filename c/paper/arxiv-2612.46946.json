@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.46946",
+ "ids": {
+  "arxiv": "2612.46946"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/96/96f01f1b94d3b40ef54bc54b376f890a0e9ca4b29f3dab9912ebf68dd953924a.jpg",
+   "hosted": true,
+   "sha256": "96f01f1b94d3b40ef54bc54b376f890a0e9ca4b29f3dab9912ebf68dd953924a",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.46946",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Luisa Plato et al., arXiv:2612.46946",
+   "attributionUrl": "https://arxiv.org/abs/2612.46946",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

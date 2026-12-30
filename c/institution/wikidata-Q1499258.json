@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1499258",
+ "ids": {
+  "wikidata": "Q1499258",
+  "ror": "04d23a975"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a1/a16482e299b19e92f4c8bf6b5686423b98c205ebd1333f462a22f9834e62a71f.webp",
+   "hosted": true,
+   "sha256": "a16482e299b19e92f4c8bf6b5686423b98c205ebd1333f462a22f9834e62a71f",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 171,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Naval_Research_Laboratory_Logo.png",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Wikimedia Commons",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Naval_Research_Laboratory_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

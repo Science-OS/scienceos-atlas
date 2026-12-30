@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.21216",
+ "ids": {
+  "arxiv": "2612.21216"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d5/d5ea4e6d4baff5ecca6017bebff284d7095956f7f381e4a0ad5bc62a3d0b480f.jpg",
+   "hosted": true,
+   "sha256": "d5ea4e6d4baff5ecca6017bebff284d7095956f7f381e4a0ad5bc62a3d0b480f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.21216",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Tomer Karmazin et al., arXiv:2612.21216",
+   "attributionUrl": "https://arxiv.org/abs/2612.21216",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

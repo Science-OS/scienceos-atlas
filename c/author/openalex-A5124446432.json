@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5124446432",
+ "ids": {
+  "orcid": "0000-0002-3861-7685",
+  "wikidata": "Q26709023",
+  "openalex": "A5124446432"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0f/0f7ab704fecde0aebb4e6c9fe773dfdea5ceebc25a2e651cb13a8fe1bf064530.webp",
+   "hosted": true,
+   "sha256": "0f7ab704fecde0aebb4e6c9fe773dfdea5ceebc25a2e651cb13a8fe1bf064530",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 144,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Klaus-Robert_M%C3%BCller_Oberwolfach_2026.jpg",
+   "license": "CC BY-SA 2.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "attribution": "Tatjana Ruf",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Klaus-Robert_M%C3%BCller_Oberwolfach_2026.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

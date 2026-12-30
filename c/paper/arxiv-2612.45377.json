@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45377",
+ "ids": {
+  "arxiv": "2612.45377"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/eb/eb5acf64c5e9a53c263ffe2ee35fd1c2e5788810e239959a32fb24b497818b30.jpg",
+   "hosted": true,
+   "sha256": "eb5acf64c5e9a53c263ffe2ee35fd1c2e5788810e239959a32fb24b497818b30",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45377",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chongyu Fan et al., arXiv:2612.45377",
+   "attributionUrl": "https://arxiv.org/abs/2612.45377",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

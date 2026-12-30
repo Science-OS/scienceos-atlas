@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.46651",
+ "ids": {
+  "arxiv": "2612.46651"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8e/8e2cd790283ec35511b03636d339cbdfcf6c1b0d247e836a8d4dfb8fd1b1b38d.jpg",
+   "hosted": true,
+   "sha256": "8e2cd790283ec35511b03636d339cbdfcf6c1b0d247e836a8d4dfb8fd1b1b38d",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.46651",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Yongcun Song et al., arXiv:2612.46651",
+   "attributionUrl": "https://arxiv.org/abs/2612.46651",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

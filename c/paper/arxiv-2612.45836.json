@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45836",
+ "ids": {
+  "arxiv": "2612.45836"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7e/7ee6467f6289ea092104cfaf7d8da556d681b9b922514c38bb92c52e795eba35.jpg",
+   "hosted": true,
+   "sha256": "7ee6467f6289ea092104cfaf7d8da556d681b9b922514c38bb92c52e795eba35",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45836",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Rohan Hore et al., arXiv:2612.45836",
+   "attributionUrl": "https://arxiv.org/abs/2612.45836",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

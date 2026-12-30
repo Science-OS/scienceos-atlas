@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.44936",
+ "ids": {
+  "arxiv": "2612.44936"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/94/94971eac4ae94c1c343e10a07c284cf62fea3b5bcd79deb135273e3d8ea1ea9b.jpg",
+   "hosted": true,
+   "sha256": "94971eac4ae94c1c343e10a07c284cf62fea3b5bcd79deb135273e3d8ea1ea9b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.44936",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mahir Labib Dihan et al., arXiv:2612.44936",
+   "attributionUrl": "https://arxiv.org/abs/2612.44936",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

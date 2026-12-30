@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04t6zpd80",
+ "ids": {
+  "wikidata": "Q11524699",
+  "ror": "04t6zpd80"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.iis.u-tokyo.ac.jp%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://www.iis.u-tokyo.ac.jp/",
+   "confidence": 0.5,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}

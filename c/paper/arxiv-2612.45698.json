@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.45698",
+ "ids": {
+  "arxiv": "2612.45698"
+ },
+ "updatedAt": "2026-12-30T13:00:06Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8f/8f66dc82f345c4eb3bcfd1376830d1536aac43fd4cb6b26ca12e2ec3bd261e35.jpg",
+   "hosted": true,
+   "sha256": "8f66dc82f345c4eb3bcfd1376830d1536aac43fd4cb6b26ca12e2ec3bd261e35",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.45698",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chris Guiver, arXiv:2612.45698",
+   "attributionUrl": "https://arxiv.org/abs/2612.45698",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-30T13:00:06Z"
+  }
+ ]
+}
