@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03exthx58",
+ "ids": {
+  "wikidata": "Q54485122",
+  "ror": "03exthx58"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/32/3223c507fbdb969533abe2e2c7d3906db251907ab6ee624b69da615ee4730232.webp",
+   "hosted": true,
+   "sha256": "3223c507fbdb969533abe2e2c7d3906db251907ab6ee624b69da615ee4730232",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 93,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_FernUniDistance_medium.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "UniDistance Suisse",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_FernUniDistance_medium.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

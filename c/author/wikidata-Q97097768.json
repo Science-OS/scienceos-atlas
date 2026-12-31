@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q97097768",
+ "ids": {
+  "orcid": "0000-0002-8442-602X",
+  "wikidata": "Q97097768",
+  "openalex": "A5019106673",
+  "github": "pminervini"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/pminervini.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @pminervini",
+   "attributionUrl": "https://github.com/pminervini",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

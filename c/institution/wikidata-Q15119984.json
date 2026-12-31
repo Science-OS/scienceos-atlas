@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q15119984",
+ "ids": {
+  "wikidata": "Q15119984",
+  "ror": "033198s46"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.ip.mpg.de/_assets/502218ae170e987f27bef4a713fc4f18/favicon_package/apple-touch-icon.png?1778493234",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.ip.mpg.de/",
+   "attributionUrl": "http://www.ip.mpg.de/",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

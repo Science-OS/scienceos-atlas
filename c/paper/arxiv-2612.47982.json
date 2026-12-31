@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47982",
+ "ids": {
+  "arxiv": "2612.47982"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d9/d91a6320101fdf0a1453096a2a3fac366644e4077d355d48f996c7331a9d4896.jpg",
+   "hosted": true,
+   "sha256": "d91a6320101fdf0a1453096a2a3fac366644e4077d355d48f996c7331a9d4896",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47982",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "John O. et al., arXiv:2612.47982",
+   "attributionUrl": "https://arxiv.org/abs/2612.47982",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

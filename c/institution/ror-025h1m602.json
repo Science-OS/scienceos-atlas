@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-025h1m602",
+ "ids": {
+  "wikidata": "Q41765",
+  "ror": "025h1m602"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/14/147ec8551ec98d8e3b9f37ace2e15a748eee6f85495f09802bb886c9fce4ce83.webp",
+   "hosted": true,
+   "sha256": "147ec8551ec98d8e3b9f37ace2e15a748eee6f85495f09802bb886c9fce4ce83",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 92,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Konkuk_University_logotype.png",
+   "license": "Public domain",
+   "attribution": "Konkuk University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Konkuk_University_logotype.png",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

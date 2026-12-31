@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01qtp1053",
+ "ids": {
+  "wikidata": "Q273536",
+  "ror": "01qtp1053"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/27/27bf536f64a68921e4fc9ce41094efdf5f8c33da8646fb45119f7850ae1325ea.webp",
+   "hosted": true,
+   "sha256": "27bf536f64a68921e4fc9ce41094efdf5f8c33da8646fb45119f7850ae1325ea",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 194,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Paris_School_of_Economics_-_PSE.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "S. Riffe - PSE",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Paris_School_of_Economics_-_PSE.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

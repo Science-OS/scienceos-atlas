@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.48731",
+ "ids": {
+  "arxiv": "2612.48731"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b4/b493af59b4f16397aa5f1e69365eca6551124c0600138502ffbe5e695cac3016.jpg",
+   "hosted": true,
+   "sha256": "b493af59b4f16397aa5f1e69365eca6551124c0600138502ffbe5e695cac3016",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.48731",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hongcheng Gao et al., arXiv:2612.48731",
+   "attributionUrl": "https://arxiv.org/abs/2612.48731",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

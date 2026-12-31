@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.43775",
+ "ids": {
+  "arxiv": "2612.43775"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ac/ac170b924e505a9ccf91a1b58490f6b1cdbc7944f759fa54b64af974d50cba5c.jpg",
+   "hosted": true,
+   "sha256": "ac170b924e505a9ccf91a1b58490f6b1cdbc7944f759fa54b64af974d50cba5c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.43775",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Bin Xia et al., arXiv:2612.43775",
+   "attributionUrl": "https://arxiv.org/abs/2612.43775",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

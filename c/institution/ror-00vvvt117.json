@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-00vvvt117",
+ "ids": {
+  "wikidata": "Q482735",
+  "ror": "00vvvt117"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/89/8929d7c75b99d5c573dcd14ffd08575fbddd723de231e5de5771c8b7d5ac2902.webp",
+   "hosted": true,
+   "sha256": "8929d7c75b99d5c573dcd14ffd08575fbddd723de231e5de5771c8b7d5ac2902",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 43,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Log01_l_01.gif",
+   "license": "Public domain",
+   "attribution": "Sookmyung Women's Universtiy",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Log01_l_01.gif",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

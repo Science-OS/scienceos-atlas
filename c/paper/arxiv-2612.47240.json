@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47240",
+ "ids": {
+  "arxiv": "2612.47240"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/6f/6f7bd927fd5f0507f2e4c7e899bfaa2577db8d7eaa5380c9894223b29051c219.jpg",
+   "hosted": true,
+   "sha256": "6f7bd927fd5f0507f2e4c7e899bfaa2577db8d7eaa5380c9894223b29051c219",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47240",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Faisal Ladhak et al., arXiv:2612.47240",
+   "attributionUrl": "https://arxiv.org/abs/2612.47240",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

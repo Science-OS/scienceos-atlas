@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02ymw8z06",
+ "ids": {
+  "wikidata": "Q579968",
+  "ror": "02ymw8z06"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/76/76c437a080f4a16558c96396b23bb2a8577dafec6bfddc5e2c984e43e487b3ab.webp",
+   "hosted": true,
+   "sha256": "76c437a080f4a16558c96396b23bb2a8577dafec6bfddc5e2c984e43e487b3ab",
+   "mime": "image/webp",
+   "width": 216,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Missouri_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of Missouri",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_Missouri_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

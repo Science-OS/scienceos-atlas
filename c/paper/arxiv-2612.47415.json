@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47415",
+ "ids": {
+  "arxiv": "2612.47415"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/90/90d2bb860188946f5c59a6393b618c0126d2fbed6af34b1c777dbbd8eb7ddb97.jpg",
+   "hosted": true,
+   "sha256": "90d2bb860188946f5c59a6393b618c0126d2fbed6af34b1c777dbbd8eb7ddb97",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47415",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Vladimir Yankovskiy, arXiv:2612.47415",
+   "attributionUrl": "https://arxiv.org/abs/2612.47415",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

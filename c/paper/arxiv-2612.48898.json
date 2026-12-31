@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.48898",
+ "ids": {
+  "arxiv": "2612.48898"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ec/ec04aabfba8ebfae8a37f1ddd7e35fa1da352db919d14f022d5b6fe294512ffb.jpg",
+   "hosted": true,
+   "sha256": "ec04aabfba8ebfae8a37f1ddd7e35fa1da352db919d14f022d5b6fe294512ffb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.48898",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Noé Y. Flandre et al., arXiv:2612.48898",
+   "attributionUrl": "https://arxiv.org/abs/2612.48898",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

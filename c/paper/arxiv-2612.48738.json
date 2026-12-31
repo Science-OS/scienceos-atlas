@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.48738",
+ "ids": {
+  "arxiv": "2612.48738"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/43/4305469385796ef7d9dbfea2090f377086ef5b9278cf1f863e02d02a51f597ff.jpg",
+   "hosted": true,
+   "sha256": "4305469385796ef7d9dbfea2090f377086ef5b9278cf1f863e02d02a51f597ff",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.48738",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Eghbal Rahimikia et al., arXiv:2612.48738",
+   "attributionUrl": "https://arxiv.org/abs/2612.48738",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

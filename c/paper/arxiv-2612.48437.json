@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.48437",
+ "ids": {
+  "arxiv": "2612.48437"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ef/efb976ed29288f473404fae782d7aafc0154e3117962fc0a3a3b913f37b5d30b.jpg",
+   "hosted": true,
+   "sha256": "efb976ed29288f473404fae782d7aafc0154e3117962fc0a3a3b913f37b5d30b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.48437",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Iosif Lytras, arXiv:2612.48437",
+   "attributionUrl": "https://arxiv.org/abs/2612.48437",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

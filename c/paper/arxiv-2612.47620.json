@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47620",
+ "ids": {
+  "arxiv": "2612.47620"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c2/c27b3c0549f9f3dfaf49dbdb1e79d89397094744b03de6078fb56e4633466fad.jpg",
+   "hosted": true,
+   "sha256": "c27b3c0549f9f3dfaf49dbdb1e79d89397094744b03de6078fb56e4633466fad",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47620",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "The LYNIC Project Team, arXiv:2612.47620",
+   "attributionUrl": "https://arxiv.org/abs/2612.47620",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

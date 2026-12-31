@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.41708",
+ "ids": {
+  "arxiv": "2612.41708"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/63/63c1472c8900b3c3ef3f6aed611f198e4cb97bb62e6bd552affdbc6f4c3e85d4.jpg",
+   "hosted": true,
+   "sha256": "63c1472c8900b3c3ef3f6aed611f198e4cb97bb62e6bd552affdbc6f4c3e85d4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.41708",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Furkan Yilmaz et al., arXiv:2612.41708",
+   "attributionUrl": "https://arxiv.org/abs/2612.41708",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

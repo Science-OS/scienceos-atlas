@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47800",
+ "ids": {
+  "arxiv": "2612.47800"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/06/06a8f4af722bda4d5fc526f9f727094b4f4e143d1ebd202738e40cac66092782.jpg",
+   "hosted": true,
+   "sha256": "06a8f4af722bda4d5fc526f9f727094b4f4e143d1ebd202738e40cac66092782",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47800",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Chak-Wing Mak et al., arXiv:2612.47800",
+   "attributionUrl": "https://arxiv.org/abs/2612.47800",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

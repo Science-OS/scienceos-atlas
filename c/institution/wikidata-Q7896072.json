@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q7896072",
+ "ids": {
+  "wikidata": "Q7896072",
+  "ror": "05sbm1c04"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://upnjatim.ac.id/wp-content/uploads/2025/05/cropped-logo-1-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.upnjatim.ac.id",
+   "attributionUrl": "https://www.upnjatim.ac.id",
+   "confidence": 0.7,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

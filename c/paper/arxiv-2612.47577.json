@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47577",
+ "ids": {
+  "arxiv": "2612.47577"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/39/391c323010080875c79b5c2ceed71c1bd5d70f43ea119ff78622b8074581cbc4.jpg",
+   "hosted": true,
+   "sha256": "391c323010080875c79b5c2ceed71c1bd5d70f43ea119ff78622b8074581cbc4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47577",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Peter Reinhard Hansen, arXiv:2612.47577",
+   "attributionUrl": "https://arxiv.org/abs/2612.47577",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

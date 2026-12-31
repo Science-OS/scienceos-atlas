@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47753",
+ "ids": {
+  "arxiv": "2612.47753"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/74/7444c84b4f27831c796c6bb8551c9e140a9f4f9284ff486eb1944aea5fb6b15f.jpg",
+   "hosted": true,
+   "sha256": "7444c84b4f27831c796c6bb8551c9e140a9f4f9284ff486eb1944aea5fb6b15f",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47753",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Qing Su et al., arXiv:2612.47753",
+   "attributionUrl": "https://arxiv.org/abs/2612.47753",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.48342",
+ "ids": {
+  "arxiv": "2612.48342"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d7/d71b57d8180614f53386a9de3489a2c98b75b9a10c34ff7d4ee3e9ed84c390a4.jpg",
+   "hosted": true,
+   "sha256": "d71b57d8180614f53386a9de3489a2c98b75b9a10c34ff7d4ee3e9ed84c390a4",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.48342",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Leonhard Kestel et al., arXiv:2612.48342",
+   "attributionUrl": "https://arxiv.org/abs/2612.48342",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}

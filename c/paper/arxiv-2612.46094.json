@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.46094",
+ "ids": {
+  "arxiv": "2612.46094"
+ },
+ "updatedAt": "2026-12-31T13:19:56Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/61/6169bb07388a9081d668edb6f62daa04e18ff80bf131e5f6e3b322351416f281.jpg",
+   "hosted": true,
+   "sha256": "6169bb07388a9081d668edb6f62daa04e18ff80bf131e5f6e3b322351416f281",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.46094",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ahmed Bahloul, arXiv:2612.46094",
+   "attributionUrl": "https://arxiv.org/abs/2612.46094",
+   "confidence": 1.0,
+   "fetchedAt": "2026-12-31T13:19:56Z"
+  }
+ ]
+}
