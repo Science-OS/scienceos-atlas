@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q39412547",
+ "ids": {
+  "wikidata": "Q39412547",
+  "ror": "04axnyp10"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fsemiconductor.samsung.com%2Fsait%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://semiconductor.samsung.com/sait/",
+   "confidence": 0.5,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

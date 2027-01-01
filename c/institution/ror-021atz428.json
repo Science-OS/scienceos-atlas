@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-021atz428",
+ "ids": {
+  "ror": "021atz428"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.nicenergy.com%2Fen%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.nicenergy.com/en/",
+   "confidence": 0.5,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

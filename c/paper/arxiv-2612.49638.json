@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49638",
+ "ids": {
+  "arxiv": "2612.49638"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/85/8586985e15e8e487a0f7fe9ac5cef39ce6fca28ad87dc0f051bd4aee55086e1e.jpg",
+   "hosted": true,
+   "sha256": "8586985e15e8e487a0f7fe9ac5cef39ce6fca28ad87dc0f051bd4aee55086e1e",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49638",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Anqi Zhang et al., arXiv:2612.49638",
+   "attributionUrl": "https://arxiv.org/abs/2612.49638",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.47935",
+ "ids": {
+  "arxiv": "2612.47935"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/75/751f97f9e8ac26be44e1118158993a9c13007593e5c0e075bdd2051143a91c57.jpg",
+   "hosted": true,
+   "sha256": "751f97f9e8ac26be44e1118158993a9c13007593e5c0e075bdd2051143a91c57",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.47935",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Weifeng Lin et al., arXiv:2612.47935",
+   "attributionUrl": "https://arxiv.org/abs/2612.47935",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

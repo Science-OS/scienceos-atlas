@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.50538",
+ "ids": {
+  "arxiv": "2612.50538"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a1/a1f3143bfd2e088d9a544cc38d35d4d0b0ef9b285c352151a3de7e1e54584cd9.jpg",
+   "hosted": true,
+   "sha256": "a1f3143bfd2e088d9a544cc38d35d4d0b0ef9b285c352151a3de7e1e54584cd9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.50538",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Alexandre L. M. Levada, arXiv:2612.50538",
+   "attributionUrl": "https://arxiv.org/abs/2612.50538",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q62631365",
+ "ids": {
+  "orcid": "0000-0001-5044-6113",
+  "wikidata": "Q62631365",
+  "openalex": "A5020346319"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/56/566e40c0e7bdea3c05298879af92620582351ade380deb423e30dab5ba94265d.webp",
+   "hosted": true,
+   "sha256": "566e40c0e7bdea3c05298879af92620582351ade380deb423e30dab5ba94265d",
+   "mime": "image/webp",
+   "width": 192,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ETH-BIB-Renner%2C_Renato_%281974-%29-Portr_17905.tif",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Giulia Marthaler",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Renner,_Renato_(1974-)-Portr_17905.tif",
+   "confidence": 0.95,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

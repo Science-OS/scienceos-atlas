@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5066229916",
+ "ids": {
+  "orcid": "0000-0001-7363-4299",
+  "wikidata": "Q130785319",
+  "openalex": "A5066229916",
+  "github": "chkern"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/chkern.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @chkern",
+   "attributionUrl": "https://github.com/chkern",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

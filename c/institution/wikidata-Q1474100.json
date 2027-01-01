@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1474100",
+ "ids": {
+  "wikidata": "Q1474100",
+  "ror": "04zjtrb98"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/0d/0d0e59cf950662c4e2eae63c9bf229c353daee78d33e7ef4f7f56b5979e951a6.webp",
+   "hosted": true,
+   "sha256": "0d0e59cf950662c4e2eae63c9bf229c353daee78d33e7ef4f7f56b5979e951a6",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 106,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Dominion_University_Logo.png",
+   "license": "Public domain",
+   "attribution": "Old Dominion University",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Old_Dominion_University_Logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

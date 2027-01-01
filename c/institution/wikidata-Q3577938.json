@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3577938",
+ "ids": {
+  "wikidata": "Q3577938",
+  "ror": "03e8rf594"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3a/3aedf05b284405c3ee991cc5a0a7b269638dbdf7bb05d33e5b7bc8ccfaaf2faa.webp",
+   "hosted": true,
+   "sha256": "3aedf05b284405c3ee991cc5a0a7b269638dbdf7bb05d33e5b7bc8ccfaaf2faa",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 144,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IMT_Mines_Al%C3%A8s.svg",
+   "license": "Public domain",
+   "attribution": "IMT Mines Alès",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:IMT_Mines_Al%C3%A8s.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

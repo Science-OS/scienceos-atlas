@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1349150",
+ "ids": {
+  "wikidata": "Q1349150",
+  "ror": "04855bv47"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.num.edu.mn/wp-content/uploads/2026/05/cropped-LOGO-RGB-01-192x192.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of https://www.num.edu.mn",
+   "attributionUrl": "https://www.num.edu.mn",
+   "confidence": 0.7,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49381",
+ "ids": {
+  "arxiv": "2612.49381"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/49/49716c5c8bbfe2433384a0aa2dff1a7d5997790ba8efe767cfb8c5e338e9c521.jpg",
+   "hosted": true,
+   "sha256": "49716c5c8bbfe2433384a0aa2dff1a7d5997790ba8efe767cfb8c5e338e9c521",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49381",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Carlos Borges et al., arXiv:2612.49381",
+   "attributionUrl": "https://arxiv.org/abs/2612.49381",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

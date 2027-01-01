@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49429",
+ "ids": {
+  "arxiv": "2612.49429"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/26/2683c35754efde253ca504af5c706e4e5ee5c670f1eb567fe9a1549c1f829f7b.jpg",
+   "hosted": true,
+   "sha256": "2683c35754efde253ca504af5c706e4e5ee5c670f1eb567fe9a1549c1f829f7b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49429",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Dejan Čugalj, arXiv:2612.49429",
+   "attributionUrl": "https://arxiv.org/abs/2612.49429",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

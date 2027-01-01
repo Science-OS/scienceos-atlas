@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49406",
+ "ids": {
+  "arxiv": "2612.49406"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/70/70384242e32298d90295f18f1a10b01c1be7626e4e04afd43fc8e269b345ca28.jpg",
+   "hosted": true,
+   "sha256": "70384242e32298d90295f18f1a10b01c1be7626e4e04afd43fc8e269b345ca28",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49406",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Hamish Flynn et al., arXiv:2612.49406",
+   "attributionUrl": "https://arxiv.org/abs/2612.49406",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

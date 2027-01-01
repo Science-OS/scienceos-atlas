@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q2105962",
+ "ids": {
+  "wikidata": "Q2105962",
+  "ror": "04qfh2k37"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fwww.mas.ac.mn%2Findex.php%3Flang%3Dmn&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://www.mas.ac.mn/index.php?lang=mn",
+   "confidence": 0.5,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

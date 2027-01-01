@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49499",
+ "ids": {
+  "arxiv": "2612.49499"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8c/8c2954cf0ed3f4a89483e79b49314c70f049e637712528faf0e4b654607ea2e7.jpg",
+   "hosted": true,
+   "sha256": "8c2954cf0ed3f4a89483e79b49314c70f049e637712528faf0e4b654607ea2e7",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 889,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49499",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Pilhwa Lee, arXiv:2612.49499",
+   "attributionUrl": "https://arxiv.org/abs/2612.49499",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

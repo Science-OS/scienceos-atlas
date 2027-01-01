@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49400",
+ "ids": {
+  "arxiv": "2612.49400"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a3/a3b1a9915ac29dfa2cbcb8422b7c9e0fab4c6b5a0b22d8e6039c36b9eac5721c.jpg",
+   "hosted": true,
+   "sha256": "a3b1a9915ac29dfa2cbcb8422b7c9e0fab4c6b5a0b22d8e6039c36b9eac5721c",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49400",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Abhinav Dubey, arXiv:2612.49400",
+   "attributionUrl": "https://arxiv.org/abs/2612.49400",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

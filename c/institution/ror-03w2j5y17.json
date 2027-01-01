@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-03w2j5y17",
+ "ids": {
+  "wikidata": "Q3696003",
+  "ror": "03w2j5y17"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fnust.edu.pk&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "https://nust.edu.pk",
+   "confidence": 0.5,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

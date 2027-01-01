@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.51143",
+ "ids": {
+  "arxiv": "2612.51143"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c4/c413dbe0935f5e699ac3db259e46d5faa0189843234dd0e430082434299f21ed.jpg",
+   "hosted": true,
+   "sha256": "c413dbe0935f5e699ac3db259e46d5faa0189843234dd0e430082434299f21ed",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.51143",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Daniel Alabi et al., arXiv:2612.51143",
+   "attributionUrl": "https://arxiv.org/abs/2612.51143",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49355",
+ "ids": {
+  "arxiv": "2612.49355"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/b7/b7aae2f49ea6730d5464009f664bcda445aef3f326a2b193e34cb8924a1d86ee.jpg",
+   "hosted": true,
+   "sha256": "b7aae2f49ea6730d5464009f664bcda445aef3f326a2b193e34cb8924a1d86ee",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49355",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Viet Dung Nguyen et al., arXiv:2612.49355",
+   "attributionUrl": "https://arxiv.org/abs/2612.49355",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

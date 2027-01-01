@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49803",
+ "ids": {
+  "arxiv": "2612.49803"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/96/966ccf7a77fc5858eb07e0b11fa7bac9722a9b5897f13c538ad25639ff5151c1.jpg",
+   "hosted": true,
+   "sha256": "966ccf7a77fc5858eb07e0b11fa7bac9722a9b5897f13c538ad25639ff5151c1",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49803",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Wenli Duan et al., arXiv:2612.49803",
+   "attributionUrl": "https://arxiv.org/abs/2612.49803",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q812573",
+ "ids": {
+  "wikidata": "Q812573",
+  "ror": "005781934"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/5c/5c02469f59b2849f4593ed608090e03098b32396a386b6e19ddb1e62ea276271.webp",
+   "hosted": true,
+   "sha256": "5c02469f59b2849f4593ed608090e03098b32396a386b6e19ddb1e62ea276271",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 250,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baylor_Seal.png",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution": "264895578",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Baylor_Seal.png",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

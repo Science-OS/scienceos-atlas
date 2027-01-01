@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5055165096",
+ "ids": {
+  "orcid": "0000-0002-2544-1844",
+  "wikidata": "Q130217781",
+  "openalex": "A5055165096"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/8f/8fa7f3436a928d3a219faaaa35f0514c9f980721c770083c87b5337d3a442944.webp",
+   "hosted": true,
+   "sha256": "8fa7f3436a928d3a219faaaa35f0514c9f980721c770083c87b5337d3a442944",
+   "mime": "image/webp",
+   "width": 205,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sara_Beery_at_AAAS_2025_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "John Sears",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sara_Beery_at_AAAS_2025_01.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

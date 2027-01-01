@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1518473",
+ "ids": {
+  "wikidata": "Q1518473",
+  "ror": "00sse7z02"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/28/2802bc7a16bcdf9b2b54ca3ea9c2bf979f9c708b6b832a8ef69ea3a2b900c4fc.webp",
+   "hosted": true,
+   "sha256": "2802bc7a16bcdf9b2b54ca3ea9c2bf979f9c708b6b832a8ef69ea3a2b900c4fc",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 112,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eurecom.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Eurecom.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

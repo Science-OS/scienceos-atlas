@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q89636905",
+ "ids": {
+  "orcid": "0000-0002-9404-5781",
+  "wikidata": "Q89636905",
+  "openalex": "A5057474033"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/15/153c323168a62acab038da8908de19986bdb87b7ec17ae77699eca9aa9e2b7a9.webp",
+   "hosted": true,
+   "sha256": "153c323168a62acab038da8908de19986bdb87b7ec17ae77699eca9aa9e2b7a9",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 170,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramona_Wolf.jpg",
+   "license": "CC BY-SA 2.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "attribution": "Petra Lein",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ramona_Wolf.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

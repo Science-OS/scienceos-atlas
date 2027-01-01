@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.49486",
+ "ids": {
+  "arxiv": "2612.49486"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/30/30cd99e0708cb0e53e3dc0ceb53bfb8fbbf93c153b2420d6a5671c20916e2983.jpg",
+   "hosted": true,
+   "sha256": "30cd99e0708cb0e53e3dc0ceb53bfb8fbbf93c153b2420d6a5671c20916e2983",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.49486",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Ajay Kumar Verma et al., arXiv:2612.49486",
+   "attributionUrl": "https://arxiv.org/abs/2612.49486",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

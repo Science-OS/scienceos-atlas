@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.50700",
+ "ids": {
+  "arxiv": "2612.50700"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/65/65ce76d55ed9997f2c35ee8be1572574465550a23465085fb81123b2f5af6502.jpg",
+   "hosted": true,
+   "sha256": "65ce76d55ed9997f2c35ee8be1572574465550a23465085fb81123b2f5af6502",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.50700",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Mark H. Holmes, arXiv:2612.50700",
+   "attributionUrl": "https://arxiv.org/abs/2612.50700",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

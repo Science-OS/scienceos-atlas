@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02kbmgc12",
+ "ids": {
+  "wikidata": "Q1637105",
+  "ror": "02kbmgc12"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ba/ba8d124ba261271581f8cdce76fbc4f1033a43a8702229638e12828dc8057f76.webp",
+   "hosted": true,
+   "sha256": "ba8d124ba261271581f8cdce76fbc4f1033a43a8702229638e12828dc8057f76",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 73,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_AgroParisTech.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "AgroParisTech21",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_AgroParisTech.png",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

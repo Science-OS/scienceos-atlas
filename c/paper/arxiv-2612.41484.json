@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.41484",
+ "ids": {
+  "arxiv": "2612.41484"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/7a/7a8aa59e042943103792c43dc840277c77a4de314cbea633a8fdcf88d9d389cb.jpg",
+   "hosted": true,
+   "sha256": "7a8aa59e042943103792c43dc840277c77a4de314cbea633a8fdcf88d9d389cb",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 777,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.41484",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Vaibhav Vavilala et al., arXiv:2612.41484",
+   "attributionUrl": "https://arxiv.org/abs/2612.41484",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

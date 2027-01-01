@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q491711",
+ "ids": {
+  "wikidata": "Q491711",
+  "ror": "00aft1q37"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c3/c3a65a55309dd867a502e0c1951a0ff26269e3d5854c7a5bf499bc56c15ca40a.webp",
+   "hosted": true,
+   "sha256": "c3a65a55309dd867a502e0c1951a0ff26269e3d5854c7a5bf499bc56c15ca40a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 94,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sejong_univ.png",
+   "license": "Public domain",
+   "attribution": "세종대학교",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Sejong_univ.png",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

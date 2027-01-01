@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-6298-0874",
+ "ids": {
+  "orcid": "0000-0001-6298-0874",
+  "wikidata": "Q63535485",
+  "openalex": "A5005431772",
+  "github": "cbfinn"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/32/3249366a92fe1859baee1ef7def50f41b114fbaf54d82013e41aba8da0ecbb5b.webp",
+   "hosted": true,
+   "sha256": "3249366a92fe1859baee1ef7def50f41b114fbaf54d82013e41aba8da0ecbb5b",
+   "mime": "image/webp",
+   "width": 187,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chelsea_Finn_and_Vestri_the_robot%2C_UC_Berkeley.jpg",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "attribution": "UC Berkeley",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Chelsea_Finn_and_Vestri_the_robot,_UC_Berkeley.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  },
+  {
+   "role": "photo",
+   "url": "https://github.com/cbfinn.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @cbfinn",
+   "attributionUrl": "https://github.com/cbfinn",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}

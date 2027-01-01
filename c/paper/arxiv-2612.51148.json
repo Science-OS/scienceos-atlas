@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.51148",
+ "ids": {
+  "arxiv": "2612.51148"
+ },
+ "updatedAt": "2027-01-01T13:51:14Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/27/2786b07175352c8438929d7b56d8c65e78685a465885e2d5a2d9b39b0a70e25b.jpg",
+   "hosted": true,
+   "sha256": "2786b07175352c8438929d7b56d8c65e78685a465885e2d5a2d9b39b0a70e25b",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.51148",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Shouvik Sur et al., arXiv:2612.51148",
+   "attributionUrl": "https://arxiv.org/abs/2612.51148",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-01T13:51:14Z"
+  }
+ ]
+}
