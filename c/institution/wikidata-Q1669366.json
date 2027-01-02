@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1669366",
+ "ids": {
+  "wikidata": "Q1669366",
+  "ror": "057g20z61"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c7/c7744b1e9f8a509f0058182c88334d3e119de589076c47f238e39e3aca529501.webp",
+   "hosted": true,
+   "sha256": "c7744b1e9f8a509f0058182c88334d3e119de589076c47f238e39e3aca529501",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 66,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UKRI_STF_Council-Logo_Horiz-RGB.png",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "UK Research and Innovation",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:UKRI_STF_Council-Logo_Horiz-RGB.png",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

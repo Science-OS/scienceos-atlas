@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "openalex-A5065606735",
+ "ids": {
+  "orcid": "0000-0001-8377-9950",
+  "wikidata": "Q57265235",
+  "openalex": "A5065606735"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/50/504853bb2c163f06b09025df9cf7bbdfa7beaaaa9f44bd091af71a9059dfe728.webp",
+   "hosted": true,
+   "sha256": "504853bb2c163f06b09025df9cf7bbdfa7beaaaa9f44bd091af71a9059dfe728",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/21-09-10and11_Congresso_Science%2C_Health%2C_Economics_and_Society_sede_UCBM_Via_Salandra_01_%28cropped%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Alexmar983",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:21-09-10and11_Congresso_Science,_Health,_Economics_and_Society_sede_UCBM_Via_Salandra_01_(cropped).jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

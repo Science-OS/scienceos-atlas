@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-027mhn368",
+ "ids": {
+  "wikidata": "Q5377777",
+  "ror": "027mhn368"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ac/acb74ef343134aa8cb53425ac69919377e12cad267c2ef7f0107c0699cc81cbd.webp",
+   "hosted": true,
+   "sha256": "acb74ef343134aa8cb53425ac69919377e12cad267c2ef7f0107c0699cc81cbd",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 47,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Engineer_Research_and_Development_Center_logo.png",
+   "license": "Public domain",
+   "attribution": "Engineer Research and Development Center",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Engineer_Research_and_Development_Center_logo.png",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

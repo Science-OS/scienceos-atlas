@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q49207",
+ "ids": {
+  "wikidata": "Q49207",
+  "ror": "01rmh9n78"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/d0/d0afd0ff7c4218298e57f912a05802efea028b0cabb46be389ee5d6ac3ca31a4.webp",
+   "hosted": true,
+   "sha256": "d0afd0ff7c4218298e57f912a05802efea028b0cabb46be389ee5d6ac3ca31a4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 68,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_New_Hampshire_logo.svg",
+   "license": "Public domain",
+   "attribution": "University of New Hampshire",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_New_Hampshire_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

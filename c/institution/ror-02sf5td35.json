@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02sf5td35",
+ "ids": {
+  "wikidata": "Q15662456",
+  "ror": "02sf5td35"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/a8/a8855dba3d7059b9bf36518e586423f4c319140b2b2c7039c54e5db5540697ea.webp",
+   "hosted": true,
+   "sha256": "a8855dba3d7059b9bf36518e586423f4c319140b2b2c7039c54e5db5540697ea",
+   "mime": "image/webp",
+   "width": 228,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Macao_Polytechnic_University_logo.svg",
+   "license": "Public domain",
+   "attribution": "澳門政府 Macao Government",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Macao_Polytechnic_University_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

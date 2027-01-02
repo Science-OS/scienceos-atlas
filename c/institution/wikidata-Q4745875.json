@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q4745875",
+ "ids": {
+  "wikidata": "Q4745875",
+  "ror": "041m9xr71"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/70/705ce26a45710fe08814c11cd2543449324e1cca3fad109a142984fd94733c73.webp",
+   "hosted": true,
+   "sha256": "705ce26a45710fe08814c11cd2543449324e1cca3fad109a142984fd94733c73",
+   "mime": "image/webp",
+   "width": 234,
+   "height": 50,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ames_Lab_logo.jpg",
+   "license": "Public domain",
+   "attribution": "Ames Lab",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Ames_Lab_logo.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

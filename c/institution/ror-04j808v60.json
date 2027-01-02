@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04j808v60",
+ "ids": {
+  "ror": "04j808v60"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://www.vus.sk/assets/Logo-n_iXKL33.png",
+   "hosted": false,
+   "source": "homepage_icon",
+   "attribution": "Website icon of http://www.vus.sk/index_ang.asp",
+   "attributionUrl": "http://www.vus.sk/index_ang.asp",
+   "confidence": 0.7,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

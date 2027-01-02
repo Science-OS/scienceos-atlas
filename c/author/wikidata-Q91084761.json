@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "wikidata-Q91084761",
+ "ids": {
+  "orcid": "0000-0002-1938-3836",
+  "wikidata": "Q91084761",
+  "openalex": "A5061822097",
+  "github": "EricDarve"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://github.com/EricDarve.png?size=256",
+   "hosted": false,
+   "source": "github",
+   "attribution": "GitHub profile @EricDarve",
+   "attributionUrl": "https://github.com/EricDarve",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

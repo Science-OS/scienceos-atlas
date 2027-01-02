@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q1112515",
+ "ids": {
+  "wikidata": "Q1112515",
+  "ror": "05nkf0n29"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/bc/bce2d05a37ff89a62ec1f34341d6e7a89098287c61bb0ba77f0546d030f20950.webp",
+   "hosted": true,
+   "sha256": "bce2d05a37ff89a62ec1f34341d6e7a89098287c61bb0ba77f0546d030f20950",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 113,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/New_brunswick_univ_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:New_brunswick_univ_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

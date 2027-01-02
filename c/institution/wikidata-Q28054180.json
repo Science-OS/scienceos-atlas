@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q28054180",
+ "ids": {
+  "wikidata": "Q28054180",
+  "ror": "017v96566"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/c5/c536c7f4294e1df2a8e705017e4806c9642ab375e172495e97d62506b9cdd1f2.webp",
+   "hosted": true,
+   "sha256": "c536c7f4294e1df2a8e705017e4806c9642ab375e172495e97d62506b9cdd1f2",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 163,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bak%C4%B1r%C3%A7ay_%C3%9Cniversitesi_logo.svg",
+   "license": "Public domain",
+   "attribution": "Bakırçay Üniversitesi",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Bak%C4%B1r%C3%A7ay_%C3%9Cniversitesi_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

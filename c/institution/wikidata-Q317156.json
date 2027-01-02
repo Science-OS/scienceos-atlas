@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q317156",
+ "ids": {
+  "wikidata": "Q317156",
+  "ror": "0473a4773"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f7/f74a0dde5ea54109f0446f0a2ea2426700b2a7d9fa2b7a575403f6483e022fc4.webp",
+   "hosted": true,
+   "sha256": "f74a0dde5ea54109f0446f0a2ea2426700b2a7d9fa2b7a575403f6483e022fc4",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 123,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hertie_School_of_Governance_Logo_2017.svg",
+   "license": "Public domain",
+   "attribution": "Hertie School of Governance",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Hertie_School_of_Governance_Logo_2017.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

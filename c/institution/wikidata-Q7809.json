@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q7809",
+ "ids": {
+  "wikidata": "Q7809",
+  "ror": "04h4z8k05"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/ea/ea591a7d1b67feabe85875139c79ffe3b0ab2da4f2c5bfb7547d21f24d0c2233.webp",
+   "hosted": true,
+   "sha256": "ea591a7d1b67feabe85875139c79ffe3b0ab2da4f2c5bfb7547d21f24d0c2233",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 64,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_UNESCO_2021.svg",
+   "license": "Public domain",
+   "attribution": "UNESCO - United Nations Educational, Scientific and Cultural Organization",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_UNESCO_2021.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-053avzc18",
+ "ids": {
+  "wikidata": "Q374686",
+  "ror": "053avzc18"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/f0/f0475a2386cd6ebbaa96a6f397f3c7f15a9115121c5908c3f11237aa63ec10c5.webp",
+   "hosted": true,
+   "sha256": "f0475a2386cd6ebbaa96a6f397f3c7f15a9115121c5908c3f11237aa63ec10c5",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 82,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_AV_%C4%8CR_rgb.svg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "SSČ AV ČR",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_AV_%C4%8CR_rgb.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

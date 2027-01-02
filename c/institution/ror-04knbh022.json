@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-04knbh022",
+ "ids": {
+  "wikidata": "Q783627",
+  "ror": "04knbh022"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/cf/cf5f2f9f163cf79135b019da5967eb57bc5b3f630a0454d24f494e7ecd01abf7.webp",
+   "hosted": true,
+   "sha256": "cf5f2f9f163cf79135b019da5967eb57bc5b3f630a0454d24f494e7ecd01abf7",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 76,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Austrian_institute_of_technology_logo.svg",
+   "license": "Public domain",
+   "attribution": "AIT",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Austrian_institute_of_technology_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

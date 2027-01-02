@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-006shqv80",
+ "ids": {
+  "ror": "006shqv80"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http%3A%2F%2Fcentredeconomiesorbonne.univ-paris1.fr%2F&size=128",
+   "hosted": false,
+   "source": "favicon",
+   "attribution": "Google favicon service",
+   "attributionUrl": "http://centredeconomiesorbonne.univ-paris1.fr/",
+   "confidence": 0.5,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

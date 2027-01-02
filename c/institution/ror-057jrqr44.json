@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-057jrqr44",
+ "ids": {
+  "wikidata": "Q1345942",
+  "ror": "057jrqr44"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/67/67928422638b1dfcfdaa42acef20be42f45c581a501e908d4d09154196bbb866.webp",
+   "hosted": true,
+   "sha256": "67928422638b1dfcfdaa42acef20be42f45c581a501e908d4d09154196bbb866",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 192,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_East_London_logo.svg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:University_of_East_London_logo.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

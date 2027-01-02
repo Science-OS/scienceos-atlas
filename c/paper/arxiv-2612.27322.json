@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "paper",
+ "key": "arxiv-2612.27322",
+ "ids": {
+  "arxiv": "2612.27322"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "thumbnail",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/81/815666d5fcd8c594c4bb68eed9c1a5458e34faa733fb4d3a6c30f00dcc5ebac9.jpg",
+   "hosted": true,
+   "sha256": "815666d5fcd8c594c4bb68eed9c1a5458e34faa733fb4d3a6c30f00dcc5ebac9",
+   "mime": "image/jpeg",
+   "width": 600,
+   "height": 849,
+   "source": "arxiv_pdf",
+   "sourceUrl": "https://arxiv.org/pdf/2612.27322",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "attribution": "Luca Moroni et al., arXiv:2612.27322",
+   "attributionUrl": "https://arxiv.org/abs/2612.27322",
+   "confidence": 1.0,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

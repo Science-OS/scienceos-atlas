@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q3551649",
+ "ids": {
+  "wikidata": "Q3551649",
+  "ror": "02kqnpp86"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/69/69e4b251ab0c5df6457164a03e1a133b0f57c12c4d409499485c5f920fdc4e1a.webp",
+   "hosted": true,
+   "sha256": "69e4b251ab0c5df6457164a03e1a133b0f57c12c4d409499485c5f920fdc4e1a",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 94,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Vanvitelli_university.svg",
+   "license": "Public domain",
+   "attribution": "Studio Dca / Vectorization: Mrmw",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Logo_Vanvitelli_university.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

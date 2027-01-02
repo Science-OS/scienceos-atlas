@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-02k09n368",
+ "ids": {
+  "wikidata": "Q807914",
+  "ror": "02k09n368"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/18/181bf827e9cb0264dec0890362e6bf291ac8b23a0bb3d286a7940b4764f1e6cc.webp",
+   "hosted": true,
+   "sha256": "181bf827e9cb0264dec0890362e6bf291ac8b23a0bb3d286a7940b4764f1e6cc",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 126,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BSE_primary_logo_color.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Barcelona School of Economics",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:BSE_primary_logo_color.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "kind": "author",
+ "key": "orcid-0000-0001-9948-1083",
+ "ids": {
+  "orcid": "0000-0001-9948-1083",
+  "wikidata": "Q43835904",
+  "openalex": "A5032474098"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "photo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/3e/3e1081f156e77c17a56740ff67007fbbca4b73b4cc5bbde54177d40b1ace43f3.webp",
+   "hosted": true,
+   "sha256": "3e1081f156e77c17a56740ff67007fbbca4b73b4cc5bbde54177d40b1ace43f3",
+   "mime": "image/webp",
+   "width": 248,
+   "height": 256,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tresa_Pollock_2016.jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "attribution": "Office of Naval Research from Arlington, United States",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Tresa_Pollock_2016.jpg",
+   "confidence": 0.95,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

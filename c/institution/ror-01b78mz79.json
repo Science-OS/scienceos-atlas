@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "ror-01b78mz79",
+ "ids": {
+  "wikidata": "Q3790133",
+  "ror": "01b78mz79"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/54/54e9813127661415d13a7e38ef102ca33a2f906ce3d7de606906c7a8d5393688.webp",
+   "hosted": true,
+   "sha256": "54e9813127661415d13a7e38ef102ca33a2f906ce3d7de606906c7a8d5393688",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 253,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brasao_UFSM_Color_300dpi.jpg",
+   "license": "Public domain",
+   "attribution": "Universidade Federal de Santa Maria",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:Brasao_UFSM_Color_300dpi.jpg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}

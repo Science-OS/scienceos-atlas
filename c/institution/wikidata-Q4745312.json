@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "kind": "institution",
+ "key": "wikidata-Q4745312",
+ "ids": {
+  "wikidata": "Q4745312",
+  "ror": "00xtqnh37"
+ },
+ "updatedAt": "2027-01-02T12:29:11Z",
+ "assets": [
+  {
+   "role": "logo",
+   "url": "https://science-os.github.io/scienceos-atlas/media/b/31/310543761514f1e702e8dbaea7cd274e58796f0110c0269199402d5030ea839e.webp",
+   "hosted": true,
+   "sha256": "310543761514f1e702e8dbaea7cd274e58796f0110c0269199402d5030ea839e",
+   "mime": "image/webp",
+   "width": 256,
+   "height": 62,
+   "source": "wikidata_commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RIT_Kosovo_logo_primary_orange-black.svg",
+   "license": "Public domain",
+   "attribution": "Rochester Institute of Technology",
+   "attributionUrl": "https://commons.wikimedia.org/wiki/File:RIT_Kosovo_logo_primary_orange-black.svg",
+   "confidence": 0.9,
+   "fetchedAt": "2027-01-02T12:29:11Z"
+  }
+ ]
+}
